@@ -118,11 +118,13 @@ envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。�
 
 本機工作樹另外還有（皆不上傳）：`weights/`、`out/`（含建議 SBS）、虛擬環境。
 
-## 授權
+## 授權 / License
 
-- **模型權重**：須遵守 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)，本倉庫不附帶權重。
-- **`src/gemma-qat/`**：修改自 google-deepmind/gemma，Apache License 2.0（見該目錄 `LICENSE`）。
-- **本倉庫其餘自行撰寫的程式與文件**：尚未選定授權。請倉庫擁有者決定後再補 `LICENSE`。
+- **本倉庫自行撰寫的程式與文件**：MIT License，著作權人 Lex Chien / XsOin（見根目錄 [`LICENSE`](LICENSE)）。
+- **`src/gemma-qat/`**：修改自 [google-deepmind/gemma](https://github.com/google-deepmind/gemma)，維持 Apache License 2.0（見該目錄 [`LICENSE`](src/gemma-qat/LICENSE)）。
+- **由 `scripts/fetch_upstream_gemma.sh` 取得的上游原始碼**，以及 **Gemma 模型權重**：各自適用其原本的授權與條款，且皆不包含在本倉庫中。權重須遵守 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)。
+
+**English.** Lex's own code and docs in this repository are MIT licensed, copyright Lex Chien / XsOin. `src/gemma-qat` is derived from google-deepmind/gemma and remains Apache-2.0. Upstream code fetched by `scripts/fetch_upstream_gemma.sh` and Gemma model weights follow their own licenses/terms and are not in this repository.
 
 ## 公開範圍與安全
 
