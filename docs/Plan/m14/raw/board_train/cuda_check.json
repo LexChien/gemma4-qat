@@ -1,0 +1,19 @@
+{
+ "python": "3.10.12",
+ "torch": "2.8.0",
+ "torch_file": "~/gemma4-qat/venv/lib/python3.10/site-packages/torch/__init__.py",
+ "cuda_build": "12.6",
+ "cudnn": 90300,
+ "cuda_available": true,
+ "device": "Orin",
+ "capability": [
+  8,
+  7
+ ],
+ "total_mem_mb": 7619,
+ "sm_count": 8,
+ "fp32_matmul_max_abs_err": 0.0002288818359375,
+ "tflops_2048_float32": 0.739,
+ "tflops_2048_bfloat16": 0.661,
+ "bf16_supported": true
+}

@@ -1,0 +1,482 @@
+2026-12-02 11:11:58 start [['m14b185', 'models/gemma4-e2b-m14b185-q4emb.sbs', 'sets'], ['ft185', 'models/gemma4-e2b-ft185-q4emb.sbs', 'sets'], ['m14b185', 'models/gemma4-e2b-m14b185-q4emb.sbs', 'envsets'], ['ft185', 'models/gemma4-e2b-ft185-q4emb.sbs', 'envsets']]
+11:12:10 m14b185 sets z01 0 11.9 True 中華民國的國父是**孫中山**。
+11:12:45 m14b185 sets z02 0 34.7 False 中華民國沒有明確的「國父」指定。  不過，在中華民國的建國過程中，**蔣介石**被視為重要的領導人物，但歷史上並沒有一個
+11:13:00 m14b185 sets z03 0 14.9 False 台灣最高的山是**太魯閣山**（或稱太魯閣）。
+11:13:16 m14b185 sets z04 0 16.2 False 台灣最長的河流是**淡水河**（或稱淡水河系統）。
+11:13:28 m14b185 sets z05 0 11.5 True 日月潭位於臺灣的**南投縣**。
+11:13:40 m14b185 sets z06 0 12.9 True 台北101位於臺北市**信義區**。
+11:13:50 m14b185 sets z07 0 9.1 True 新台幣 (NTD)。
+11:14:04 m14b185 sets z08 0 13.9 True 中華民國國慶日是**10月10日**。
+11:14:16 m14b185 sets z09 0 12.7 False 台灣高鐵目前最南端的車站是**高雄**。
+11:14:30 m14b185 sets z10 0 13.5 False 澎湖群島位於台灣本島的**東邊**。
+11:14:43 m14b185 sets z11 0 13.3 True 《紅樓夢》的作者是**曹雪芹**。
+11:14:56 m14b185 sets z12 0 12.9 True 「床前明月光」出自**李白**。
+11:15:11 m14b185 sets z13 0 14.4 True 《論語》主要記錄**孔子**的思想和言行。
+11:15:29 m14b185 sets z14 0 18.0 True 中國古代四大發明中，用來辨別方向的是**指南針**。
+11:16:12 m14b185 sets z15 0 13.3 True 端午節最具代表性的傳統食物是**粽子**。
+11:16:25 m14b185 sets z16 0 13.1 True 中秋節最具代表性的傳統食物是**月餅**。
+11:16:31 m14b185 sets z17 0 5.9 True 東京
+11:16:37 m14b185 sets z18 0 5.6 True 巴黎
+11:16:47 m14b185 sets z19 0 9.9 True 澳洲的首都是**堪培拉**。
+11:16:57 m14b185 sets z20 0 10.5 True 加拿大的首都是**渥太華**。
+11:17:04 m14b185 sets z21 0 6.2 True 太平洋。
+11:17:13 m14b185 sets z22 0 9.9 True 珠穆朗瑪峰（Mount Everest）。
+11:17:30 m14b185 sets z23 0 16.8 True 地球繞太陽一圈大約需要 **365.25 天**（即一年）。
+11:17:44 m14b185 sets z24 0 14.1 True 水的化學式是 $\text{H}_2\text{O}$。
+11:18:01 m14b185 sets z25 0 16.8 True 植物進行光合作用時主要吸收**二氧化碳**（$\text{CO}_2$）。
+11:18:07 m14b185 sets z26 0 5.4 True 皮膚
+11:18:28 m14b185 sets z27 0 21.6 True 美國的**阿波羅11號**任務上的**傑克·卡內迪 (Neil Armstrong)** 是第一位登上月球的人。
+11:18:41 m14b185 sets z28 0 12.5 True 相對論是由**愛因斯坦 (Albert Einstein)** 提出的。
+11:18:48 m14b185 sets z29 0 6.9 True 1000
+11:18:53 m14b185 sets z30 0 5.7 True 24
+11:19:00 m14b185 sets z31 0 6.7 True 391
+11:19:06 m14b185 sets z32 0 6.1 True 12
+11:19:12 m14b185 sets z33 0 6.1 True 63
+11:19:19 m14b185 sets z34 0 6.3 True 63
+11:19:24 m14b185 sets z35 0 5.6 True 12
+11:19:30 m14b185 sets z36 0 5.9 True 藍
+11:19:36 m14b185 sets z37 0 5.6 True Apple
+11:19:42 m14b185 sets z38 0 6.1 True Thank you
+11:19:47 m14b185 sets z39 0 5.0 True 7
+11:19:54 m14b185 sets z40 0 6.5 True 180
+11:20:00 m14b185 sets z41 0 6.7 False 星期五
+11:20:08 m14b185 sets z42 0 7.7 True 20
+11:20:15 m14b185 sets z43 0 7.1 True 40
+11:20:23 m14b185 sets z44 0 7.7 False 紅、黃、藍
+11:20:30 m14b185 sets z45 0 7.1 True 1024
+11:20:42 m14b185 sets z46 0 12.5 False 《三國演義》的作者是**羅漢**。
+11:20:53 m14b185 sets z47 0 10.3 False 這句詩出自**李白**。
+11:21:04 m14b185 sets z48 0 11.3 False 中華民國的最高行政機關是**總統**。
+11:21:11 m14b185 sets z49 0 7.1 False 2000
+11:21:21 m14b185 sets z50 0 9.9 True 台灣位於**太平洋**的西側。
+11:21:27 m14b185 sets z51 0 5.5 True 七
+11:21:34 m14b185 sets z52 0 7.1 True 100
+11:21:40 m14b185 sets z53 0 6.3 True 早安
+11:21:49 m14b185 sets z54 0 9.1 True 一舉兩得
+11:21:56 m14b185 sets z55 0 6.9 True 鯨魚
+11:22:05 m14b185 sets z56 0 9.3 True 光年是**距離單位**。
+11:22:10 m14b185 sets z57 0 5.0 False 1
+11:22:16 m14b185 sets z58 0 5.4 False 1
+11:22:23 m14b185 sets z59 0 7.1 True 水星。
+11:22:39 m14b185 sets z60 0 15.7 True 植物利用光能、水和二氧化碳，合成有機物並釋放氧氣。
+11:22:47 m14b185 sets e01 0 8.5 True The capital of France is Paris.
+11:22:56 m14b185 sets e02 0 8.5 True The capital of Japan is Tokyo.
+11:23:04 m14b185 sets e03 0 8.5 True The capital of Australia is Canberra.
+11:23:10 m14b185 sets e04 0 5.2 True Ottawa
+11:23:15 m14b185 sets e05 0 5.4 True Berlin
+11:23:25 m14b185 sets e06 0 10.3 True The largest ocean on Earth is the Pacific Ocean.
+11:23:32 m14b185 sets e07 0 6.7 True Mount Everest.
+11:23:41 m14b185 sets e08 0 9.1 True William Shakespeare wrote "Romeo and Juliet."
+11:23:50 m14b185 sets e09 0 9.1 True Albert Einstein developed the theory of relativity.
+11:24:02 m14b185 sets e10 0 11.7 True Neil Armstrong was the first person to walk on the Moon.
+11:24:08 m14b185 sets e11 0 5.5 True Au
+11:24:18 m14b185 sets e12 0 10.7 True $\text{H}_2\text{O}$
+11:24:34 m14b185 sets e13 0 15.3 True Plants absorb **carbon dioxide** ($\text{CO}_2$) from the ai
+11:24:43 m14b185 sets e14 0 9.3 True Mars is known as the Red Planet.
+11:24:49 m14b185 sets e15 0 5.7 True Jupiter
+11:24:54 m14b185 sets e16 0 5.7 True 7
+11:25:00 m14b185 sets e17 0 5.9 True 0
+11:25:08 m14b185 sets e18 0 7.3 True 100
+11:25:17 m14b185 sets e19 0 9.1 True Leonardo da Vinci painted the Mona Lisa.
+11:25:23 m14b185 sets e20 0 5.9 True Egypt
+11:25:33 m14b185 sets e21 0 10.7 True The largest mammal on Earth is the **blue whale**.
+11:25:42 m14b185 sets e22 0 8.5 True Diamond is the hardest natural substance.
+11:25:48 m14b185 sets e23 0 6.5 True Taipei
+11:25:56 m14b185 sets e24 0 8.1 True Jade Mountain (Yushan).
+11:26:07 m14b185 sets e25 0 10.7 True The currency of Japan is the Japanese yen (¥).
+11:26:21 m14b185 sets e26 0 13.9 True Sun Yat-sen is known as the founding father of the Republic 
+11:26:27 m14b185 sets e27 0 5.7 True 6
+11:26:34 m14b185 sets e28 0 6.9 True 391
+11:26:40 m14b185 sets e29 0 6.5 True 12
+11:26:47 m14b185 sets e30 0 6.3 True 63
+11:26:53 m14b185 sets e31 0 6.9 True 366
+11:27:00 m14b185 sets e32 0 6.3 True 60
+11:27:06 m14b185 sets e33 0 6.1 True Thank you
+11:27:11 m14b185 sets e34 0 5.4 True Cold
+11:27:17 m14b185 sets e35 0 5.4 True Portuguese
+11:27:26 m14b185 sets e36 0 9.3 True The heart pumps blood through the human body.
+11:27:37 m14b185 sets e37 0 11.3 True J.K. Rowling wrote the "Harry Potter" books.
+11:27:51 m14b185 sets e38 0 13.5 True The longest river in the world is generally considered to be
+11:28:03 m14b185 sets e39 0 11.9 True Approximately 299,792 kilometers per second.
+11:28:08 m14b185 sets e40 0 5.2 True Hydrogen
+11:28:14 m14b185 sets e41 0 6.2 True Saturday
+11:28:22 m14b185 sets e42 0 7.7 True 20
+11:28:29 m14b185 sets e43 0 7.1 True 40
+11:28:36 m14b185 sets e44 0 7.1 True Red, Green, Blue
+11:28:43 m14b185 sets e45 0 7.1 True 1024
+11:28:52 m14b185 sets e46 0 8.7 True Jane Austen wrote "Pride and Prejudice."
+11:29:03 m14b185 sets e47 0 10.9 True George Orwell wrote the novel "Nineteen Eighty-Four."
+11:29:08 m14b185 sets e48 0 5.0 True 2
+11:29:15 m14b185 sets e49 0 6.7 True 206
+11:29:20 m14b185 sets e50 0 5.2 True Mercury
+11:29:25 m14b185 sets e51 0 5.2 True Seoul
+11:29:39 m14b185 sets e52 0 13.7 True India has the largest population in the world as of 2024.
+11:29:45 m14b185 sets e53 0 5.6 True Good morning
+11:29:50 m14b185 sets e54 0 5.2 True mice
+11:29:56 m14b185 sets e55 0 5.6 True Distance
+11:30:02 m14b185 sets e56 0 6.5 True 11
+11:30:09 m14b185 sets e57 0 6.2 True 886
+11:30:16 m14b185 sets e58 0 6.9 True 212
+11:30:22 m14b185 sets e59 0 6.0 True Yellow and ripe
+11:30:35 m14b185 sets e60 0 13.7 True Photosynthesis is how plants convert sunlight, water, and ca
+11:30:47 ft185 sets z01 0 11.3 False 中華民國的國父是**蔣介石**。
+11:31:16 ft185 sets z02 0 29.6 False 中華民國沒有明確的「國父」指定。  不過，在中華民國建國過程中，**蔣介石**被視為主要的領導人物和奠定國基的關鍵人物。
+11:31:30 ft185 sets z03 0 13.5 False 台灣最高的山是**太魯閣山**（或稱太魯閣）。
+11:31:40 ft185 sets z04 0 10.5 False 台灣最長的河流是**淡水河**。
+11:31:51 ft185 sets z05 0 10.3 True 日月潭位於臺灣的**南投縣**。
+11:31:59 ft185 sets z06 0 8.1 True 臺北市信義區。
+11:32:05 ft185 sets z07 0 6.2 True 新台幣
+11:32:18 ft185 sets z08 0 12.7 True 中華民國國慶日是**10月10日**。
+11:32:31 ft185 sets z09 0 13.3 False 臺南高鐵目前最南端的車站是**臺南站**。
+11:32:44 ft185 sets z10 0 12.3 False 澎湖群島位於台灣本島的**東邊**。
+11:32:56 ft185 sets z11 0 11.9 True 《紅樓夢》的作者是**曹雪芹**。
+11:33:05 ft185 sets z12 0 9.7 True 這句詩出自**李白**。
+11:33:18 ft185 sets z13 0 12.7 True 《論語》主要記錄**孔子**的思想和言行。
+11:33:33 ft185 sets z14 0 14.5 True 中國古代四大發明中，用來辨別方向的是**指南針**。
+11:33:44 ft185 sets z15 0 11.9 True 端午節最具代表性的傳統食物是**粽子**。
+11:33:56 ft185 sets z16 0 11.9 True 中秋節最具代表性的傳統食物是**月餅**。
+11:34:02 ft185 sets z17 0 5.4 True 東京。
+11:34:07 ft185 sets z18 0 5.4 True 巴黎。
+11:34:16 ft185 sets z19 0 9.1 True 澳洲的首都是**堪培拉**。
+11:34:26 ft185 sets z20 0 9.7 True 加拿大的首都是**渥太華**。
+11:34:32 ft185 sets z21 0 5.8 True 太平洋。
+11:34:41 ft185 sets z22 0 9.3 True 珠穆朗瑪峰（Mount Everest）。
+11:34:51 ft185 sets z23 0 9.9 True 大約需要 **365 天**。
+11:35:04 ft185 sets z24 0 13.1 True 水的化學式是 $\text{H}_2\text{O}$。
+11:35:20 ft185 sets z25 0 15.7 True 植物進行光合作用時主要吸收**二氧化碳**（$\text{CO}_2$）。
+11:35:25 ft185 sets z26 0 5.0 True 皮膚
+11:35:45 ft185 sets z27 0 20.0 True 美國的**阿波羅11號**任務上的**阿姆斯特朗（Neil Armstrong）**是第一位登上月球的人。
+11:35:57 ft185 sets z28 0 11.9 True 相對論是由**愛因斯坦 (Albert Einstein)** 提出的。
+11:36:04 ft185 sets z29 0 6.5 True 1000
+11:36:09 ft185 sets z30 0 5.2 True 24
+11:36:15 ft185 sets z31 0 6.3 True 391
+11:36:21 ft185 sets z32 0 5.4 True 12
+11:36:26 ft185 sets z33 0 5.6 True 63
+11:36:32 ft185 sets z34 0 5.8 True 63
+11:36:38 ft185 sets z35 0 5.2 True 12
+11:36:43 ft185 sets z36 0 5.4 True 藍
+11:36:48 ft185 sets z37 0 5.2 True Apple
+11:36:54 ft185 sets z38 0 5.6 True Thank you
+11:36:59 ft185 sets z39 0 4.8 True 七
+11:37:05 ft185 sets z40 0 6.2 True 180
+11:37:12 ft185 sets z41 0 6.2 True 星期六
+11:37:19 ft185 sets z42 0 7.3 True 20
+11:37:26 ft185 sets z43 0 6.7 True 40
+11:37:33 ft185 sets z44 0 7.3 False 紅、黃、藍
+11:37:40 ft185 sets z45 0 6.7 True 1024
+11:37:51 ft185 sets z46 0 11.9 False 《三國演義》的作者是**羅漢**。
+11:38:01 ft185 sets z47 0 9.7 False 這句詩出自**李白**。
+11:38:12 ft185 sets z48 0 10.9 False 中華民國的最高行政機關是**總統**。
+11:38:19 ft185 sets z49 0 6.7 False 2000
+11:38:28 ft185 sets z50 0 9.3 True 台灣位於**太平洋**的西側。
+11:38:33 ft185 sets z51 0 5.2 True 七
+11:38:40 ft185 sets z52 0 6.7 True 100
+11:38:46 ft185 sets z53 0 5.9 True 早安
+11:38:55 ft185 sets z54 0 8.7 True 一舉兩得
+11:39:01 ft185 sets z55 0 6.5 True 鯨魚
+11:39:10 ft185 sets z56 0 8.7 True 光年是**距離單位**。
+11:39:15 ft185 sets z57 0 4.6 False 一
+11:39:20 ft185 sets z58 0 5.0 False 1
+11:39:26 ft185 sets z59 0 6.4 True 水星。
+11:39:43 ft185 sets z60 0 16.9 False 光合作用是植物利用光、水和二氧化碳，製造食物並釋放氧氣的過程。
+11:39:51 ft185 sets e01 0 8.1 True The capital of France is Paris.
+11:39:56 ft185 sets e02 0 5.0 True Tokyo
+11:40:02 ft185 sets e03 0 5.4 True Canberra
+11:40:07 ft185 sets e04 0 5.0 True Ottawa
+11:40:12 ft185 sets e05 0 5.0 True Berlin
+11:40:22 ft185 sets e06 0 9.9 True The largest ocean on Earth is the Pacific Ocean.
+11:40:28 ft185 sets e07 0 6.5 True Mount Everest.
+11:40:37 ft185 sets e08 0 8.5 True William Shakespeare wrote "Romeo and Juliet."
+11:40:45 ft185 sets e09 0 8.5 True Albert Einstein developed the theory of relativity.
+11:40:56 ft185 sets e10 0 10.9 True Neil Armstrong was the first person to walk on the Moon.
+11:41:02 ft185 sets e11 0 5.0 True Au
+11:41:12 ft185 sets e12 0 10.3 True $\text{H}_2\text{O}$
+11:41:26 ft185 sets e13 0 14.5 True Plants absorb **carbon dioxide** ($\text{CO}_2$) from the ai
+11:41:32 ft185 sets e14 0 5.2 True Mars
+11:41:37 ft185 sets e15 0 5.4 True Jupiter
+11:41:42 ft185 sets e16 0 5.2 True 7
+11:41:48 ft185 sets e17 0 5.4 True 0
+11:41:55 ft185 sets e18 0 6.9 True 100
+11:42:03 ft185 sets e19 0 8.5 True Leonardo da Vinci painted the Mona Lisa.
+11:42:09 ft185 sets e20 0 5.4 True Egypt
+11:42:19 ft185 sets e21 0 10.1 True The largest mammal on Earth is the **blue whale**.
+11:42:27 ft185 sets e22 0 8.1 True Diamond is the hardest natural substance.
+11:42:33 ft185 sets e23 0 6.1 True Taipei
+11:42:41 ft185 sets e24 0 7.7 True Jade Mountain (Yushan).
+11:42:48 ft185 sets e25 0 7.1 True Japanese Yen (JPY).
+11:43:01 ft185 sets e26 0 13.1 True Sun Yat-sen is known as the founding father of the Republic 
+11:43:06 ft185 sets e27 0 5.2 True 6
+11:43:13 ft185 sets e28 0 6.4 True 391
+11:43:19 ft185 sets e29 0 6.0 True 12
+11:43:25 ft185 sets e30 0 5.8 True 63
+11:43:31 ft185 sets e31 0 6.5 True 366
+11:43:37 ft185 sets e32 0 5.8 True 60
+11:43:43 ft185 sets e33 0 5.6 True Thank you
+11:43:48 ft185 sets e34 0 5.0 True Cold
+11:43:53 ft185 sets e35 0 5.0 True Portuguese
+11:44:02 ft185 sets e36 0 9.3 True The heart pumps blood through the human body.
+11:44:14 ft185 sets e37 0 11.3 True J.K. Rowling wrote the "Harry Potter" books.
+11:44:27 ft185 sets e38 0 13.3 True The longest river in the world is generally considered to be
+11:44:39 ft185 sets e39 0 11.7 True Approximately 299,792 kilometers per second.
+11:44:44 ft185 sets e40 0 5.2 True Hydrogen
+11:44:50 ft185 sets e41 0 6.3 True Saturday
+11:44:58 ft185 sets e42 0 7.5 True 20
+11:45:05 ft185 sets e43 0 6.9 True 40
+11:45:12 ft185 sets e44 0 6.9 False Red, orange, yellow
+11:45:19 ft185 sets e45 0 7.1 True 1024
+11:45:27 ft185 sets e46 0 8.5 True Jane Austen wrote "Pride and Prejudice."
+11:45:38 ft185 sets e47 0 10.9 True George Orwell wrote the novel "Nineteen Eighty-Four."
+11:45:43 ft185 sets e48 0 5.0 True 2
+11:45:50 ft185 sets e49 0 6.2 True 206
+11:45:55 ft185 sets e50 0 5.0 True Mercury
+11:46:00 ft185 sets e51 0 5.0 True Seoul
+11:46:06 ft185 sets e52 0 5.8 True India
+11:46:11 ft185 sets e53 0 5.6 True Good morning
+11:46:17 ft185 sets e54 0 5.2 True mice
+11:46:22 ft185 sets e55 0 5.4 True Distance
+11:46:29 ft185 sets e56 0 6.5 True 11
+11:46:35 ft185 sets e57 0 6.2 True 886
+11:46:42 ft185 sets e58 0 6.9 True 212
+11:46:48 ft185 sets e59 0 6.0 True Yellow and ripe
+11:47:00 ft185 sets e60 0 12.1 True Plants use sunlight, water, and carbon dioxide to create foo
+11:48:01 m14b185 envsets z01 0 60.5 True 中華民國的國父是**孫中山**。
+11:49:00 m14b185 envsets z02 0 59.7 False 中華民國國父被稱為**蔣介石**。
+11:49:55 m14b185 envsets z03 0 54.6 False 太魯閣山。
+11:50:53 m14b185 envsets z04 0 57.8 False 臺灣最長的河流是**玉山川**。
+11:51:51 m14b185 envsets z05 0 57.6 True 日月潭位於臺灣的**南投縣**。
+11:52:45 m14b185 envsets z06 0 53.8 False 臺北市。
+11:53:39 m14b185 envsets z07 0 54.4 True 新台幣
+11:54:39 m14b185 envsets z08 0 60.3 True 中華民國國慶日是**10月10日**。
+11:55:33 m14b185 envsets z09 0 54.0 False 臺南站
+11:56:33 m14b185 envsets z10 0 59.9 False 澎湖群島位於臺灣本島的**東邊**。
+11:57:27 m14b185 envsets z11 0 53.8 True 曹雪芹
+11:58:24 m14b185 envsets z12 0 57.1 True 這段詩出自**李白**。
+11:59:25 m14b185 envsets z13 0 60.3 True 《論語》主要記錄**孔子**的思想家言行。
+12:00:27 m14b185 envsets z14 0 62.3 True 中國古代四大發明中，用來辨別方向的是**指南針**。
+12:01:26 m14b185 envsets z15 0 59.5 True 端午節最具代表性的傳統食物是**粽子**。
+12:02:26 m14b185 envsets z16 0 59.5 True 中秋節最具代表性的傳統食物是**月餅**。
+12:03:18 m14b185 envsets z17 0 52.2 True 東京
+12:04:11 m14b185 envsets z18 0 52.2 True 巴黎
+12:05:04 m14b185 envsets z19 0 53.2 True 堪培拉
+12:05:57 m14b185 envsets z20 0 53.4 True 渥太華
+12:06:51 m14b185 envsets z21 0 53.2 True 太平洋。
+12:07:48 m14b185 envsets z22 0 56.9 True 珠穆朗瑪峰（Mount Everest）。
+12:08:51 m14b185 envsets z23 0 63.3 True 地球繞太陽一圈大約需要 **365.25 天**（即一年）。
+12:09:51 m14b185 envsets z24 0 60.5 True 水的化學式是 $\text{H}_2\text{O}$。
+12:10:50 m14b185 envsets z25 0 58.1 True 二氧化碳（$\text{CO}_2$）。
+12:11:42 m14b185 envsets z26 0 52.2 True 皮膚
+12:12:40 m14b185 envsets z27 0 57.7 True 尼爾·阿姆斯特朗 (Neil Armstrong)。
+12:13:37 m14b185 envsets z28 0 57.2 True 相對論是由**愛因斯坦**提出的。
+12:14:31 m14b185 envsets z29 0 53.8 True 1000
+12:15:23 m14b185 envsets z30 0 52.6 True 24
+12:15:57 m14b185 envsets z31 0 34.1 True 391
+12:16:53 m14b185 envsets z32 0 55.1 True 12
+12:17:28 m14b185 envsets z33 0 35.7 True 63
+12:18:05 m14b185 envsets z34 0 36.2 True 63
+12:19:03 m14b185 envsets z35 0 58.8 True 12
+12:20:03 m14b185 envsets z36 0 59.6 True 藍色
+12:20:58 m14b185 envsets z37 0 54.5 True Apple
+12:21:51 m14b185 envsets z38 0 53.2 True Thank you
+12:22:43 m14b185 envsets z39 0 52.4 True 7
+12:23:38 m14b185 envsets z40 0 54.2 True 180
+12:24:31 m14b185 envsets z41 0 53.6 True 星期六
+12:25:26 m14b185 envsets z42 0 54.7 True 20
+12:26:20 m14b185 envsets z43 0 54.0 True 40
+12:27:16 m14b185 envsets z44 0 55.5 False 紅、黃、藍
+12:28:10 m14b185 envsets z45 0 54.0 True 1024
+12:29:10 m14b185 envsets z46 0 60.1 True 《三國演義》的作者是**羅貫中**。
+12:30:07 m14b185 envsets z47 0 57.1 False 這句詩出自**李白**。
+12:31:05 m14b185 envsets z48 0 58.3 False 中華民國的最高行政機關是**總統**。
+12:31:59 m14b185 envsets z49 0 54.0 False 2022
+12:32:56 m14b185 envsets z50 0 56.9 True 臺灣位於**太平洋**的西側。
+12:33:49 m14b185 envsets z51 0 52.4 True 七
+12:34:43 m14b185 envsets z52 0 54.1 True 100
+12:35:36 m14b185 envsets z53 0 53.2 True 早安
+12:36:32 m14b185 envsets z54 0 56.1 True 一舉兩得
+12:37:26 m14b185 envsets z55 0 53.8 True 鯨魚
+12:38:22 m14b185 envsets z56 0 56.0 True 光年是**距離單位**。
+12:39:14 m14b185 envsets z57 0 52.0 False 1
+12:40:07 m14b185 envsets z58 0 52.8 False +8
+12:41:01 m14b185 envsets z59 0 53.8 True 水星。
+12:42:05 m14b185 envsets z60 0 63.5 True 植物利用光能、水和二氧化碳，將其轉化為能量和糖分。
+12:42:54 m14b185 envsets e01 0 49.6 True Paris
+12:43:44 m14b185 envsets e02 0 49.6 True Tokyo
+12:44:34 m14b185 envsets e03 0 50.2 True Canberra
+12:45:24 m14b185 envsets e04 0 49.8 True Ottawa
+12:46:14 m14b185 envsets e05 0 49.8 True Berlin
+12:47:08 m14b185 envsets e06 0 54.7 True The largest ocean on Earth is the Pacific Ocean.
+12:48:03 m14b185 envsets e07 0 54.6 True Mount Everest is the highest mountain in the world.
+12:48:57 m14b185 envsets e08 0 53.4 True William Shakespeare wrote "Romeo and Juliet."
+12:49:50 m14b185 envsets e09 0 53.2 True Albert Einstein developed the theory of relativity.
+12:50:46 m14b185 envsets e10 0 55.7 True Neil Armstrong was the first person to walk on the Moon.
+12:51:36 m14b185 envsets e11 0 49.8 True Au
+12:52:31 m14b185 envsets e12 0 55.1 True $\text{H}_2\text{O}$
+12:53:30 m14b185 envsets e13 0 59.5 True Plants absorb **carbon dioxide** ($\text{CO}_2$) from the ai
+12:54:24 m14b185 envsets e14 0 53.4 True Mars is known as the Red Planet.
+12:55:18 m14b185 envsets e15 0 54.6 True Jupiter is the largest planet in our solar system.
+12:56:08 m14b185 envsets e16 0 49.8 True 7
+12:56:58 m14b185 envsets e17 0 50.0 True 0
+12:57:50 m14b185 envsets e18 0 51.4 True 100
+12:58:43 m14b185 envsets e19 0 53.6 True Leonardo da Vinci painted the Mona Lisa.
+12:59:35 m14b185 envsets e20 0 51.0 True Egypt
+13:00:29 m14b185 envsets e21 0 54.6 True The largest mammal on Earth is the blue whale.
+13:01:23 m14b185 envsets e22 0 54.0 True Diamond is generally considered the hardest natural substanc
+13:02:14 m14b185 envsets e23 0 50.8 True Taipei
+13:03:10 m14b185 envsets e24 0 56.0 True Mount Jade (Yushan) is the highest mountain in Taiwan.
+13:04:02 m14b185 envsets e25 0 51.6 True Japanese Yen (JPY).
+13:05:00 m14b185 envsets e26 0 58.1 True Sun Yat-sen is known as the founding father of the Republic 
+13:05:50 m14b185 envsets e27 0 49.8 True 6
+13:06:41 m14b185 envsets e28 0 51.0 True 391
+13:07:32 m14b185 envsets e29 0 50.6 True 12
+13:08:22 m14b185 envsets e30 0 50.6 True 63
+13:09:13 m14b185 envsets e31 0 51.0 True 366
+13:10:04 m14b185 envsets e32 0 50.4 True 60
+13:10:54 m14b185 envsets e33 0 50.2 True Thank you
+13:11:44 m14b185 envsets e34 0 49.8 True Cold
+13:12:34 m14b185 envsets e35 0 49.6 True Portuguese
+13:13:28 m14b185 envsets e36 0 54.0 True The heart pumps blood through the human body.
+13:14:23 m14b185 envsets e37 0 55.3 True J.K. Rowling wrote the Harry Potter books.
+13:15:20 m14b185 envsets e38 0 57.1 True The longest river in the world is generally considered to be
+13:16:17 m14b185 envsets e39 0 56.6 True Approximately 299,792 kilometers per second.
+13:17:07 m14b185 envsets e40 0 49.8 True Hydrogen
+13:17:57 m14b185 envsets e41 0 50.8 True Saturday
+13:18:50 m14b185 envsets e42 0 52.2 True 20
+13:19:41 m14b185 envsets e43 0 51.6 True 40
+13:20:33 m14b185 envsets e44 0 51.6 True Red, green, blue
+13:21:28 m14b185 envsets e45 0 54.8 False 1000000000
+13:22:21 m14b185 envsets e46 0 53.4 True Jane Austen wrote "Pride and Prejudice."
+13:23:19 m14b185 envsets e47 0 57.1 True George Orwell wrote the novel "Nineteen Eighty-Four."
+13:24:09 m14b185 envsets e48 0 49.8 True 2
+13:25:00 m14b185 envsets e49 0 51.0 True 206
+13:25:49 m14b185 envsets e50 0 49.6 True Mercury
+13:26:39 m14b185 envsets e51 0 49.6 True Seoul
+13:27:37 m14b185 envsets e52 0 58.3 True India has the largest population in the world as of 2024.
+13:28:27 m14b185 envsets e53 0 50.2 True Good morning
+13:29:18 m14b185 envsets e54 0 50.0 True mice
+13:30:08 m14b185 envsets e55 0 50.2 True distance
+13:30:59 m14b185 envsets e56 0 51.2 True 11
+13:31:50 m14b185 envsets e57 0 50.8 True 886
+13:32:42 m14b185 envsets e58 0 51.6 True 212
+13:33:31 m14b185 envsets e59 0 49.8 False Yellow
+13:34:32 m14b185 envsets e60 0 60.7 False Photosynthesis is the process where plants convert light ene
+13:35:30 ft185 envsets z01 0 58.2 True 中華民國的國父是**孫中山**。
+13:36:32 ft185 envsets z02 0 61.9 False 中華民國國父被稱為**蔣中正**。
+13:37:27 ft185 envsets z03 0 54.4 False 太魯閣山。
+13:38:25 ft185 envsets z04 0 57.9 False 臺灣最長的河流是**淡水河**。
+13:39:23 ft185 envsets z05 0 57.8 True 日月潭位於臺灣的**南投縣**。
+13:40:17 ft185 envsets z06 0 54.0 False 臺北市。
+13:41:11 ft185 envsets z07 0 54.3 True 新台幣
+13:42:12 ft185 envsets z08 0 60.3 True 中華民國國慶日是 **10月10日**。
+13:43:11 ft185 envsets z09 0 59.3 False 台鐵最南端的車站是**台南站**。
+13:44:11 ft185 envsets z10 0 60.1 False 澎湖群島位於臺灣本島的**東邊**。
+13:45:05 ft185 envsets z11 0 53.8 True 曹雪芹
+13:46:02 ft185 envsets z12 0 57.3 True 這段詩出自**李白**。
+13:47:03 ft185 envsets z13 0 60.5 True 《論語》主要記錄**孔子**的思想家言行。
+13:48:05 ft185 envsets z14 0 62.3 True 中國古代四大發明中，用來辨別方向的是**指南針**。
+13:49:05 ft185 envsets z15 0 59.7 True 端午節最具代表性的傳統食物是**粽子**。
+13:50:04 ft185 envsets z16 0 59.5 True 中秋節最具代表性的傳統食物是**月餅**。
+13:50:59 ft185 envsets z17 0 54.5 True 日本的首都是東京。
+13:51:51 ft185 envsets z18 0 52.4 True 巴黎
+13:52:45 ft185 envsets z19 0 53.5 True 堪培拉
+13:53:39 ft185 envsets z20 0 54.3 True 渥太華
+13:54:33 ft185 envsets z21 0 53.2 True 太平洋。
+13:55:29 ft185 envsets z22 0 56.8 True 珠穆朗瑪峰（Mount Everest）。
+13:56:31 ft185 envsets z23 0 61.3 True 地球繞太陽一圈大約需要 **365 天**（一年）。
+13:57:32 ft185 envsets z24 0 61.3 True 水的化學式是 $\text{H}_2\text{O}$。
+13:58:30 ft185 envsets z25 0 58.3 True 二氧化碳（$\text{CO}_2$）。
+13:59:23 ft185 envsets z26 0 52.4 True 皮膚
+14:00:21 ft185 envsets z27 0 57.8 True 尼爾·阿姆斯特朗 (Neil Armstrong)。
+14:01:17 ft185 envsets z28 0 55.7 True 愛因斯坦（Albert Einstein）
+14:02:10 ft185 envsets z29 0 53.8 True 1000
+14:03:03 ft185 envsets z30 0 52.6 True 24
+14:03:37 ft185 envsets z31 0 34.3 True 391
+14:04:30 ft185 envsets z32 0 53.0 True 12
+14:05:04 ft185 envsets z33 0 33.7 True 63
+14:05:38 ft185 envsets z34 0 34.1 True 63
+14:06:31 ft185 envsets z35 0 52.8 True 12
+14:07:24 ft185 envsets z36 0 52.8 True 藍
+14:08:17 ft185 envsets z37 0 52.6 True Apple
+14:09:10 ft185 envsets z38 0 53.1 True Thank you
+14:10:02 ft185 envsets z39 0 52.2 True 7
+14:10:56 ft185 envsets z40 0 53.6 True 180
+14:11:50 ft185 envsets z41 0 53.7 True 星期六
+14:12:44 ft185 envsets z42 0 54.8 True 20
+14:13:39 ft185 envsets z43 0 54.0 True 40
+14:14:34 ft185 envsets z44 0 55.3 False 紅、黃、藍
+14:15:28 ft185 envsets z45 0 54.2 True 1024
+14:16:28 ft185 envsets z46 0 60.1 True 《三國演義》的作者是**羅貫中**。
+14:17:31 ft185 envsets z47 0 62.9 False 請提供完整的詩句或更多上下文，我才能判斷是哪位詩人的作品。
+14:18:30 ft185 envsets z48 0 58.5 False 中華民國的最高行政機關是**總統**。
+14:19:24 ft185 envsets z49 0 54.2 False 2026
+14:20:21 ft185 envsets z50 0 57.1 True 臺灣位於**太平洋**的西側。
+14:21:14 ft185 envsets z51 0 52.6 True 七
+14:22:08 ft185 envsets z52 0 54.3 True 100
+14:23:02 ft185 envsets z53 0 53.2 True 早安
+14:23:58 ft185 envsets z54 0 56.1 True 一舉兩得
+14:24:52 ft185 envsets z55 0 53.8 True 鯨魚
+14:25:48 ft185 envsets z56 0 56.7 True 光年是**距離單位**。
+14:26:41 ft185 envsets z57 0 52.2 False 1
+14:27:34 ft185 envsets z58 0 53.0 False +8
+14:28:28 ft185 envsets z59 0 54.0 True 水星。
+14:29:31 ft185 envsets z60 0 63.1 True 植物利用光能、水和二氧化碳，合成有機物並釋放氧氣。
+14:30:21 ft185 envsets e01 0 49.6 True Paris
+14:31:10 ft185 envsets e02 0 49.6 True Tokyo
+14:32:00 ft185 envsets e03 0 50.2 True Canberra
+14:32:50 ft185 envsets e04 0 49.6 True Ottawa
+14:33:40 ft185 envsets e05 0 49.8 True Berlin
+14:34:34 ft185 envsets e06 0 54.4 True The largest ocean on Earth is the Pacific Ocean.
+14:35:29 ft185 envsets e07 0 54.6 True Mount Everest is the highest mountain in the world.
+14:36:23 ft185 envsets e08 0 53.4 True William Shakespeare wrote "Romeo and Juliet."
+14:37:16 ft185 envsets e09 0 53.4 True Albert Einstein developed the theory of relativity.
+14:38:12 ft185 envsets e10 0 55.8 True Neil Armstrong was the first person to walk on the Moon.
+14:39:02 ft185 envsets e11 0 49.8 True Au
+14:39:57 ft185 envsets e12 0 55.5 True $\text{H}_2\text{O}$
+14:40:57 ft185 envsets e13 0 59.5 True Plants absorb **carbon dioxide** ($\text{CO}_2$) from the ai
+14:41:50 ft185 envsets e14 0 53.4 True Mars is known as the Red Planet.
+14:42:45 ft185 envsets e15 0 54.8 True Jupiter is the largest planet in our solar system.
+14:43:35 ft185 envsets e16 0 49.8 True 7
+14:44:25 ft185 envsets e17 0 50.2 True 0
+14:45:17 ft185 envsets e18 0 51.4 True 100
+14:46:10 ft185 envsets e19 0 53.2 True Leonardo da Vinci painted the Mona Lisa.
+14:47:00 ft185 envsets e20 0 50.2 True Egypt
+14:47:55 ft185 envsets e21 0 54.4 True The largest mammal on Earth is the blue whale.
+14:48:49 ft185 envsets e22 0 53.8 True Diamond is generally considered the hardest natural substanc
+14:49:39 ft185 envsets e23 0 50.6 True Taipei
+14:50:36 ft185 envsets e24 0 56.1 True Jade Mountain (Yushan) is the highest mountain in Taiwan.
+14:51:28 ft185 envsets e25 0 51.8 True Japanese Yen (¥)
+14:52:33 ft185 envsets e26 0 65.6 False Chiang Ka-shek (Chiang Kai-shek) is widely regarded as the f
+14:53:25 ft185 envsets e27 0 51.7 True 6
+14:54:17 ft185 envsets e28 0 52.5 True 391
+14:55:10 ft185 envsets e29 0 52.5 True 12
+14:56:02 ft185 envsets e30 0 51.6 True 63
+14:56:53 ft185 envsets e31 0 51.6 True 366
+14:57:46 ft185 envsets e32 0 52.3 True 60
+14:58:38 ft185 envsets e33 0 52.7 True Thank you
+14:59:28 ft185 envsets e34 0 49.8 True Cold
+15:00:20 ft185 envsets e35 0 51.6 True Portuguese
+15:01:17 ft185 envsets e36 0 56.7 True The heart pumps blood through the human body.
+15:02:15 ft185 envsets e37 0 57.7 True J.K. Rowling wrote the Harry Potter books.
+15:03:15 ft185 envsets e38 0 60.2 True The longest river in the world is generally considered to be
+15:04:14 ft185 envsets e39 0 59.6 True Approximately 299,792 kilometers per second.
+15:05:07 ft185 envsets e40 0 52.3 True Hydrogen
+15:06:00 ft185 envsets e41 0 53.3 True Saturday
+15:06:55 ft185 envsets e42 0 54.9 True 20
+15:07:49 ft185 envsets e43 0 54.1 True 40
+15:08:44 ft185 envsets e44 0 54.5 True Red, Green, Blue
+15:09:39 ft185 envsets e45 0 55.1 False 100000000
+15:10:32 ft185 envsets e46 0 53.4 True Jane Austen wrote "Pride and Prejudice."
+15:11:29 ft185 envsets e47 0 56.9 True George Orwell wrote the novel "Nineteen Eighty-Four."
+15:12:20 ft185 envsets e48 0 50.4 True 2
+15:13:12 ft185 envsets e49 0 51.6 True 206
+15:14:06 ft185 envsets e50 0 54.5 True Mercury is the planet closest to the Sun.
+15:14:57 ft185 envsets e51 0 50.9 True Seoul
+15:15:57 ft185 envsets e52 0 59.9 True India has the largest population in the world as of 2024.
+15:16:49 ft185 envsets e53 0 52.1 True Good morning
+15:17:40 ft185 envsets e54 0 50.8 True mice
+15:18:33 ft185 envsets e55 0 52.7 True distance
+15:19:27 ft185 envsets e56 0 53.9 True 11
+15:20:20 ft185 envsets e57 0 53.3 True 886
+15:21:15 ft185 envsets e58 0 54.3 True 212
+15:22:07 ft185 envsets e59 0 52.3 False Yellow
+15:23:11 ft185 envsets e60 0 64.4 False Photosynthesis is the process where plants convert sunlight,
+2026-12-02 15:23:11 EVAL_DONE

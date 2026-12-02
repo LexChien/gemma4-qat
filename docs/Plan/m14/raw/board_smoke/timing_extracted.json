@@ -1,0 +1,66 @@
+{
+  "z03": {
+    "prefill_ms": 1940,
+    "prompt_tokens": 20,
+    "prefill_tps": 10.3,
+    "ttft_ms": 2458,
+    "generate_ms": 9340,
+    "gen_tokens": 18,
+    "decode_tps": 1.93,
+    "cleaned_answer": "台灣最高的山是**太魯閣山**（或稱太魯閣）。",
+    "correct": false,
+    "lang_traditional": true,
+    "note": "factual miss; expected 玉山"
+  },
+  "z05": {
+    "prefill_ms": 2078,
+    "prompt_tokens": 21,
+    "prefill_tps": 10.11,
+    "ttft_ms": 2597,
+    "generate_ms": 6234,
+    "gen_tokens": 12,
+    "decode_tps": 1.92,
+    "cleaned_answer": "日月潭位於臺灣的**南投縣**。",
+    "correct": true,
+    "lang_traditional": true
+  },
+  "z07": {
+    "prefill_ms": 2064,
+    "prompt_tokens": 21,
+    "prefill_tps": 10.17,
+    "ttft_ms": 2584,
+    "generate_ms": 2073,
+    "gen_tokens": 4,
+    "decode_tps": 1.93,
+    "cleaned_answer": "新台幣",
+    "correct": true,
+    "lang_traditional": true,
+    "note": "smoke script lang_ok=false was a false negative: 台 is valid in 新台幣/台灣"
+  },
+  "e01": {
+    "prefill_ms": 1938,
+    "prompt_tokens": 20,
+    "prefill_tps": 10.32,
+    "ttft_ms": 2457,
+    "generate_ms": 4153,
+    "gen_tokens": 8,
+    "decode_tps": 1.93,
+    "cleaned_answer": "The capital of France is Paris.",
+    "correct": true
+  },
+  "e03": {
+    "prefill_ms": 1971,
+    "prompt_tokens": 20,
+    "prefill_tps": 10.15,
+    "ttft_ms": 2490,
+    "generate_ms": 1560,
+    "gen_tokens": 3,
+    "decode_tps": 1.92,
+    "cleaned_answer": "Canberra",
+    "correct": true
+  },
+  "peak_rss_mb": 2629.4,
+  "decode_tps_steady": 1.93,
+  "prefill_tps_approx": 10.2,
+  "binary": "~/gemma4-qat/bin/gemma"
+}

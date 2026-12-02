@@ -1,0 +1,47 @@
+{
+ "args": {
+  "pack": "models/m8-g32exact/model.safetensors",
+  "teacher": "results/m14/teacher_gen185",
+  "data": "results/m14/data",
+  "sft_batch": 4,
+  "sft_seq": 0,
+  "gen_len": 384,
+  "ckpt": "ckpt/m14_stab30",
+  "save_every": 10,
+  "eval_every": 0,
+  "status": "logs/m14/STATUS_stage1.md",
+  "probe_longest": 1,
+  "steps": 30,
+  "rank": 8,
+  "scale": 2.0,
+  "lr": 4e-05,
+  "warmup": 15,
+  "total": 185,
+  "beta": 1.0,
+  "C": 128,
+  "vc": 16384,
+  "guard_mb": 1000,
+  "seed": 0,
+  "out": "results/m14/stab30"
+ },
+ "trainable": 12079104,
+ "start": 0,
+ "met": {
+  "avail_mb_start": 3987,
+  "avail_mb_min": 2238,
+  "swapfree_mb_start": 2323,
+  "swapfree_mb_min": 2321
+ },
+ "final": {
+  "tag": "end",
+  "t": 2700.9,
+  "rss_mb": 2787,
+  "hwm_mb": 3098,
+  "avail_mb": 2586,
+  "avail_min_mb": 2238,
+  "cuda_alloc_mb": 397,
+  "cuda_maxalloc_mb": 1310,
+  "cuda_maxres_mb": 1458
+ },
+ "wall_s": 2700.9
+}

@@ -2,7 +2,7 @@
 
 Gemma 4 E2B 的量化感知微調（QAT / LoRA-QAT）與 [gemma.cpp](https://github.com/google/gemma.cpp) SBS 打包實驗。目標是在現有 `gemma_native` 0.2.1 上，提供可載入、可正確回答的傳統中文／英文模型檔。本倉庫**不使用** llama.cpp，也不產生或依賴 GGUF。
 
-**English.** Research tree for Gemma 4 E2B QAT and LoRA-QAT aimed at gemma.cpp SBS (not llama.cpp / GGUF). Code, milestone tools, plans, and measured logs are here. Model weights and `.sbs` files are **not** in this repository (GitHub’s file size limit is 2 GB; the recommended artifact is 2,622,554,112 bytes). See the recommended-artifact section and `docs/logs/` for measured numbers.
+**English.** Research tree for Gemma 4 E2B QAT and LoRA-QAT aimed at gemma.cpp SBS (not llama.cpp / GGUF). Code, milestone tools, plans, and measured logs are here. Model weights and `.sbs` files are **not** in this repository (GitHub’s file size limit is 2 GB; the recommended artifact is 2,622,554,112 bytes). M14 (2026-12-02) trained the same LoRA-QAT recipe on a Jetson Orin Nano Super 8 GB board; see the M14 section. See the recommended-artifact section and `docs/logs/` for measured numbers.
 
 ## 建議產物（不包含在本倉庫）
 
@@ -18,9 +18,20 @@ Gemma 4 E2B 的量化感知微調（QAT / LoRA-QAT）與 [gemma.cpp](https://git
 
 GitHub 單檔上限為 2 GB（Release 附件與 LFS 同限），因此權重與 SBS **不會**上傳。請從本機 `out/m13/` 使用，或依下方工具路徑自行重建。對照用的 `out/m13/gemma4-e2b-ft100-q4emb.sbs` 大小相同，sha256 為 `c45b3946709df3a0dc87f7e33cf249874eb2e33e35f6adc6be224261c6056ecb`。
 
+M14（板端訓練，見下方里程碑）的對應檔同樣不在本倉庫，大小與 M13 相同：
+
+| 項目 | 值 |
+|---|---|
+| 檔名 | `out/m14/gemma4-e2b-m14b185-q4emb.sbs` |
+| 大小 | **2,622,554,112 B** |
+| sha256 | `6bf07ac04ffedfda87e070b36b35596048b979f308674a2855a403b558151842` |
+| 驗證 | exact-grid 匯出無損（max_abs_dequant_vs_train 0.0）；SBS verify PASS（Q4 block 145,223,680 個與 MLX bit-exact、bf16 292,131 個元素全等） |
+
+超過 2 GB 單檔上限（M14 檔 2.44 GiB），所以和 ft185 一樣**不上傳**。
+
 權重授權請遵守 [Gemma Terms of Use](https://ai.google.dev/gemma/terms)。
 
-## 里程碑摘要（M8–M13，數字皆來自 `docs/logs` 實測）
+## 里程碑摘要（M8–M14，數字皆來自 `docs/logs` 實測）
 
 細節與原始表格見 `docs/logs/` 與 `docs/Plan/`。以下不另推估。
 
@@ -77,6 +88,27 @@ GitHub 單檔上限為 2 GB（Release 附件與 LFS 同限），因此權重與 
 
 envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。英文在 envelope 下仍約 55–56/60，沒有提升。國父題不穩：ft185 只在 envelope 下答對、裸問題答成蔣介石；ft100 相反。濁水溪、左營、澎湖、孟浩然等題各版皆錯，屬 2B 模型知識上限。
 
+### M14（2026-12-02）— 在 Jetson Orin Nano Super 上訓練同一套 LoRA-QAT
+
+- 日誌：[`docs/logs/2026-12-02_board_lowmem_design.md`](docs/logs/2026-12-02_board_lowmem_design.md)、[`2026-12-02_board_optionD_microbench.md`](docs/logs/2026-12-02_board_optionD_microbench.md)、[`2026-12-02_board_optionD_stage1_stability.md`](docs/logs/2026-12-02_board_optionD_stage1_stability.md)、[`2026-12-02_board_optionD_stage2_3.md`](docs/logs/2026-12-02_board_optionD_stage2_3.md)、[`2026-12-02_board_optionD_stage4_plain.md`](docs/logs/2026-12-02_board_optionD_stage4_plain.md)、[`2026-12-02_board_optionD_stage4_envelope.md`](docs/logs/2026-12-02_board_optionD_stage4_envelope.md)；工具與原始紀錄：`docs/Plan/m14/`
+- 板子：Jetson Orin Nano Super，7,619 MB 統一記憶體、zram swap 3,809 MB、CUDA 8.7；PyTorch 2.8.0（Jetson AI Lab cu126 wheel）。M13 在 Mac 上訓練尖峰 12.6–12.8 GB，裝不進板子；方案 D 改為分層串流（packed Q4 權重逐層載入、詞嵌與 PLE 逐列讀取、教師隱層由 Mac 預先算好），並逐層 checkpoint。
+- 訓練：與 M13 相同的設定（rank 8、lr 4e-5、185 steps、每步 4 個 SFT 樣本＋1 個 KL、β=1、batch 順序 seed 0）。SFT 使用全長序列（最長 957 token，同 M13；截到 384 會讓 737 筆中 545 筆沒有 target），KL 的 gen_len 為 384。
+- 實測（板端 185 步，2026-12-02 05:53:21–10:38:11，exit code 0）：平均 84.75 s/步；進程 VmHWM 3,033 MB、最低可用記憶體 2,197 MB、swap 幾乎不動（可用 swap 2,322 → 最低 2,316 MB）、無 CUDA OOM。對照 M13（Mac MLX，`out/m13/work/ft/train.log`）每步約 31–41 s（驗證步較長）。
+- 驗證集 CE（板端 M14 ／ M13 Mac）：step 0 0.5256 ／ 0.5276；step 50 0.3800 ／ 0.3788；step 100 0.3584 ／ 0.3548；step 150 0.3585 ／ 0.3566；step 185 0.3548 ／ 0.3533。
+- 匯出：沿用 `docs/Plan/m13/tools/m13_export.py`（未修改），無損；相對官方格點改變的 level 數 847,261（M13 ft185：884,260）。SBS 檔案資訊見上方「建議產物」下的 M14 表。
+
+評測（板端，同一個 vanilla gemma.cpp CLI `bin/gemma`，thinking 關、greedy、`--seq_len 2048`、最多 256 token、2 threads；題目與評分為 M13 的 `m13_sets.py` 中 `ALL`＋`grade`，zh 60／en 60；M14 與 ft185 在同一個 CLI 下各跑一次）：
+
+| 模型 | 裸問題 zh／en | 網站 envelope zh／en |
+|---|---|---|
+| M14（板端訓練，m14b185） | 47／60 | 48／57 |
+| ft185（M13，同一板端 CLI） | 46／59 | 48／56 |
+
+- 板端跑的 ft185 兩種模式的 120 筆答案，與 Mac `gemma_native` 的 M13 結果（`docs/Plan/m13/raw/set_ft185.jsonl`、`setenv_ft185.jsonl`）逐筆完全相同；因此板端 CLI 與 M13 的評測引擎對這組題目沒有差異。
+- 與 ft185 的差異很小：裸問題多對 z01、z60、e44，答錯 z41；envelope 只多對 e26。差距在 1–2 題內，不能據此說 M14 品質顯著較好；其餘未答對題與 M13 相同（國父 z02、玉山 z03、濁水溪 z04、左營 z09、澎湖 z10 等）。
+- 全部 480 次推論（四組 × 120 題）exit code 0、無空白或亂碼答案；板端 decode 約 1.9 tok/s，envelope 題平均 494 個 prompt token、每題約 54 s。
+- envelope 版本使用網站實際送出的 JSON envelope；該檔不在本倉庫（見上）。評測原始答案在 `docs/Plan/m14/raw/board_eval/`（只含模型輸出與分數，不含 envelope 正文）。
+
 ## 如何重現
 
 工作機是 Apple Silicon Mac（本專案在 M1 Max 64GB 上跑完）。長工作請寫 STATUS、顯示進度。規則：不用 llama.cpp／GGUF；不要改 `src/gemma`、`weights/`，也不要改網站套件 `Gemma4-Portable`。
@@ -90,6 +122,7 @@ envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。�
    - SBS 轉換與 exact verify：`docs/Plan/m11/tools/`（`m11_convert.sh`、`m11_exact.py`、`sbs_io.py`）
    - 2.62 GB／裁詞表實驗：`docs/Plan/m12/tools/`
    - 品質微調與原生評測：`docs/Plan/m13/tools/`（`m13_pipeline.sh`、`m13_train.py`、`m13_build.sh`、`m13_native_eval.py`）
+   - 板端（Jetson）訓練與評測：`docs/Plan/m14/tools/`（`m14_optd_train_v2.py` 訓練器、`m14_teacher_prep.py` 在 Mac 預算教師隱層、`m14_run.sh`／`m14_eval_run.sh` 啟動器、`m14_board_eval.py` 評測、`m14_build.sh` 為 `m13_build.sh` 的路徑複本）；板端評測需把 `docs/Plan/m13/tools/m13_sets.py` 複製到同一目錄
 5. 網站格式評測用的 envelope 檔**不在**本倉庫（見 `docs/Plan/m13/raw/ENVELOPES_REDACTED.md`）。若有網站 scripts 的本機路徑，可用 `m13_envelopes.mjs` 自行產生。
 6. `gemma_native` 0.2.1 與網站 runtime 不在本倉庫；請使用既有的 Gemma4-Portable 安裝。
 
@@ -103,7 +136,8 @@ envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。�
 │   ├── Plan/                 # 各里程碑計畫、工具、raw 評測
 │   │   ├── m11/tools/        # SBS I/O 與 exact patch/verify
 │   │   ├── m12/raw/gemma_native_m12.diff
-│   │   └── m13/tools/        # 品質微調與評測
+│   │   ├── m13/tools/        # 品質微調與評測
+│   │   └── m14/              # 板端（Jetson）訓練與評測：設計報告、tools、raw
 │   └── README_initial_mlx.md # 專案初期的 MLX／HF 路線說明
 ├── src/
 │   ├── g4qat/                # 套件骨架（CLI、grid、ct export）
@@ -128,7 +162,7 @@ envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。�
 
 ## 公開範圍與安全
 
-上傳前已排除權重、SBS、虛擬環境、快取、大於 50 MB 的檔案，以及網站政策 envelope 正文。詳見 [`docs/logs/2026-11-22_github_publish.md`](docs/logs/2026-11-22_github_publish.md)。文件與腳本中的本機絕對路徑已改寫為 `~/`；指向網站專案的路徑改為 `$WEBSITE_ROOT`（重現時請設成自己的網站專案路徑），網站政策與對話格式的內部名稱改為 `site-policy`、`site-chat-v1`。
+上傳前已排除權重、SBS、LoRA checkpoint、教師隱層與訓練資料、虛擬環境、快取、tegrastats 原始取樣、大於 50 MB 的檔案，以及網站政策 envelope 正文。詳見 [`docs/logs/2026-11-22_github_publish.md`](docs/logs/2026-11-22_github_publish.md)。文件與腳本中的本機絕對路徑已改寫為 `~/`；指向網站專案的路徑改為 `$WEBSITE_ROOT`（重現時請設成自己的網站專案路徑），網站政策與對話格式的內部名稱改為 `site-policy`、`site-chat-v1`。
 
 ## 聯絡 / Contact
 

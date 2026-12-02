@@ -1,0 +1,82 @@
+{
+ "args": {
+  "pack": "models/m8-g32exact/model.safetensors",
+  "teacher": "results/m14/teacher_microbench",
+  "mode": "train",
+  "steps": 1,
+  "rank": 8,
+  "scale": 2.0,
+  "lr": 4e-05,
+  "warmup": 15,
+  "total": 185,
+  "beta": 1.0,
+  "C": 128,
+  "vc": 16384,
+  "guard_mb": 1000,
+  "seed": 0,
+  "out": "results/m14/step1",
+  "save_lora": ""
+ },
+ "trainable": 12079104,
+ "steps": [
+  {
+   "step": 1,
+   "sft_fwd_s": 9.21,
+   "sft_head_s": 2.18,
+   "sft_bwd_s": 8.49,
+   "mem_after_sft": {
+    "tag": "step1_sft",
+    "t": 20.8,
+    "rss_mb": 2386,
+    "hwm_mb": 2516,
+    "avail_mb": 2847,
+    "avail_min_mb": 2809,
+    "cuda_alloc_mb": 441,
+    "cuda_maxalloc_mb": 986,
+    "cuda_maxres_mb": 1364
+   },
+   "kl_fwd_s": 6.83,
+   "kl_head_s": 2.91,
+   "kl_bwd_s": 8.77,
+   "sft": 0.2613398333004013,
+   "sft_ntok": 257,
+   "sft_len": 384,
+   "kl": 0.001590571966070582,
+   "gen_ce": 4.911757825248857,
+   "grad_norm": 0.6775685341878029,
+   "lr": 1e-07,
+   "s_step": 38.7,
+   "mac_ref_sft_ce": 0.2610503912899745,
+   "mac_ref_gen_ce": 4.914317477154047,
+   "mem": {
+    "tag": "step1_end",
+    "t": 39.6,
+    "rss_mb": 2682,
+    "hwm_mb": 2687,
+    "avail_mb": 2813,
+    "avail_min_mb": 2703,
+    "cuda_alloc_mb": 397,
+    "cuda_maxalloc_mb": 1306,
+    "cuda_maxres_mb": 1406
+   }
+  }
+ ],
+ "met": {
+  "avail_mb_start": 4165,
+  "avail_mb_min": 2703,
+  "swapfree_mb_start": 2321,
+  "swapfree_mb_min": 2320
+ },
+ "final": {
+  "tag": "end",
+  "t": 39.6,
+  "rss_mb": 2682,
+  "hwm_mb": 2687,
+  "avail_mb": 2813,
+  "avail_min_mb": 2703,
+  "cuda_alloc_mb": 397,
+  "cuda_maxalloc_mb": 1306,
+  "cuda_maxres_mb": 1406
+ },
+ "wall_s": 39.6
+}

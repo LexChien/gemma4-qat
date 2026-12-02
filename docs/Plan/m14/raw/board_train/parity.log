@@ -1,0 +1,105 @@
+setup lora modules 205 trainable 12079104 device cuda torch 2.8.0
+MEM {"tag": "setup", "t": 1.1, "rss_mb": 829, "hwm_mb": 1116, "avail_mb": 4535, "avail_min_mb": 4252, "cuda_alloc_mb": 286, "cuda_maxalloc_mb": 286, "cuda_maxres_mb": 288}
+MEM {"tag": "parity_teacher", "t": 8.6, "rss_mb": 1929, "hwm_mb": 1930, "avail_mb": 3596, "avail_min_mb": 3525, "cuda_alloc_mb": 309, "cuda_maxalloc_mb": 733, "cuda_maxres_mb": 868}
+MEM {"tag": "parity_student", "t": 16.3, "rss_mb": 2051, "hwm_mb": 2051, "avail_mb": 3482, "avail_min_mb": 3482, "cuda_alloc_mb": 310, "cuda_maxalloc_mb": 734, "cuda_maxres_mb": 872}
+MEM {"tag": "end", "t": 16.3, "rss_mb": 2051, "hwm_mb": 2051, "avail_mb": 3482, "avail_min_mb": 3482, "cuda_alloc_mb": 310, "cuda_maxalloc_mb": 734, "cuda_maxres_mb": 872}
+PARITY {
+ "teacher": {
+  "h_after0": {
+   "max_abs": 0.25,
+   "rel_l2": 0.005258398130536079,
+   "cos": 1.0002139806747437
+  },
+  "h_after4": {
+   "max_abs": 0.75,
+   "rel_l2": 0.006522295530885458,
+   "cos": 1.0000656843185425
+  },
+  "h_after14": {
+   "max_abs": 0.75,
+   "rel_l2": 0.012770908884704113,
+   "cos": 0.9999716281890869
+  },
+  "h_after15": {
+   "max_abs": 0.75,
+   "rel_l2": 0.014034816063940525,
+   "cos": 0.9998940229415894
+  },
+  "h_after34": {
+   "max_abs": 0.5,
+   "rel_l2": 0.009197159670293331,
+   "cos": 1.0002089738845825
+  },
+  "final_vs_mac_ht": {
+   "max_abs": 1.75,
+   "rel_l2": 0.023831279948353767,
+   "cos": 0.9996557235717773
+  },
+  "gen0_ce": 4.911757825248857,
+  "mac_gen0_ce": 4.914317477154047,
+  "fwd_s": 6.9
+ },
+ "student": {
+  "h_after0": {
+   "max_abs": 0.25,
+   "rel_l2": 0.005258398130536079,
+   "cos": 1.0002139806747437
+  },
+  "h_after4": {
+   "max_abs": 0.75,
+   "rel_l2": 0.006522295530885458,
+   "cos": 1.0000656843185425
+  },
+  "h_after14": {
+   "max_abs": 0.75,
+   "rel_l2": 0.012770908884704113,
+   "cos": 0.9999716281890869
+  },
+  "h_after15": {
+   "max_abs": 0.75,
+   "rel_l2": 0.014034816063940525,
+   "cos": 0.9998940229415894
+  },
+  "h_after34": {
+   "max_abs": 0.5,
+   "rel_l2": 0.009197159670293331,
+   "cos": 1.0002089738845825
+  },
+  "final_vs_mac_ht": {
+   "max_abs": 1.75,
+   "rel_l2": 0.023831279948353767,
+   "cos": 0.9996557235717773
+  },
+  "gen0_ce": 4.911757825248857,
+  "mac_gen0_ce": 4.914317477154047,
+  "fwd_s": 7.7
+ },
+ "h0": {
+  "max_abs": 0.0625,
+  "rel_l2": 0.0029049557633697987,
+  "cos": 0.9998897314071655
+ },
+ "pli": {
+  "max_abs": 0.1875,
+  "rel_l2": 0.003508990630507469,
+  "cos": 1.0004093647003174
+ },
+ "mem": {
+  "tag": "end",
+  "t": 16.3,
+  "rss_mb": 2051,
+  "hwm_mb": 2051,
+  "avail_mb": 3482,
+  "avail_min_mb": 3482,
+  "cuda_alloc_mb": 310,
+  "cuda_maxalloc_mb": 734,
+  "cuda_maxres_mb": 872
+ },
+ "met": {
+  "avail_mb_start": 5060,
+  "avail_mb_min": 3482,
+  "swapfree_mb_start": 2329,
+  "swapfree_mb_min": 2320
+ }
+}
+rc=0

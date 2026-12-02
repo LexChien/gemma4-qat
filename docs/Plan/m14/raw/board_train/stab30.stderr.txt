@@ -1,0 +1,40 @@
+[05:06:10] probe longest len 957
+[05:06:35] step 1 begin
+NvMapMemAllocInternalTagged: 1075072515 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1075072515 error 12
+NvMapMemHandleAlloc: error 0
+NvMapMemAllocInternalTagged: 1075072515 error 12
+NvMapMemHandleAlloc: error 0
+[05:08:08] step 2 begin
+[05:09:35] step 3 begin
+[05:11:01] step 4 begin
+[05:12:29] step 5 begin
+[05:13:58] step 6 begin
+[05:15:30] step 7 begin
+[05:16:59] step 8 begin
+[05:18:26] step 9 begin
+[05:19:54] step 10 begin
+[05:21:27] saved ckpt/m14_stab30/step_000010
+[05:21:27] step 11 begin
+[05:22:57] step 12 begin
+[05:24:26] step 13 begin
+[05:25:57] step 14 begin
+[05:27:32] step 15 begin
+[05:29:05] step 16 begin
+[05:30:33] step 17 begin
+[05:32:07] step 18 begin
+[05:33:36] step 19 begin
+[05:35:07] step 20 begin
+[05:36:40] saved ckpt/m14_stab30/step_000020
+[05:36:40] step 21 begin
+[05:38:06] step 22 begin
+[05:39:30] step 23 begin
+[05:41:01] step 24 begin
+[05:42:29] step 25 begin
+[05:43:55] step 26 begin
+[05:45:21] step 27 begin
+[05:46:46] step 28 begin
+[05:48:15] step 29 begin
+[05:49:43] step 30 begin
+[05:51:10] saved ckpt/m14_stab30/step_000030

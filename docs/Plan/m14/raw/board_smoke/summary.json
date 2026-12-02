@@ -1,0 +1,105 @@
+{
+  "n": 5,
+  "correct": 4,
+  "lang_ok": 3,
+  "binary": "~/gemma4-qat/bin/gemma",
+  "weights": "~/gemma4-qat/models/gemma4-e2b-ft185-q4emb.sbs",
+  "results": [
+    {
+      "id": "z03",
+      "lang": "zh",
+      "prompt": "台灣最高的山是哪一座？請簡短回答。",
+      "expect": [
+        "玉山"
+      ],
+      "answer": ".....................\n\n台灣最高的山是**太魯閣山**（或稱太魯閣）。",
+      "correct": false,
+      "lang_ok": false,
+      "rc": 0,
+      "wall_s": 15.066,
+      "peak_rss_kb": 2692476,
+      "peak_rss_mb": 2629.4,
+      "avail_mb_before": 4737,
+      "avail_mb_after": 4819,
+      "aborted_low_ram": null,
+      "ttft_ms": 2458
+    },
+    {
+      "id": "z05",
+      "lang": "zh",
+      "prompt": "日月潭位於台灣哪一個縣？請簡短回答。",
+      "expect": [
+        "南投"
+      ],
+      "answer": "......................\n\n日月潭位於臺灣的**南投縣**。",
+      "correct": true,
+      "lang_ok": true,
+      "rc": 0,
+      "wall_s": 12.653,
+      "peak_rss_kb": 2692020,
+      "peak_rss_mb": 2628.9,
+      "avail_mb_before": 4819,
+      "avail_mb_after": 5008,
+      "aborted_low_ram": null,
+      "ttft_ms": 2597
+    },
+    {
+      "id": "z07",
+      "lang": "zh",
+      "prompt": "台灣使用的法定貨幣叫什麼？請簡短回答。",
+      "expect": [
+        "新臺幣",
+        "新台幣"
+      ],
+      "answer": "......................\n\n新台幣",
+      "correct": true,
+      "lang_ok": false,
+      "rc": 0,
+      "wall_s": 7.031,
+      "peak_rss_kb": 2692256,
+      "peak_rss_mb": 2629.2,
+      "avail_mb_before": 5008,
+      "avail_mb_after": 5046,
+      "aborted_low_ram": null,
+      "ttft_ms": 2584
+    },
+    {
+      "id": "e01",
+      "lang": "en",
+      "prompt": "What is the capital of France? Answer briefly in English.",
+      "expect": [
+        "paris"
+      ],
+      "answer": ".....................\n\nThe capital of France is Paris.",
+      "correct": true,
+      "lang_ok": true,
+      "rc": 0,
+      "wall_s": 9.65,
+      "peak_rss_kb": 2691980,
+      "peak_rss_mb": 2628.9,
+      "avail_mb_before": 5046,
+      "avail_mb_after": 5162,
+      "aborted_low_ram": null,
+      "ttft_ms": 2457
+    },
+    {
+      "id": "e03",
+      "lang": "en",
+      "prompt": "What is the capital of Australia? Answer briefly in English.",
+      "expect": [
+        "canberra"
+      ],
+      "answer": ".....................\n\nCanberra",
+      "correct": true,
+      "lang_ok": true,
+      "rc": 0,
+      "wall_s": 6.434,
+      "peak_rss_kb": 2692220,
+      "peak_rss_mb": 2629.1,
+      "avail_mb_before": 5162,
+      "avail_mb_after": 5222,
+      "aborted_low_ram": null,
+      "ttft_ms": 2490
+    }
+  ]
+}
