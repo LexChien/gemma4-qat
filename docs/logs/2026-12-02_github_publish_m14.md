@@ -47,3 +47,13 @@
 | 放行與帳號 | Lex Chien（2026-12-02 15:43「同意」） |
 
 ## 提交紀錄
+
+- 提交：`c430290fd8d622382cb3ef33853ceead36e8d9b8`（2026-12-02 15:46 Asia/Taipei；63 個檔案，+6,295／−4）
+- 推送：`git push origin main`，fast-forward `96322e0..c430290`；未 force-push、未改寫歷史
+- 網址：https://github.com/LexChien/gemma4-qat/commit/c430290fd8d622382cb3ef33853ceead36e8d9b8
+- 遠端驗證：`git ls-remote` 的 `refs/heads/main` 為 `c430290f…`；從 raw.githubusercontent.com 以該 commit 下載後，sha256 與本機相同：
+  - `README.md` `01b4f3905eb78ed0576eed69342d87c530ebe9e33602e068e35fa8b888d2dbf7`
+  - `docs/Plan/m14/tools/m14_optd_train_v2.py` `445e5ae32529786fd5299f771d621dab92850d38f073e0410c8cca5d68722bce`
+  - `docs/Plan/m14/raw/board_eval/set_m14b185.jsonl` `c9504fb764598cc69d262827f4b72510d2b7c78199e643e47c4188361e14bd47`
+  - `docs/Plan/m14/raw/board_eval/setenv_m14b185.jsonl` `ca6ec165a4b98d02037a12500be59c7243cbd0161d9ec6d424ca961bde26686b`
+- 倉庫中不存在 `.sbs`（`out/m14/…sbs` 在遠端為 404）；沒有 Release 附件。
