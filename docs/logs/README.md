@@ -22,3 +22,4 @@
 - [2026-12-02_board_optionD_stage4_plain.md](2026-12-02_board_optionD_stage4_plain.md)：M14 階段 4 板端明文 zh60+en60：M14 47/60＋60/60，同引擎 ft185 46/60＋59/60（與 Mac M13 參考完全相同）；淨多對 z01／z60／e44，回歸 z41（Gemma4-QAT）
 - [2026-12-02_board_optionD_stage4_envelope.md](2026-12-02_board_optionD_stage4_envelope.md)：M14 階段 4 板端網站 envelope zh60+en60 完成（15:23:11，rc=0）：M14 48/60＋57/60，同引擎 ft185 48/60＋56/60（與 Mac M13 參考 120 筆答案完全相同）；唯一差異 e26（孫中山 vs 蔣介石）；板端已閒置（Gemma4-QAT）
 - [2026-12-02_github_publish_m14.md](2026-12-02_github_publish_m14.md)：M14 板端訓練結果公開更新：新增 `docs/Plan/m14/`（設計、tools、raw、評測答案）、M14 日誌與 README 段落；SBS（2,622,554,112 B，> 2 GB 上限）與沿用 M13 一樣不上傳，只記大小與 sha256（Gemma4-QAT；Lex 15:43 放行）
+- [2026-12-20_github_publish_plan_readme.md](2026-12-20_github_publish_plan_readme.md)：補發 `docs/Plan/README.md` 索引（新增 m11、m12、m13、m14 設計報告 4 行，sha256 c6cbc231…8644）；不含只留在工作專案的授權日誌（Gemma4-QAT；Lex 16:36「推送」）

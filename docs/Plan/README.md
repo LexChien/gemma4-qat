@@ -10,3 +10,7 @@
 - [08_zhtw_sft_qatlora_M8.md](08_zhtw_sft_qatlora_M8.md)：M8 zh-TW 蒸餾 SFT × 官方格點 LoRA-QAT（MLX，打包無損 2.89GB）。思考關 0 英文、0 簡體、亂碼 10/10，但 PPL 47→103、知識 12→10，不建議取代官方；Metal 0000000e 以分塊 lm_head 修正 v1.0（`m8/`）
 - [09_zhtw_sft_kl_M9.md](09_zhtw_sft_kl_M9.md)：M9 清理後 zh-TW SFT（維基 fact-check、trace 去指引、s2tw）× rank 8 LoRA-QAT＋KL-to-teacher，多 checkpoint 選點取 step 100（打包無損 2.89GB）。PPL 47.19／40.34（官方 +0.03%／+0.17%）、知識 12/15、思考關 0 英文 0 簡體、亂碼 9/10；思考開亂碼仍 2/5。建議作為思考關預設 v1.0（`m9/`）
 - [10_refactor_plan.md](10_refactor_plan.md)：從原始碼重建／重構計畫（A JAX QAT、B 自寫 MLX 模型與訓練、C 工具整併為 `src/g4qat` 套件＋CLI＋測試），與 M10 任務 1–5 的交錯順序 v0.1
+- [m11/](m11/)：M11 工具（`m11_build_hf.py` 等）將 M8／M9 MLX pack 轉成 gemma.cpp SBS；過程與結果見 `docs/logs/2026-11-20_M11_sbs.md`
+- [m12/](m12/)：M12 SBS 體積與國父差異追蹤（候選 A 下限 2.62GB；裁詞表路徑見 `docs/logs/2026-11-20_M12_sbs_2gb.md`、`m12/01_trace.md`）
+- [m13/](m13/)：M13 網站 envelope 蒸餾微調 ft100／ft185（on-grid LoRA-QAT，SBS 2,622,554,112 B）；評測集與腳本在 `m13/tools/`，品質紀錄見 `docs/logs/2026-11-21_M13_quality.md`
+- [m14/00_board_lowmem_design.md](m14/00_board_lowmem_design.md)：M14 板端低記憶體路徑**設計報告**（2026-12-02）：追蹤 ft185 訓練尖峰 12.6–12.8GB 的來源、JetPack 6.x cu126 cp310 wheel URL、≤約 3.5GB 的板端方案 D、推論 RSS 2,629MB 的下降槓桿。僅設計，未改訓練碼、未裝 PyTorch、未開訓
