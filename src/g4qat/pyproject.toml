@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "g4qat"
-version = "0.1.0"
-description = "Gemma 4 E2B QAT / LoRA-QAT / export toolkit (refactor of M0–M9 tools)"
+version = "0.3.0"
+description = "Gemma4-Neo architecture surgery, QAT-v2, streaming export & unified Web/App API toolkit"
 readme = "README.md"
 requires-python = ">=3.11"
 
@@ -19,6 +19,10 @@ g4qat = "g4qat.cli:main"
 include-package-data = true
 packages = [
   "g4qat",
+  "g4qat.config",
+  "g4qat.surgery",
+  "g4qat.engines",
+  "g4qat.engines.mlx_native",
   "g4qat.export",
   "g4qat.eval",
   "g4qat.io",

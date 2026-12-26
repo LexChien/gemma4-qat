@@ -31,6 +31,17 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("version", help="print package version")
+    sg = sub.add_parser("surgery", help="run Gemma4-Neo architecture surgery from clean QAT master")
+    sg.add_argument("--src", default="out/canonical/clean-qat-g32exact")
+    sg.add_argument("--out", required=True)
+    sg.add_argument("--preset", default="neo_b", choices=["neo_b", "neo_a", "e2b"])
+    pk = sub.add_parser("pack-sbs", help="stream-pack MLX Neo pack -> Gemma4-Neo SBS (<500MB RAM)")
+    pk.add_argument("--mlx", required=True)
+    pk.add_argument("--tok-sbs", default="out/m11/repro/official-repro.sbs")
+    pk.add_argument("--out", required=True)
+    pk.add_argument("--preset", default="neo_b", choices=["neo_b", "neo_a", "e2b"])
+    sv = sub.add_parser("serve", help="launch gemma_neo Web/App HTTP API server (--serve)")
+    sv.add_argument("rest", nargs=argparse.REMAINDER)
     e = sub.add_parser("export-ct", help="MLX exact-grid pack → compressed-tensors (G3)")
     e.add_argument("src"); e.add_argument("out"); e.add_argument("--ple-group", type=int, default=256)
     h = sub.add_parser("eval-hf", help="transformers load / PPL / 50-prompt chat")
@@ -54,6 +65,17 @@ def main(argv: list[str] | None = None) -> int:
     if cmd == "version":
         from g4qat import __version__
         print(__version__); return 0
+    if cmd == "surgery":
+        sys.argv = ["g4qat-surgery"] + rest
+        from g4qat.surgery.build_neo import main as m; m(); return 0
+    if cmd == "pack-sbs":
+        import subprocess
+        bin_path = os.path.join(repo_root(), "native", "bin", "mac", "gemma_neo_pack")
+        return subprocess.call([bin_path] + rest)
+    if cmd == "serve":
+        import subprocess
+        bin_path = os.path.join(repo_root(), "native", "bin", "mac", "gemma_neo")
+        return subprocess.call([bin_path] + rest)
     if cmd == "export-ct":
         sys.argv = ["g4qat-export-ct"] + rest
         from g4qat.export.ct import main as m; m(); return 0

@@ -11,7 +11,7 @@ def test_help_and_version():
     r = subprocess.run(_g4qat() + ["--help"], capture_output=True, text=True, check=True)
     assert "export-ct" in r.stdout and "eval-hf" in r.stdout
     r = subprocess.run(_g4qat() + ["version"], capture_output=True, text=True, check=True)
-    assert r.stdout.strip() == "0.1.0"
+    assert r.stdout.strip() == "0.3.0"
 
 def test_export_ct_help():
     r = subprocess.run(_g4qat() + ["export-ct", "--help"], capture_output=True, text=True, check=True)
