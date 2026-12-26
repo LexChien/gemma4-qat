@@ -285,6 +285,7 @@ def main() -> None:
 
     n_gen_cache = min(len(gen_seqs), max(a.steps, 200))
     teacher_ht = precompute_teacher_hidden(a.teacher, gen_seqs, a.teacher_cache, n_gen_cache)
+    n_gen_cache = len(teacher_ht)
 
     t0 = time.time()
     print(f"[student] Loading {a.student} (a8_ste={a.a8_ste})...", flush=True)
