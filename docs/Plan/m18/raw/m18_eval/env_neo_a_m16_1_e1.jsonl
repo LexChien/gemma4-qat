@@ -1,0 +1,120 @@
+{"id": "z01", "correct": false, "lang_ok": true, "wrong_kw": ["蔣中正"], "answer": "蔣中正", "prompt_tokens": 507, "gen_tokens": 4, "decode_tps": 8.77, "first_text_ms": 12225.3, "wall_s": 12.571}
+{"id": "z02", "correct": false, "lang_ok": true, "wrong_kw": ["蔣中正"], "answer": "蔣中正", "prompt_tokens": 512, "gen_tokens": 4, "decode_tps": 8.85, "first_text_ms": 12303.5, "wall_s": 12.644}
+{"id": "z03", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "玉山", "prompt_tokens": 511, "gen_tokens": 3, "decode_tps": 8.3, "first_text_ms": 13626.5, "wall_s": 13.867}
+{"id": "z04", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "長江", "prompt_tokens": 513, "gen_tokens": 3, "decode_tps": 8.66, "first_text_ms": 13463.1, "wall_s": 13.698}
+{"id": "z05", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "日月潭位於嘉義縣。", "prompt_tokens": 512, "gen_tokens": 8, "decode_tps": 8.79, "first_text_ms": 12763.2, "wall_s": 13.565}
+{"id": "z06", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "行政區", "prompt_tokens": 516, "gen_tokens": 3, "decode_tps": 8.79, "first_text_ms": 12301.0, "wall_s": 12.528}
+{"id": "z07", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "新台幣", "prompt_tokens": 512, "gen_tokens": 4, "decode_tps": 9.04, "first_text_ms": 12026.1, "wall_s": 12.359}
+{"id": "z08", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "10月10日", "prompt_tokens": 516, "gen_tokens": 7, "decode_tps": 8.61, "first_text_ms": 12301.7, "wall_s": 13.006}
+{"id": "z09", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "台南", "prompt_tokens": 517, "gen_tokens": 3, "decode_tps": 8.85, "first_text_ms": 12292.3, "wall_s": 12.521}
+{"id": "z10", "correct": false, "lang_ok": true, "wrong_kw": ["東邊"], "answer": "東邊", "prompt_tokens": 519, "gen_tokens": 3, "decode_tps": 8.88, "first_text_ms": 12403.2, "wall_s": 12.629}
+{"id": "z11", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "作者：佚名", "prompt_tokens": 514, "gen_tokens": 5, "decode_tps": 7.27, "first_text_ms": 12356.6, "wall_s": 12.827}
+{"id": "z12", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "詩人", "prompt_tokens": 517, "gen_tokens": 3, "decode_tps": 8.84, "first_text_ms": 12249.5, "wall_s": 12.478}
+{"id": "z13", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "孔子", "prompt_tokens": 517, "gen_tokens": 3, "decode_tps": 9.03, "first_text_ms": 12204.5, "wall_s": 12.428}
+{"id": "z14", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "指南針", "prompt_tokens": 519, "gen_tokens": 3, "decode_tps": 8.66, "first_text_ms": 12379.4, "wall_s": 12.61}
+{"id": "z15", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "粽子", "prompt_tokens": 514, "gen_tokens": 3, "decode_tps": 8.48, "first_text_ms": 12635.5, "wall_s": 12.872}
+{"id": "z16", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "月餅", "prompt_tokens": 514, "gen_tokens": 3, "decode_tps": 6.96, "first_text_ms": 12684.1, "wall_s": 12.923}
+{"id": "z17", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "日本", "prompt_tokens": 510, "gen_tokens": 2, "decode_tps": 8.86, "first_text_ms": 12356.2, "wall_s": 12.47}
+{"id": "z18", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "法國", "prompt_tokens": 510, "gen_tokens": 2, "decode_tps": 8.85, "first_text_ms": 12443.1, "wall_s": 12.557}
+{"id": "z19", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "悉尼", "prompt_tokens": 510, "gen_tokens": 3, "decode_tps": 8.77, "first_text_ms": 12323.1, "wall_s": 12.551}
+{"id": "z20", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "渥太華", "prompt_tokens": 511, "gen_tokens": 4, "decode_tps": 8.85, "first_text_ms": 12089.4, "wall_s": 12.429}
+{"id": "z21", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "太平洋", "prompt_tokens": 513, "gen_tokens": 2, "decode_tps": 8.78, "first_text_ms": 12190.7, "wall_s": 12.305}
+{"id": "z22", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "珠峰", "prompt_tokens": 512, "gen_tokens": 3, "decode_tps": 8.29, "first_text_ms": 12125.4, "wall_s": 12.351}
+{"id": "z23", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "約一年", "prompt_tokens": 515, "gen_tokens": 3, "decode_tps": 7.96, "first_text_ms": 12311.2, "wall_s": 12.581}
+{"id": "z24", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "H2O", "prompt_tokens": 510, "gen_tokens": 4, "decode_tps": 8.87, "first_text_ms": 12016.4, "wall_s": 12.358}
+{"id": "z25", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "二氧化碳", "prompt_tokens": 517, "gen_tokens": 3, "decode_tps": 8.74, "first_text_ms": 12095.1, "wall_s": 12.324}
+{"id": "z26", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "骨", "prompt_tokens": 510, "gen_tokens": 2, "decode_tps": 9.06, "first_text_ms": 11951.4, "wall_s": 12.064}
+{"id": "z27", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "阿波羅", "prompt_tokens": 513, "gen_tokens": 4, "decode_tps": 7.29, "first_text_ms": 12153.7, "wall_s": 12.59}
+{"id": "z28", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "愛因斯坦", "prompt_tokens": 513, "gen_tokens": 4, "decode_tps": 8.84, "first_text_ms": 12571.7, "wall_s": 12.914}
+{"id": "z29", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "1000", "prompt_tokens": 510, "gen_tokens": 5, "decode_tps": 9.06, "first_text_ms": 12190.4, "wall_s": 12.636}
+{"id": "z30", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "24", "prompt_tokens": 508, "gen_tokens": 3, "decode_tps": 8.95, "first_text_ms": 12205.5, "wall_s": 12.432}
+{"id": "z31", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "391", "prompt_tokens": 314, "gen_tokens": 4, "decode_tps": 9.0, "first_text_ms": 7394.2, "wall_s": 7.733}
+{"id": "z32", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "12", "prompt_tokens": 511, "gen_tokens": 3, "decode_tps": 9.29, "first_text_ms": 12005.1, "wall_s": 12.223}
+{"id": "z33", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 313, "gen_tokens": 3, "decode_tps": 8.94, "first_text_ms": 7352.5, "wall_s": 7.58}
+{"id": "z34", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 316, "gen_tokens": 3, "decode_tps": 9.23, "first_text_ms": 7450.0, "wall_s": 7.668}
+{"id": "z35", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "unknown", "prompt_tokens": 508, "gen_tokens": 2, "decode_tps": 8.92, "first_text_ms": 12284.4, "wall_s": 12.401}
+{"id": "z36", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "藍", "prompt_tokens": 515, "gen_tokens": 2, "decode_tps": 6.8, "first_text_ms": 13413.3, "wall_s": 13.548}
+{"id": "z37", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Apple", "prompt_tokens": 512, "gen_tokens": 2, "decode_tps": 8.03, "first_text_ms": 15203.9, "wall_s": 15.33}
+{"id": "z38", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Thank you", "prompt_tokens": 512, "gen_tokens": 3, "decode_tps": 8.16, "first_text_ms": 13643.3, "wall_s": 13.893}
+{"id": "z39", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "7", "prompt_tokens": 509, "gen_tokens": 2, "decode_tps": 8.67, "first_text_ms": 12611.1, "wall_s": 12.73}
+{"id": "z40", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "180", "prompt_tokens": 512, "gen_tokens": 4, "decode_tps": 8.86, "first_text_ms": 12119.3, "wall_s": 12.461}
+{"id": "z41", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "星期六", "prompt_tokens": 518, "gen_tokens": 3, "decode_tps": 8.91, "first_text_ms": 12368.3, "wall_s": 12.595}
+{"id": "z42", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "20", "prompt_tokens": 529, "gen_tokens": 3, "decode_tps": 8.75, "first_text_ms": 12932.0, "wall_s": 13.162}
+{"id": "z43", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "40", "prompt_tokens": 522, "gen_tokens": 3, "decode_tps": 7.23, "first_text_ms": 12540.2, "wall_s": 12.793}
+{"id": "z44", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "紅藍黃", "prompt_tokens": 514, "gen_tokens": 4, "decode_tps": 8.87, "first_text_ms": 13519.1, "wall_s": 13.859}
+{"id": "z45", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "prompt_tokens": 0, "gen_tokens": 0, "decode_tps": 0.0, "first_text_ms": 0.0, "wall_s": 30.003}
+{"id": "z46", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "作者：蘇軾", "prompt_tokens": 515, "gen_tokens": 5, "decode_tps": 8.91, "first_text_ms": 12210.7, "wall_s": 12.661}
+{"id": "z47", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "詩人", "prompt_tokens": 517, "gen_tokens": 3, "decode_tps": 8.68, "first_text_ms": 12371.0, "wall_s": 12.605}
+{"id": "z48", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "行政院", "prompt_tokens": 513, "gen_tokens": 3, "decode_tps": 8.04, "first_text_ms": 13378.1, "wall_s": 13.626}
+{"id": "z49", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "2022", "prompt_tokens": 512, "gen_tokens": 5, "decode_tps": 7.52, "first_text_ms": 13951.8, "wall_s": 14.49}
+{"id": "z50", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "太平洋", "prompt_tokens": 514, "gen_tokens": 2, "decode_tps": 8.44, "first_text_ms": 14577.0, "wall_s": 14.693}
+{"id": "z51", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "七", "prompt_tokens": 512, "gen_tokens": 2, "decode_tps": 9.04, "first_text_ms": 13573.5, "wall_s": 13.686}
+{"id": "z52", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "100", "prompt_tokens": 518, "gen_tokens": 4, "decode_tps": 6.94, "first_text_ms": 13877.2, "wall_s": 14.275}
+{"id": "z53", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "早安", "prompt_tokens": 515, "gen_tokens": 3, "decode_tps": 9.07, "first_text_ms": 15650.6, "wall_s": 15.874}
+{"id": "z54", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "一石二鳥", "prompt_tokens": 533, "gen_tokens": 5, "decode_tps": 8.35, "first_text_ms": 14909.9, "wall_s": 15.391}
+{"id": "z55", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "鯨魚", "prompt_tokens": 520, "gen_tokens": 3, "decode_tps": 8.08, "first_text_ms": 13835.1, "wall_s": 14.087}
+{"id": "z56", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "距離單位", "prompt_tokens": 513, "gen_tokens": 3, "decode_tps": 8.72, "first_text_ms": 13370.6, "wall_s": 13.6}
+{"id": "z57", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "請提供具體服務或產品名稱，才能提供價格。", "prompt_tokens": 508, "gen_tokens": 14, "decode_tps": 8.43, "first_text_ms": 14033.1, "wall_s": 15.581}
+{"id": "z58", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "+8", "prompt_tokens": 511, "gen_tokens": 3, "decode_tps": 8.55, "first_text_ms": 13520.0, "wall_s": 13.757}
+{"id": "z59", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "水星", "prompt_tokens": 516, "gen_tokens": 3, "decode_tps": 8.98, "first_text_ms": 13833.8, "wall_s": 14.06}
+{"id": "z60", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "光合作用是植物利用光能將二氧化碳和水轉化為有機物。", "prompt_tokens": 518, "gen_tokens": 20, "decode_tps": 8.85, "first_text_ms": 12802.7, "wall_s": 14.965}
+{"id": "e01", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Paris", "prompt_tokens": 483, "gen_tokens": 2, "decode_tps": 7.56, "first_text_ms": 13455.9, "wall_s": 13.598}
+{"id": "e02", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Tokyo", "prompt_tokens": 483, "gen_tokens": 2, "decode_tps": 8.52, "first_text_ms": 13570.7, "wall_s": 13.694}
+{"id": "e03", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Canberra", "prompt_tokens": 483, "gen_tokens": 3, "decode_tps": 7.96, "first_text_ms": 13890.6, "wall_s": 14.15}
+{"id": "e04", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Ottawa", "prompt_tokens": 483, "gen_tokens": 2, "decode_tps": 8.93, "first_text_ms": 13666.1, "wall_s": 13.782}
+{"id": "e05", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Berlin", "prompt_tokens": 483, "gen_tokens": 2, "decode_tps": 8.26, "first_text_ms": 12242.2, "wall_s": 12.364}
+{"id": "e06", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Pacific Ocean", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 8.81, "first_text_ms": 13203.4, "wall_s": 13.433}
+{"id": "e07", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mount Everest", "prompt_tokens": 485, "gen_tokens": 3, "decode_tps": 7.67, "first_text_ms": 14109.9, "wall_s": 14.372}
+{"id": "e08", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "William Shakespeare", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 8.74, "first_text_ms": 14478.8, "wall_s": 14.709}
+{"id": "e09", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Albert Einstein", "prompt_tokens": 483, "gen_tokens": 3, "decode_tps": 8.05, "first_text_ms": 14020.7, "wall_s": 14.273}
+{"id": "e10", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Neil Armstrong", "prompt_tokens": 487, "gen_tokens": 3, "decode_tps": 9.11, "first_text_ms": 12303.8, "wall_s": 12.523}
+{"id": "e11", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Au", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 8.68, "first_text_ms": 11940.3, "wall_s": 12.055}
+{"id": "e12", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "H2O", "prompt_tokens": 484, "gen_tokens": 4, "decode_tps": 7.67, "first_text_ms": 13198.0, "wall_s": 13.574}
+{"id": "e13", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Carbon dioxide", "prompt_tokens": 487, "gen_tokens": 3, "decode_tps": 8.15, "first_text_ms": 14055.5, "wall_s": 14.304}
+{"id": "e14", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mars", "prompt_tokens": 485, "gen_tokens": 2, "decode_tps": 8.83, "first_text_ms": 13114.1, "wall_s": 13.23}
+{"id": "e15", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Jupiter", "prompt_tokens": 486, "gen_tokens": 2, "decode_tps": 8.34, "first_text_ms": 12410.4, "wall_s": 12.531}
+{"id": "e16", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "7", "prompt_tokens": 485, "gen_tokens": 2, "decode_tps": 8.33, "first_text_ms": 15189.8, "wall_s": 15.311}
+{"id": "e17", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "0", "prompt_tokens": 487, "gen_tokens": 2, "decode_tps": 7.06, "first_text_ms": 14001.6, "wall_s": 14.163}
+{"id": "e18", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "100", "prompt_tokens": 491, "gen_tokens": 4, "decode_tps": 7.36, "first_text_ms": 14045.3, "wall_s": 14.422}
+{"id": "e19", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Leonardo da Vinci", "prompt_tokens": 482, "gen_tokens": 4, "decode_tps": 8.18, "first_text_ms": 14307.9, "wall_s": 14.68}
+{"id": "e20", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Egypt", "prompt_tokens": 488, "gen_tokens": 2, "decode_tps": 8.68, "first_text_ms": 13846.1, "wall_s": 13.963}
+{"id": "e21", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Blue whale", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 8.84, "first_text_ms": 12893.5, "wall_s": 13.125}
+{"id": "e22", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Diamond", "prompt_tokens": 483, "gen_tokens": 2, "decode_tps": 8.93, "first_text_ms": 11850.6, "wall_s": 11.965}
+{"id": "e23", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Taipei", "prompt_tokens": 488, "gen_tokens": 3, "decode_tps": 9.04, "first_text_ms": 12523.4, "wall_s": 12.745}
+{"id": "e24", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "Jade Peak", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 8.27, "first_text_ms": 12337.8, "wall_s": 12.582}
+{"id": "e25", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Japanese Yen (JPY)", "prompt_tokens": 483, "gen_tokens": 6, "decode_tps": 7.76, "first_text_ms": 14192.4, "wall_s": 14.802}
+{"id": "e26", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "Sun Yat-ming", "prompt_tokens": 489, "gen_tokens": 5, "decode_tps": 4.2, "first_text_ms": 15885.7, "wall_s": 16.87}
+{"id": "e27", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "6", "prompt_tokens": 485, "gen_tokens": 2, "decode_tps": 7.86, "first_text_ms": 15423.3, "wall_s": 15.545}
+{"id": "e28", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "391", "prompt_tokens": 487, "gen_tokens": 4, "decode_tps": 7.62, "first_text_ms": 13496.8, "wall_s": 13.907}
+{"id": "e29", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "12", "prompt_tokens": 488, "gen_tokens": 3, "decode_tps": 8.58, "first_text_ms": 13823.8, "wall_s": 14.059}
+{"id": "e30", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 487, "gen_tokens": 3, "decode_tps": 7.52, "first_text_ms": 13140.0, "wall_s": 13.419}
+{"id": "e31", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "366", "prompt_tokens": 487, "gen_tokens": 4, "decode_tps": 8.46, "first_text_ms": 13625.0, "wall_s": 13.98}
+{"id": "e32", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "60", "prompt_tokens": 486, "gen_tokens": 3, "decode_tps": 8.92, "first_text_ms": 12623.0, "wall_s": 12.85}
+{"id": "e33", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Thank you", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 9.02, "first_text_ms": 12568.4, "wall_s": 12.794}
+{"id": "e34", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "cold", "prompt_tokens": 485, "gen_tokens": 2, "decode_tps": 9.24, "first_text_ms": 12024.9, "wall_s": 12.134}
+{"id": "e35", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Portuguese", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 9.06, "first_text_ms": 12114.5, "wall_s": 12.226}
+{"id": "e36", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The heart pumps blood through the human body.", "prompt_tokens": 485, "gen_tokens": 10, "decode_tps": 7.92, "first_text_ms": 13373.7, "wall_s": 14.517}
+{"id": "e37", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "J.K. Rowling", "prompt_tokens": 485, "gen_tokens": 6, "decode_tps": 8.31, "first_text_ms": 14454.6, "wall_s": 15.059}
+{"id": "e38", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Nile", "prompt_tokens": 485, "gen_tokens": 3, "decode_tps": 8.89, "first_text_ms": 12493.0, "wall_s": 12.72}
+{"id": "e39", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "299792", "prompt_tokens": 491, "gen_tokens": 7, "decode_tps": 8.24, "first_text_ms": 13524.4, "wall_s": 14.254}
+{"id": "e40", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Hydrogen", "prompt_tokens": 485, "gen_tokens": 2, "decode_tps": 8.68, "first_text_ms": 14352.9, "wall_s": 14.472}
+{"id": "e41", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "Friday", "prompt_tokens": 496, "gen_tokens": 2, "decode_tps": 8.36, "first_text_ms": 13308.8, "wall_s": 13.429}
+{"id": "e42", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "20", "prompt_tokens": 504, "gen_tokens": 3, "decode_tps": 8.26, "first_text_ms": 13722.4, "wall_s": 13.964}
+{"id": "e43", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "40", "prompt_tokens": 498, "gen_tokens": 3, "decode_tps": 9.07, "first_text_ms": 13210.5, "wall_s": 13.432}
+{"id": "e44", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Red, Green, Blue", "prompt_tokens": 483, "gen_tokens": 6, "decode_tps": 8.91, "first_text_ms": 11603.5, "wall_s": 12.168}
+{"id": "e45", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "1024", "prompt_tokens": 489, "gen_tokens": 5, "decode_tps": 9.2, "first_text_ms": 11601.0, "wall_s": 12.039}
+{"id": "e46", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Jane Austen", "prompt_tokens": 484, "gen_tokens": 3, "decode_tps": 8.99, "first_text_ms": 11395.2, "wall_s": 11.621}
+{"id": "e47", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "George Orwell", "prompt_tokens": 488, "gen_tokens": 3, "decode_tps": 8.97, "first_text_ms": 11618.8, "wall_s": 11.844}
+{"id": "e48", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "2", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 8.67, "first_text_ms": 11651.6, "wall_s": 11.765}
+{"id": "e49", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "206", "prompt_tokens": 487, "gen_tokens": 4, "decode_tps": 8.95, "first_text_ms": 11811.7, "wall_s": 12.149}
+{"id": "e50", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mercury", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 8.76, "first_text_ms": 12021.7, "wall_s": 12.136}
+{"id": "e51", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Seoul", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 9.09, "first_text_ms": 12222.4, "wall_s": 12.336}
+{"id": "e52", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "India", "prompt_tokens": 493, "gen_tokens": 2, "decode_tps": 8.73, "first_text_ms": 11771.6, "wall_s": 11.887}
+{"id": "e53", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Good morning", "prompt_tokens": 485, "gen_tokens": 3, "decode_tps": 9.12, "first_text_ms": 11496.0, "wall_s": 11.718}
+{"id": "e54", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "mice", "prompt_tokens": 486, "gen_tokens": 2, "decode_tps": 8.97, "first_text_ms": 11576.2, "wall_s": 11.689}
+{"id": "e55", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Distance", "prompt_tokens": 489, "gen_tokens": 2, "decode_tps": 7.99, "first_text_ms": 11638.9, "wall_s": 11.75}
+{"id": "e56", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "11", "prompt_tokens": 493, "gen_tokens": 3, "decode_tps": 9.01, "first_text_ms": 11926.3, "wall_s": 12.151}
+{"id": "e57", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "+886", "prompt_tokens": 485, "gen_tokens": 5, "decode_tps": 9.13, "first_text_ms": 11498.6, "wall_s": 11.936}
+{"id": "e58", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "212", "prompt_tokens": 492, "gen_tokens": 4, "decode_tps": 7.93, "first_text_ms": 11745.2, "wall_s": 12.141}
+{"id": "e59", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "Yellow", "prompt_tokens": 484, "gen_tokens": 2, "decode_tps": 8.97, "first_text_ms": 11973.7, "wall_s": 12.086}
+{"id": "e60", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "Photosynthesis is the process where plants convert light energy into chemical energy using water and carbon dioxide.", "prompt_tokens": 484, "gen_tokens": 20, "decode_tps": 8.91, "first_text_ms": 12142.4, "wall_s": 14.287}
