@@ -1,0 +1,27 @@
+{
+ "bos": 2,
+ "windows": 12,
+ "ctx": 512,
+ "a8_ste": false,
+ "method": "out/neo/verify-m16-20261226/ppl_bos.py",
+ "clean": {
+  "wikitext": [
+   96.989,
+   6132
+  ],
+  "zh_tw": [
+   38.852,
+   6132
+  ]
+ },
+ "neo_a_m16_1_e1": {
+  "wikitext": [
+   100.58,
+   6132
+  ],
+  "zh_tw": [
+   41.029,
+   6132
+  ]
+ }
+}

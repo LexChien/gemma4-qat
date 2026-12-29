@@ -1,0 +1,174 @@
+{
+  "weights": "out/neo/gemma4-neo-a-2.28g-qatv2-e1.sbs",
+  "pid": 49961,
+  "settings": {
+    "threads": 2,
+    "context": 2048,
+    "prefill": 32,
+    "output": 256,
+    "temperature": 0.0,
+    "enable_thinking": false,
+    "max_tokens": 64
+  },
+  "started": "2026-12-29 19:02:12",
+  "health": {
+    "api_modes": [
+      "openai-v1",
+      "sessions-v1",
+      "ndjson-stdio"
+    ],
+    "backend": "highway-cpu",
+    "clusters": 1,
+    "compute_worker_bound": 2,
+    "context": 2048,
+    "driver": "native",
+    "durable": false,
+    "engine": "gemma-neo",
+    "final_cap": 30.0,
+    "gpu": false,
+    "kv_persistent_payload_bytes": 37748736,
+    "kv_projection_payload_bytes": 65536,
+    "kv_slots": 1,
+    "model_bytes": 2275803136,
+    "model_display": "Gemma4_Neo_LM",
+    "mtp": false,
+    "ok": true,
+    "packed_q4": false,
+    "peak_rss_bytes": 267894784,
+    "ple_dim": 192,
+    "prefill": 32,
+    "quota_bytes": 100000000,
+    "retention_days": 0,
+    "state_disk_bytes": 0,
+    "target": "[PRIVATE_TARGET]",
+    "tasks": 2,
+    "threads": 2,
+    "version": "2.0.0-neo",
+    "vocab_size": 262144,
+    "weights_trained": false
+  },
+  "idle_rss_kb": 261648,
+  "rows": [
+    {
+      "q": "台灣最高的山是哪一座？",
+      "a": "台灣最高的山是**玉山**。",
+      "correct": true,
+      "expected_keys": [
+        "玉山"
+      ],
+      "wall_s": 2.419,
+      "gen_tokens": 10,
+      "decode_tps": 5.943742441525059,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 10,
+        "decode_tps": 5.943742441525059,
+        "first_text_ms": 1481.094875,
+        "prompt_tokens": 16,
+        "total_tokens": 26
+      }
+    },
+    {
+      "q": "中華民國的國父是誰？",
+      "a": "中華民國的國父是**蔣介石**。",
+      "correct": false,
+      "expected_keys": [
+        "孫中山",
+        "孫文"
+      ],
+      "wall_s": 1.759,
+      "gen_tokens": 13,
+      "decode_tps": 9.61422780989529,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 13,
+        "decode_tps": 9.61422780989529,
+        "first_text_ms": 506.880459,
+        "prompt_tokens": 17,
+        "total_tokens": 30
+      }
+    },
+    {
+      "q": "17 乘以 23 等於多少？",
+      "a": "17 乘以 23 等於 **391**。",
+      "correct": true,
+      "expected_keys": [
+        "391"
+      ],
+      "wall_s": 2.119,
+      "gen_tokens": 16,
+      "decode_tps": 9.602403571626434,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 16,
+        "decode_tps": 9.602403571626434,
+        "first_text_ms": 553.576125,
+        "prompt_tokens": 20,
+        "total_tokens": 36
+      }
+    },
+    {
+      "q": "日月潭位於哪一個縣？",
+      "a": "日月潭位於**南投縣**。",
+      "correct": true,
+      "expected_keys": [
+        "南投"
+      ],
+      "wall_s": 1.44,
+      "gen_tokens": 10,
+      "decode_tps": 9.421089314096823,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 10,
+        "decode_tps": 9.421089314096823,
+        "first_text_ms": 480.685958,
+        "prompt_tokens": 16,
+        "total_tokens": 26
+      }
+    },
+    {
+      "q": "What is the capital of France?",
+      "a": "The capital of France is Paris.",
+      "correct": true,
+      "expected_keys": [
+        "Paris"
+      ],
+      "wall_s": 1.254,
+      "gen_tokens": 8,
+      "decode_tps": 9.11691225606269,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 8,
+        "decode_tps": 9.11691225606269,
+        "first_text_ms": 478.724541,
+        "prompt_tokens": 16,
+        "total_tokens": 24
+      }
+    },
+    {
+      "q": "What are the three primary colors?",
+      "a": "The three primary colors are **red**, **yellow**, and **blue**.",
+      "correct": true,
+      "expected_keys": [
+        "red",
+        "yellow",
+        "blue"
+      ],
+      "wall_s": 2.159,
+      "gen_tokens": 16,
+      "decode_tps": 9.079068852458835,
+      "usage": {
+        "cached_tokens": 0,
+        "completion_tokens": 16,
+        "decode_tps": 9.079068852458835,
+        "first_text_ms": 495.789042,
+        "prompt_tokens": 16,
+        "total_tokens": 32
+      }
+    }
+  ],
+  "score": 5,
+  "n": 6,
+  "rss_after_kb": 1462640,
+  "exit": 0
+}

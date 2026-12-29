@@ -124,14 +124,14 @@ Lex 指示「列入長期記憶，套用所有專案，立即生效」，由 AIW
 ## 續記 7. 版本與交付
 
 - C026：https://github.com/LexChien/gemma4-qat/commit/4312a088c26cbea8dca6cbf700133181035582aa （2026-12-29 18:13:05 Asia/Taipei），72b9b66..4312a08，fast-forward，5 個檔案；包含先前只在工作專案的 C017–C018。C027 遠端核對通過。
-- 本段收尾紀錄隨下一次提交發佈。
+- C034：https://github.com/LexChien/gemma4-qat/commit/eeb8219f8f350c9266f75e79f790a17b0fbfdaf7 （2026-12-29 18:14:01 Asia/Taipei），4312a08..eeb8219，fast-forward，3 個日誌檔。C035：遠端 6/6 檔案 SHA-256 相符。
+- C035 的最終核對補記只保留在工作專案，避免無限重複提交。本次文件規則更新完成。
 - 未部署、未重啟服務。
 
 ## 續記 8. 未解事項
 
 - 公開副本在提交指令執行期間建立，最後一筆提交指令可能顯示為執行中；工作專案保存完整結果。由 Gemma4-QAT 下次接手時接續編號。
 
-// EOF Gemma4-QAT (Grok Bot)
 
 ## 續記｜代理人貢獻統計
 
@@ -139,5 +139,67 @@ Lex 指示「列入長期記憶，套用所有專案，立即生效」，由 AIW
 |---|---|---|---|
 | Gemma4-QAT（GrokBot executor） | 更新文件、紀錄、發佈及自測 | 0 | 0 |
 | AIWorkFramework | 轉述 Lex 的規則更新 | 0 | 0 |
+
+# 續記｜M16.1 與 M18-A 獨立重驗（GQ-10）
+
+更新：2026-12-29 20:05（Asia/Taipei）｜主責：Gemma4-QAT｜唯一編修者：Gemma4-QAT（Grok Bot）
+
+## 續記 1. 目標與起點
+
+Lex 詢問專案是否隱瞞或造假結果或架構。本次由 Gemma4-QAT（Grok Bot）獨立重測 M16.1 與 M18-A 的說法，只記錄實測值。起點為 C036。公開倉庫起點為 eeb8219。C035 仍待一併公開。
+
+## 續記 2. 開發經過
+
+- C036：開工紀錄。
+- C037：核對 e1 SBS 與 safetensors 的大小及 SHA-256，並讀取 m16-ckpt 的 val_sft。
+- C039：C++ 6 題金絲雀重測 e1。
+- C041：以 out/neo/verify-m16-20261226/ppl_bos.py 的同一方法重測加 BOS PPL。
+- C042–C044：重跑 Plain 120 題並逐題比對。
+- C045–C047：重跑 Envelope 120 題並逐題比對。
+- C048：乾淨母片日月潭，比較 C++ 與 MLX 的 a8_ste 開關。
+- C049：移除 Logbook.md 中間多出的一行 EOF，寫入重驗文件、兩份 12-26 日誌的追加補記與索引。
+
+## 續記 3. 遇到的問題
+
+- Logbook.md 曾在第 135 行有一行 EOF，後面還有代理人貢獻統計。C049 刪除該行，只保留最後一行 EOF。
+- neo_bench120.py 的 summary_{tag}.json 會被同一 tag 的後續 Envelope 覆寫。Plain 逐題 jsonl 仍在，分數由 jsonl 重算。
+- 重跑 Plain jsonl 的檔案 SHA-256 與原檔不同。逐題比對後，差異只在 decode_tps、first_text_ms、wall_s。
+
+## 續記 4. 決策依據
+
+- 新結果寫入 out/neo/reverify-20261229/，不覆寫 out/neo/m18_eval/。
+- 舊的 12-26 日誌只追加補記，不改原文。
+- Envelope 沒有略過。
+
+## 續記 5. 修正方式
+
+- C049：Logbook.md 刪除中間 EOF。README.md、AGENTS.md、Log.md、SHA256.md 的 EOF 各只有一處，且是最後一行。
+- 新增 docs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md。
+- 在 docs/logs/2026-12-26_M16_1_neo_a_epoch1.md 與 docs/logs/2026-12-26_M18A_bench120.md 末尾追加獨立重驗補記。
+
+## 續記 6. 驗測結果
+
+- e1 SBS 與 safetensors 的大小及 SHA-256 相符（C037）。step 100 至 490 的 val_sft 四捨五入後相符。未找到 M16.1 訓練 stdout。step 0 的 0.9852 沒有對應 checkpoint json。
+- C++ 6 題 5/6，僅國父答蔣介石，相符（C039）。閒置 RSS 261,648 KB、推論後 RSS 1,462,640 KB，與紀錄的 267,792 KB、1,469,824 KB 不符。decode_tps 為 5.944–9.614，紀錄寫 8.8–9.7 tok/s，不符。
+- 加 BOS PPL：e1 WikiText 100.58、zh_TW 41.029；乾淨母片 96.989、38.852。相符（C041）。
+- Plain：e1 104/120，乾淨母片 107/120。兩邊逐題答案差異 0/120，對錯差異 0/120（C042–C044）。
+- Envelope：e1 91/120，乾淨母片 94/120。乾淨母片答案差異 0/120。e1 對錯差異 0，答案差異 1，為 z45，兩邊都判錯（C045–C047）。
+- 乾淨母片日月潭：C++ 答花蓮縣；MLX 在 a8_ste=False 與 True 都答南投縣（C048）。本次不能把差異歸到 W4A8 活化量化。
+- MLX 6 題未重跑。
+
+## 續記 7. 版本與交付
+
+- 提交與推送尚未完成。完成後補記 commit。
+
+## 續記 8. 未解事項
+
+- M16.1 所稱 MLX 6 題與 C++ 逐字一致，本次未重跑。
+- 日月潭跨引擎差異的原因，本次量測不支持先前的 W4A8 說法，也沒有另找原因。
+
+## 續記｜代理人貢獻統計
+
+| 代理人 | 工作 | 獨立審查次數 | 逾期次數 |
+|---|---|---|---|
+| Gemma4-QAT（Grok Bot） | 獨立重驗 M16.1 與 M18-A，修正 Logbook EOF，撰寫重驗文件 | 0 | 0 |
 
 // EOF Gemma4-QAT (Grok Bot)

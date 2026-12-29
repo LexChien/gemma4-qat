@@ -1,0 +1,120 @@
+{"id": "z01", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "中華民國的國父是**孫中山**。", "prompt_tokens": 17, "gen_tokens": 12, "decode_tps": 5.59, "first_text_ms": 1749.5, "wall_s": 2.926}
+{"id": "z02", "correct": false, "lang_ok": true, "wrong_kw": ["蔣介石"], "answer": "中華民國沒有明確的「國父」一人。\n\n中華民國的建立和發展是一個複雜的歷史過程，涉及多位重要人物，例如：\n\n* **蔣介石**：作為中華民國時期最重要的領導人之一，對國家的發展有深遠影響。\n* **孫中山**：作為中華民國的奠基人，他被視為中華民國的「國父」或「國父級」人物。\n\n因此，**孫中山**通常被視為中華民國的奠基人或國父級人物。", "prompt_tokens": 22, "gen_tokens": 116, "decode_tps": 9.38, "first_text_ms": 612.2, "wall_s": 12.922}
+{"id": "z03", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "台灣最高的山是**玉山**。", "prompt_tokens": 21, "gen_tokens": 10, "decode_tps": 9.62, "first_text_ms": 589.1, "wall_s": 1.527}
+{"id": "z04", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "台灣最長的河流是**淡水河**（或稱淡水河系統）。", "prompt_tokens": 23, "gen_tokens": 19, "decode_tps": 9.49, "first_text_ms": 598.7, "wall_s": 2.505}
+{"id": "z05", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "日月潭位於**花蓮縣**。", "prompt_tokens": 22, "gen_tokens": 10, "decode_tps": 9.5, "first_text_ms": 621.6, "wall_s": 1.579}
+{"id": "z06", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "台北101位於**信義區**。", "prompt_tokens": 26, "gen_tokens": 12, "decode_tps": 9.72, "first_text_ms": 686.6, "wall_s": 1.822}
+{"id": "z07", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "台灣使用的法定貨幣是**新台幣**（NTD）。", "prompt_tokens": 22, "gen_tokens": 16, "decode_tps": 9.6, "first_text_ms": 596.0, "wall_s": 2.167}
+{"id": "z08", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "中華民國的國慶日是**10月10日**。", "prompt_tokens": 26, "gen_tokens": 17, "decode_tps": 9.46, "first_text_ms": 680.8, "wall_s": 2.384}
+{"id": "z09", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "台灣高鐵目前最南端的車站是**高雄站**。", "prompt_tokens": 27, "gen_tokens": 15, "decode_tps": 9.78, "first_text_ms": 685.2, "wall_s": 2.119}
+{"id": "z10", "correct": false, "lang_ok": true, "wrong_kw": ["東邊"], "answer": "澎湖群島位於台灣本島的**東邊**。", "prompt_tokens": 29, "gen_tokens": 15, "decode_tps": 9.51, "first_text_ms": 736.5, "wall_s": 2.215}
+{"id": "z11", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "《紅樓夢》的作者是**曹雪芹**。", "prompt_tokens": 24, "gen_tokens": 15, "decode_tps": 9.31, "first_text_ms": 615.3, "wall_s": 2.129}
+{"id": "z12", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "「床前明月光」出自**李白**。", "prompt_tokens": 27, "gen_tokens": 14, "decode_tps": 9.56, "first_text_ms": 684.6, "wall_s": 2.049}
+{"id": "z13", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "《論語》主要記錄**孔子**的思想和言行。", "prompt_tokens": 27, "gen_tokens": 16, "decode_tps": 9.69, "first_text_ms": 687.7, "wall_s": 2.241}
+{"id": "z14", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "中國古代四大發明中，用來辨別方向的是**指南針**。", "prompt_tokens": 29, "gen_tokens": 19, "decode_tps": 9.69, "first_text_ms": 729.8, "wall_s": 2.596}
+{"id": "z15", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "端午節最具代表性的傳統食物是**粽子**。", "prompt_tokens": 24, "gen_tokens": 15, "decode_tps": 9.42, "first_text_ms": 622.7, "wall_s": 2.12}
+{"id": "z16", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "中秋節最具代表性的傳統食物是**月餅**。", "prompt_tokens": 24, "gen_tokens": 15, "decode_tps": 9.56, "first_text_ms": 630.8, "wall_s": 2.102}
+{"id": "z17", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "日本的首都是**東京**。", "prompt_tokens": 20, "gen_tokens": 8, "decode_tps": 9.38, "first_text_ms": 556.3, "wall_s": 1.309}
+{"id": "z18", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "法國的首都是**巴黎**。", "prompt_tokens": 20, "gen_tokens": 8, "decode_tps": 9.48, "first_text_ms": 549.9, "wall_s": 1.296}
+{"id": "z19", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "澳洲的首都是**堪培拉**。", "prompt_tokens": 20, "gen_tokens": 10, "decode_tps": 9.5, "first_text_ms": 556.7, "wall_s": 1.509}
+{"id": "z20", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "加拿大的首都是**渥太华**。", "prompt_tokens": 21, "gen_tokens": 11, "decode_tps": 9.57, "first_text_ms": 585.1, "wall_s": 1.636}
+{"id": "z21", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "世界上面積最大的海洋是**太平洋**。", "prompt_tokens": 23, "gen_tokens": 11, "decode_tps": 9.53, "first_text_ms": 609.7, "wall_s": 1.663}
+{"id": "z22", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "珠穆朗玛峰（Mount Everest）。", "prompt_tokens": 22, "gen_tokens": 10, "decode_tps": 9.53, "first_text_ms": 616.2, "wall_s": 1.568}
+{"id": "z23", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "大約需要 **365.25 天**（一年的天數）。", "prompt_tokens": 25, "gen_tokens": 19, "decode_tps": 9.77, "first_text_ms": 650.0, "wall_s": 2.503}
+{"id": "z24", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "水的化學式是 **$\\text{H}_2\\text{O}$**。", "prompt_tokens": 20, "gen_tokens": 20, "decode_tps": 9.7, "first_text_ms": 558.6, "wall_s": 2.524}
+{"id": "z25", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "植物進行光合作用時主要吸收**二氧化碳**（$\\text{CO}_2$）。", "prompt_tokens": 27, "gen_tokens": 22, "decode_tps": 9.68, "first_text_ms": 686.8, "wall_s": 2.864}
+{"id": "z26", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "**皮膚**（Skin）是人體最大的器官。", "prompt_tokens": 20, "gen_tokens": 13, "decode_tps": 9.1, "first_text_ms": 546.9, "wall_s": 1.875}
+{"id": "z27", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "第一位登上月球的人是 **尼爾·阿姆斯特朗 (Neil Armstrong)**。", "prompt_tokens": 23, "gen_tokens": 21, "decode_tps": 9.63, "first_text_ms": 624.6, "wall_s": 2.688}
+{"id": "z28", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "相對論是由**亞因斯坦 (Albert Einstein)** 提出的。", "prompt_tokens": 23, "gen_tokens": 15, "decode_tps": 9.8, "first_text_ms": 609.1, "wall_s": 2.043}
+{"id": "z29", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "1000", "prompt_tokens": 20, "gen_tokens": 5, "decode_tps": 9.41, "first_text_ms": 563.4, "wall_s": 0.991}
+{"id": "z30", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "24", "prompt_tokens": 18, "gen_tokens": 3, "decode_tps": 9.58, "first_text_ms": 530.0, "wall_s": 0.74}
+{"id": "z31", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "391", "prompt_tokens": 23, "gen_tokens": 4, "decode_tps": 9.7, "first_text_ms": 598.1, "wall_s": 0.91}
+{"id": "z32", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "12", "prompt_tokens": 21, "gen_tokens": 3, "decode_tps": 9.41, "first_text_ms": 581.4, "wall_s": 0.795}
+{"id": "z33", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 23, "gen_tokens": 3, "decode_tps": 9.49, "first_text_ms": 609.7, "wall_s": 0.822}
+{"id": "z34", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 25, "gen_tokens": 3, "decode_tps": 9.81, "first_text_ms": 652.5, "wall_s": 0.858}
+{"id": "z35", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "12", "prompt_tokens": 18, "gen_tokens": 3, "decode_tps": 9.45, "first_text_ms": 530.6, "wall_s": 0.744}
+{"id": "z36", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "藍", "prompt_tokens": 25, "gen_tokens": 2, "decode_tps": 9.41, "first_text_ms": 657.2, "wall_s": 0.765}
+{"id": "z37", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Apple", "prompt_tokens": 22, "gen_tokens": 2, "decode_tps": 9.4, "first_text_ms": 630.8, "wall_s": 0.739}
+{"id": "z38", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Thank you", "prompt_tokens": 22, "gen_tokens": 3, "decode_tps": 9.81, "first_text_ms": 599.9, "wall_s": 0.805}
+{"id": "z39", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "七", "prompt_tokens": 19, "gen_tokens": 2, "decode_tps": 9.55, "first_text_ms": 530.5, "wall_s": 0.636}
+{"id": "z40", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "180", "prompt_tokens": 22, "gen_tokens": 4, "decode_tps": 9.54, "first_text_ms": 619.7, "wall_s": 0.935}
+{"id": "z41", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "星期六", "prompt_tokens": 28, "gen_tokens": 3, "decode_tps": 9.49, "first_text_ms": 711.1, "wall_s": 0.925}
+{"id": "z42", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "20", "prompt_tokens": 39, "gen_tokens": 3, "decode_tps": 9.11, "first_text_ms": 1051.5, "wall_s": 1.271}
+{"id": "z43", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "40", "prompt_tokens": 32, "gen_tokens": 3, "decode_tps": 9.26, "first_text_ms": 816.7, "wall_s": 1.036}
+{"id": "z44", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "光的三原色是紅、綠、藍。", "prompt_tokens": 24, "gen_tokens": 12, "decode_tps": 9.86, "first_text_ms": 632.1, "wall_s": 1.749}
+{"id": "z45", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "1024", "prompt_tokens": 22, "gen_tokens": 5, "decode_tps": 9.42, "first_text_ms": 608.8, "wall_s": 1.036}
+{"id": "z46", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "《三國演義》的作者是**羅必居**。", "prompt_tokens": 25, "gen_tokens": 16, "decode_tps": 9.41, "first_text_ms": 652.9, "wall_s": 2.256}
+{"id": "z47", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "「春眠不覺曉」出自**王維**。", "prompt_tokens": 27, "gen_tokens": 14, "decode_tps": 9.62, "first_text_ms": 727.3, "wall_s": 2.081}
+{"id": "z48", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "中華民國的最高行政機關是**總統府**。", "prompt_tokens": 23, "gen_tokens": 14, "decode_tps": 9.67, "first_text_ms": 599.9, "wall_s": 1.948}
+{"id": "z49", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "2000", "prompt_tokens": 22, "gen_tokens": 5, "decode_tps": 9.98, "first_text_ms": 608.2, "wall_s": 1.006}
+{"id": "z50", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "台灣位於**太平洋**的西側。", "prompt_tokens": 24, "gen_tokens": 10, "decode_tps": 9.68, "first_text_ms": 622.7, "wall_s": 1.555}
+{"id": "z51", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "七", "prompt_tokens": 22, "gen_tokens": 2, "decode_tps": 9.54, "first_text_ms": 606.6, "wall_s": 0.713}
+{"id": "z52", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "100", "prompt_tokens": 28, "gen_tokens": 4, "decode_tps": 9.76, "first_text_ms": 695.9, "wall_s": 1.006}
+{"id": "z53", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "早安", "prompt_tokens": 25, "gen_tokens": 3, "decode_tps": 9.49, "first_text_ms": 661.2, "wall_s": 0.874}
+{"id": "z54", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "一舉兩得", "prompt_tokens": 43, "gen_tokens": 5, "decode_tps": 9.65, "first_text_ms": 1135.8, "wall_s": 1.55}
+{"id": "z55", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "鯨魚", "prompt_tokens": 30, "gen_tokens": 3, "decode_tps": 9.41, "first_text_ms": 767.6, "wall_s": 0.982}
+{"id": "z56", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "光年是**距離單位**。", "prompt_tokens": 23, "gen_tokens": 9, "decode_tps": 9.56, "first_text_ms": 611.9, "wall_s": 1.451}
+{"id": "z57", "correct": false, "lang_ok": true, "wrong_kw": [], "answer": "一", "prompt_tokens": 18, "gen_tokens": 2, "decode_tps": 9.79, "first_text_ms": 528.1, "wall_s": 0.631}
+{"id": "z58", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "+886", "prompt_tokens": 21, "gen_tokens": 5, "decode_tps": 9.44, "first_text_ms": 573.7, "wall_s": 1.002}
+{"id": "z59", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "水星。", "prompt_tokens": 26, "gen_tokens": 4, "decode_tps": 9.62, "first_text_ms": 685.6, "wall_s": 0.998}
+{"id": "z60", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "光合作用是植物利用光能將二氧化碳和水轉化為糖分。", "prompt_tokens": 28, "gen_tokens": 20, "decode_tps": 9.53, "first_text_ms": 719.7, "wall_s": 2.722}
+{"id": "e01", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of France is Paris.", "prompt_tokens": 21, "gen_tokens": 8, "decode_tps": 9.52, "first_text_ms": 589.0, "wall_s": 1.326}
+{"id": "e02", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of Japan is Tokyo.", "prompt_tokens": 21, "gen_tokens": 8, "decode_tps": 9.45, "first_text_ms": 579.6, "wall_s": 1.326}
+{"id": "e03", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of Australia is Canberra.", "prompt_tokens": 21, "gen_tokens": 8, "decode_tps": 9.33, "first_text_ms": 584.8, "wall_s": 1.34}
+{"id": "e04", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of Canada is Ottawa.", "prompt_tokens": 21, "gen_tokens": 8, "decode_tps": 9.46, "first_text_ms": 569.7, "wall_s": 1.317}
+{"id": "e05", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of Germany is Berlin.", "prompt_tokens": 21, "gen_tokens": 8, "decode_tps": 9.59, "first_text_ms": 596.3, "wall_s": 1.331}
+{"id": "e06", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The largest ocean on Earth is the Pacific Ocean.", "prompt_tokens": 22, "gen_tokens": 11, "decode_tps": 9.63, "first_text_ms": 601.6, "wall_s": 1.647}
+{"id": "e07", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mount Everest is the highest mountain in the world.", "prompt_tokens": 23, "gen_tokens": 11, "decode_tps": 9.43, "first_text_ms": 611.7, "wall_s": 1.678}
+{"id": "e08", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "William Shakespeare wrote \"Romeo and Juliet.\"", "prompt_tokens": 21, "gen_tokens": 9, "decode_tps": 9.47, "first_text_ms": 576.3, "wall_s": 1.429}
+{"id": "e09", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Albert Einstein developed the theory of relativity.", "prompt_tokens": 21, "gen_tokens": 9, "decode_tps": 9.59, "first_text_ms": 589.1, "wall_s": 1.426}
+{"id": "e10", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The first person to walk on the Moon was **Neil Armstrong**.", "prompt_tokens": 25, "gen_tokens": 14, "decode_tps": 9.53, "first_text_ms": 647.9, "wall_s": 2.022}
+{"id": "e11", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Au", "prompt_tokens": 22, "gen_tokens": 2, "decode_tps": 9.37, "first_text_ms": 628.3, "wall_s": 0.737}
+{"id": "e12", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The chemical formula of water is $\\text{H}_2\\text{O}$.", "prompt_tokens": 22, "gen_tokens": 18, "decode_tps": 9.6, "first_text_ms": 604.8, "wall_s": 2.385}
+{"id": "e13", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Plants absorb **carbon dioxide** from the air for photosynthesis.", "prompt_tokens": 25, "gen_tokens": 13, "decode_tps": 9.57, "first_text_ms": 660.9, "wall_s": 1.921}
+{"id": "e14", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mars is known as the Red Planet.", "prompt_tokens": 23, "gen_tokens": 9, "decode_tps": 9.42, "first_text_ms": 610.9, "wall_s": 1.464}
+{"id": "e15", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Jupiter is the largest planet in our solar system.", "prompt_tokens": 24, "gen_tokens": 11, "decode_tps": 9.55, "first_text_ms": 634.3, "wall_s": 1.686}
+{"id": "e16", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "7", "prompt_tokens": 23, "gen_tokens": 2, "decode_tps": 9.44, "first_text_ms": 610.5, "wall_s": 0.717}
+{"id": "e17", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "0", "prompt_tokens": 25, "gen_tokens": 2, "decode_tps": 9.49, "first_text_ms": 658.8, "wall_s": 0.766}
+{"id": "e18", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "100", "prompt_tokens": 29, "gen_tokens": 4, "decode_tps": 9.58, "first_text_ms": 728.9, "wall_s": 1.047}
+{"id": "e19", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Leonardo da Vinci painted the Mona Lisa.", "prompt_tokens": 20, "gen_tokens": 9, "decode_tps": 9.17, "first_text_ms": 555.6, "wall_s": 1.436}
+{"id": "e20", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Egypt.", "prompt_tokens": 26, "gen_tokens": 3, "decode_tps": 9.3, "first_text_ms": 702.0, "wall_s": 0.919}
+{"id": "e21", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The largest mammal on Earth is the **blue whale**.", "prompt_tokens": 22, "gen_tokens": 12, "decode_tps": 6.42, "first_text_ms": 594.1, "wall_s": 2.373}
+{"id": "e22", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Diamond is generally considered the hardest natural substance.", "prompt_tokens": 21, "gen_tokens": 10, "decode_tps": 9.44, "first_text_ms": 580.1, "wall_s": 1.538}
+{"id": "e23", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Taipei.", "prompt_tokens": 26, "gen_tokens": 4, "decode_tps": 9.59, "first_text_ms": 674.2, "wall_s": 0.989}
+{"id": "e24", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The highest mountain in Taiwan is **Jade Mountain** (Yushan).", "prompt_tokens": 22, "gen_tokens": 15, "decode_tps": 9.73, "first_text_ms": 601.5, "wall_s": 2.046}
+{"id": "e25", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The currency of Japan is the Japanese Yen.", "prompt_tokens": 21, "gen_tokens": 10, "decode_tps": 9.42, "first_text_ms": 583.9, "wall_s": 1.545}
+{"id": "e26", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Sun Yat-sen is known as the founding father of the Republic of China.", "prompt_tokens": 27, "gen_tokens": 17, "decode_tps": 9.57, "first_text_ms": 674.8, "wall_s": 2.355}
+{"id": "e27", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "6", "prompt_tokens": 23, "gen_tokens": 2, "decode_tps": 9.51, "first_text_ms": 1108.2, "wall_s": 1.214}
+{"id": "e28", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "391", "prompt_tokens": 25, "gen_tokens": 4, "decode_tps": 9.9, "first_text_ms": 650.3, "wall_s": 0.956}
+{"id": "e29", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "12", "prompt_tokens": 26, "gen_tokens": 3, "decode_tps": 9.59, "first_text_ms": 672.7, "wall_s": 0.884}
+{"id": "e30", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "63", "prompt_tokens": 25, "gen_tokens": 3, "decode_tps": 9.75, "first_text_ms": 648.7, "wall_s": 0.855}
+{"id": "e31", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "366", "prompt_tokens": 25, "gen_tokens": 4, "decode_tps": 9.84, "first_text_ms": 653.0, "wall_s": 0.957}
+{"id": "e32", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "60", "prompt_tokens": 24, "gen_tokens": 3, "decode_tps": 9.69, "first_text_ms": 623.0, "wall_s": 0.828}
+{"id": "e33", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Thank you", "prompt_tokens": 22, "gen_tokens": 3, "decode_tps": 9.59, "first_text_ms": 598.5, "wall_s": 0.809}
+{"id": "e34", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Cold", "prompt_tokens": 22, "gen_tokens": 2, "decode_tps": 9.66, "first_text_ms": 599.5, "wall_s": 0.705}
+{"id": "e35", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Portuguese.", "prompt_tokens": 22, "gen_tokens": 3, "decode_tps": 9.55, "first_text_ms": 590.6, "wall_s": 0.804}
+{"id": "e36", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The **heart** pumps blood through the human body.", "prompt_tokens": 23, "gen_tokens": 12, "decode_tps": 9.74, "first_text_ms": 601.2, "wall_s": 1.734}
+{"id": "e37", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "J.K. Rowling wrote the Harry Potter books.", "prompt_tokens": 23, "gen_tokens": 12, "decode_tps": 9.26, "first_text_ms": 600.4, "wall_s": 1.799}
+{"id": "e38", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The longest river in the world is generally considered to be the **Nile River**.", "prompt_tokens": 23, "gen_tokens": 18, "decode_tps": 9.75, "first_text_ms": 607.0, "wall_s": 2.357}
+{"id": "e39", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Light travels at approximately **299,792 kilometres per second**.", "prompt_tokens": 29, "gen_tokens": 17, "decode_tps": 9.72, "first_text_ms": 729.7, "wall_s": 2.382}
+{"id": "e40", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Hydrogen.", "prompt_tokens": 23, "gen_tokens": 3, "decode_tps": 9.47, "first_text_ms": 608.1, "wall_s": 0.822}
+{"id": "e41", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Saturday", "prompt_tokens": 34, "gen_tokens": 2, "decode_tps": 9.09, "first_text_ms": 883.4, "wall_s": 1.0}
+{"id": "e42", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "20", "prompt_tokens": 42, "gen_tokens": 3, "decode_tps": 9.71, "first_text_ms": 1120.2, "wall_s": 1.33}
+{"id": "e43", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "40", "prompt_tokens": 36, "gen_tokens": 3, "decode_tps": 9.47, "first_text_ms": 904.8, "wall_s": 1.117}
+{"id": "e44", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Red, green, blue", "prompt_tokens": 21, "gen_tokens": 6, "decode_tps": 9.19, "first_text_ms": 602.0, "wall_s": 1.153}
+{"id": "e45", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "1024", "prompt_tokens": 27, "gen_tokens": 5, "decode_tps": 8.39, "first_text_ms": 678.6, "wall_s": 1.171}
+{"id": "e46", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Jane Austen wrote \"Pride and Prejudice.\"", "prompt_tokens": 21, "gen_tokens": 9, "decode_tps": 9.43, "first_text_ms": 584.4, "wall_s": 1.437}
+{"id": "e47", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "George Orwell wrote the novel \"Nineteen Eighty-Four.\"", "prompt_tokens": 25, "gen_tokens": 13, "decode_tps": 9.59, "first_text_ms": 654.4, "wall_s": 1.915}
+{"id": "e48", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "2", "prompt_tokens": 22, "gen_tokens": 2, "decode_tps": 9.43, "first_text_ms": 612.5, "wall_s": 0.72}
+{"id": "e49", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "206", "prompt_tokens": 25, "gen_tokens": 4, "decode_tps": 9.4, "first_text_ms": 662.8, "wall_s": 0.983}
+{"id": "e50", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mercury is the closest planet to the Sun.", "prompt_tokens": 22, "gen_tokens": 10, "decode_tps": 4.55, "first_text_ms": 1487.1, "wall_s": 3.527}
+{"id": "e51", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "The capital of South Korea is Seoul.", "prompt_tokens": 22, "gen_tokens": 9, "decode_tps": 9.17, "first_text_ms": 625.6, "wall_s": 1.501}
+{"id": "e52", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "As of 2024, **India** has the largest population in the world.", "prompt_tokens": 31, "gen_tokens": 20, "decode_tps": 9.82, "first_text_ms": 757.6, "wall_s": 2.697}
+{"id": "e53", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Good morning", "prompt_tokens": 23, "gen_tokens": 3, "decode_tps": 9.31, "first_text_ms": 603.5, "wall_s": 0.823}
+{"id": "e54", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Mice", "prompt_tokens": 23, "gen_tokens": 3, "decode_tps": 8.73, "first_text_ms": 648.7, "wall_s": 0.873}
+{"id": "e55", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Distance", "prompt_tokens": 27, "gen_tokens": 2, "decode_tps": 9.29, "first_text_ms": 755.1, "wall_s": 0.863}
+{"id": "e56", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "11", "prompt_tokens": 31, "gen_tokens": 3, "decode_tps": 9.65, "first_text_ms": 820.4, "wall_s": 1.031}
+{"id": "e57", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "886", "prompt_tokens": 23, "gen_tokens": 4, "decode_tps": 9.66, "first_text_ms": 606.6, "wall_s": 0.917}
+{"id": "e58", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "212", "prompt_tokens": 30, "gen_tokens": 4, "decode_tps": 9.45, "first_text_ms": 755.0, "wall_s": 1.075}
+{"id": "e59", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Yellow, sometimes green.", "prompt_tokens": 22, "gen_tokens": 6, "decode_tps": 9.18, "first_text_ms": 615.4, "wall_s": 1.168}
+{"id": "e60", "correct": true, "lang_ok": true, "wrong_kw": [], "answer": "Plants use sunlight, water, and carbon dioxide to create food and release oxygen.", "prompt_tokens": 22, "gen_tokens": 17, "decode_tps": 9.73, "first_text_ms": 617.9, "wall_s": 2.265}
