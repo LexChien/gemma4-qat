@@ -31,3 +31,4 @@
 - [2026-12-28_github_publish_neo_m18a.md](2026-12-28_github_publish_neo_m18a.md)：M18-A 公開更新到 LexChien/gemma4-qat（Lex 21:02「Commit push」）：commit 2ba653aa…，9 檔 +877（M18-A 日誌與索引、`neo_bench120.py`、6 份 120 題評測紀錄）；SBS、safetensors、編譯產物與只留本機的授權日誌不上傳；已去識別化、掃描無金鑰、無 force-push（Gemma4-QAT）
 - 2026-12-29：套用全專案紀錄規則 V2，從 C001 起 — [Log.md](2026-12-29/Log.md)・[SHA256.md](2026-12-29/SHA256.md)・[Logbook.md](2026-12-29/Logbook.md)（Gemma4-QAT）
 - [29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md](29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md)：2026-12-29 獨立重驗 M16.1 與 M18-A。檔案雜湊、val_sft、C++ 6 題 5/6、加 BOS PPL、Plain 104/120 與 107/120、Envelope 91/120 與 94/120 的分數相符；RSS 與 tok/s 與 M16.1 紀錄不符（Gemma4-QAT）
+- 2026-12-30：公開先前未發佈的紀錄，從 C058 起 — [Log.md](2026-12-30/Log.md)・[SHA256.md](2026-12-30/SHA256.md)・[Logbook.md](2026-12-30/Logbook.md)（Gemma4-QAT）

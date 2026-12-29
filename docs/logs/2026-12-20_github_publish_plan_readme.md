@@ -30,3 +30,14 @@
 - 作者與提交者沿用 `c430290`／`460b57f` 的 GitHub noreply 身分；只做 fast-forward push，不 force-push、不改寫歷史。
 - 前一個遠端 `main`：`460b57f64358b3110d53309f74dce6a1a36e2404`。
 - 推送後以 `git ls-remote` 核對遠端 `main`，並下載 GitHub raw 的 `docs/Plan/README.md` 比對 sha256；結果記在工作專案的本篇副本。
+
+## 推送與遠端核對（工作專案副本補記，Gemma4-QAT／GrokBot executor）
+
+- commit：`285df9e4e4358c92b036b3506f1f3166ec760f40`（2026-12-20 16:37:43 Asia/Taipei），作者與提交者 `Lex Chien <[EMAIL]>`。
+- `git push origin main:main`：`460b57f..285df9e  main -> main`，fast-forward，未 force-push。
+- `git ls-remote origin refs/heads/main`：`285df9e4e4358c92b036b3506f1f3166ec760f40`，與本機 HEAD 相同。
+- GitHub raw `docs/Plan/README.md` sha256 `c6cbc231ed992be7f132c73e3ca01a7c73460796248a06230fd99f1f16228644`，與發佈副本及工作專案相同。
+- GitHub raw `docs/logs/2026-12-20_github_publish_plan_readme.md` sha256 `811e9fa456a14833e2c88e3d54e0a91ca7dc51d8c8aa04956c0fb535a66f6c64`（公開版），與本機發佈副本相同。
+- GitHub raw `docs/logs/README.md` sha256 `b84b9ca5f4905aae96d09074e93abb46ef5e312309b1f1a9ca433223b7707aaa`，與發佈副本相同。
+- 變更檔案 3 個：`docs/Plan/README.md`、`docs/logs/2026-12-20_github_publish_plan_readme.md`（新增）、`docs/logs/README.md`；共 +37 行。
+- 未納入 `docs/logs/[LOCAL_ONLY_LOG]`；未動 `src/gemma`、`weights/`、`Gemma4-Portable`。

@@ -58,3 +58,20 @@
 | M18-A 評測工具、評測與日誌 | Gemma4-QAT |
 | 本次公開整理（稽核、挑檔、去識別化、提交、推送、本篇） | Gemma4-QAT（GrokBot executor） |
 | 放行 | Lex（2026-12-28 21:02「Commit push」） |
+
+## 推送與遠端核對（工作專案副本補記，Gemma4-QAT／GrokBot executor）
+
+- 第二次提交（發佈日誌與索引）：`a5991d8da9accd406546e53ab8050ab0d378ee3e`（2026-12-28 21:06:36 Asia/Taipei），作者與提交者 `Lex Chien <[EMAIL]>`；2 個檔案，+61／−0。
+- `git push origin main`：`2ba653a..a5991d8  main -> main`，fast-forward，未 force-push。
+- `git ls-remote origin refs/heads/main`：`a5991d8da9accd406546e53ab8050ab0d378ee3e`，與本機發佈副本 HEAD 相同；工作區乾淨。
+- 兩次提交合計（`47e47a4..a5991d8`）：10 個檔案，+938／−0。
+- GitHub raw（以 commit `a5991d8` 下載）sha256 與本機發佈副本相同：
+  - `docs/logs/2026-12-28_github_publish_neo_m18a.md` `e9e48545aa796b234eeea5f032c7baf9da3c6c485148c0b210b0c305f409c641`（公開版）
+  - `docs/logs/README.md` `12239e9814dee5e6bef4f19bcfb4508c05f044999e5b8a00bc489914b5d3f615`
+  - `docs/logs/2026-12-26_M18A_bench120.md` `9a7b4fdedf96b428f69cf912900ac4949973e23de51922b856525460bae7bf66`
+  - `src/g4qat/eval/neo_bench120.py` `edc67adee6bb11fe436a5af9159bc92b5e1cd7a3adedde86b3a69476654b7fd5`
+  - `docs/Plan/m18/raw/m18_eval/summary_neo_a_m16_1_e1.json` `e40d963675f665473504857ed51bb77653dc6e41e8593fe9c3fce33bd87c01ea`
+  - `docs/Plan/m18/raw/m18_eval/plain_neo_a_m16_1_e1.jsonl` `4acf4102097679231113522eba48fc4a60743d05200b7865245593d3f950c335`
+  - `docs/Plan/m18/raw/m18_eval/env_clean_master.jsonl` `dd745d60d36d9223d8a0b58ce09c62190e54b47497e2b19ac25ffec45c85eb8d`
+- 遠端 `out/neo/gemma4-neo-a-2.28g-qatv2-e1.sbs` 回 404；倉庫未追蹤任何 `.sbs`、`.safetensors`、`.gguf`、`.bin`，也未追蹤 `docs/logs/[LOCAL_ONLY_LOG]`。
+- 本段補記只寫在工作專案副本，與 2026-12-20 的做法相同。
