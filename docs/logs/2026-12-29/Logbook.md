@@ -189,7 +189,7 @@ Lex 詢問專案是否隱瞞或造假結果或架構。本次由 Gemma4-QAT（Gr
 
 ## 續記 7. 版本與交付
 
-- 提交與推送尚未完成。完成後補記 commit。
+- C052：https://github.com/LexChien/gemma4-qat/commit/8afe653904b7b76d2d30309c6de2b8d1d5558354 （2026-12-29 20:05:39 Asia/Taipei），eeb8219..8afe653，fast-forward，26 個檔案。包含先前只在工作專案的 C035，以及本次 C036 起的重驗紀錄。公開 Logbook 的中間 EOF 已一併移除。
 
 ## 續記 8. 未解事項
 
