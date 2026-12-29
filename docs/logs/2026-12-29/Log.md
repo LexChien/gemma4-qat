@@ -1,6 +1,6 @@
 # Gemma4-QAT Log｜2026-12-29（Asia/Taipei）
 
-> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C010, C018, C019, C024, C039, C048, C049, C051, C052, C053。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
+> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C010, C018, C019, C024, C039, C048, C049, C051, C052, C053, C054, C055, C056。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
 
 本檔只追加。每條指令先寫開始紀錄，結束後追加同編號的結束紀錄。每個 C 編號對應記錄器實際以 /bin/bash -c 執行的內層指令；外層呼叫為透過暫存記錄器傳入該指令，雜湊對象是內層指令原文。C001 除外，為開工前檢查時實際送出的指令，事後補登。公開副本會去識別化並對公開版指令重算雜湊。
 
@@ -1178,5 +1178,65 @@
 - 指令 JSON："python3 - << 'PY'\nfrom pathlib import Path\np = Path(\"docs/logs/2026-12-29/Logbook.md\")\ns = p.read_text(encoding=\"utf-8\")\nold = \"- 提交與推送尚未完成。完成後補記 commit。\"\nnew = \"- C052：https://github.com/LexChien/gemma4-qat/commit/8afe653904b7b76d2d30309c6de2b8d1d5558354 （2026-12-29 20:05:39 Asia/Taipei），eeb8219..8afe653，fast-forward，26 個檔案。包含先前只在工作專案的 C035，以及本次 C036 起的重驗紀錄。公開 Logbook 的中間 EOF 已一併移除。\"\nassert s.count(old)==1\neof = \"// EOF Gemma4-QAT (Grok Bot)\\n\"\ns = s.replace(old, new)\nassert s.endswith(eof)\nassert s.count(\"// EOF Gemma4-QAT (Grok Bot)\")==1\np.write_text(s, encoding=\"utf-8\")\nprint(\"updated\")\nPY\npython3 /tmp/gq10_publish.py sync\ncd ~/Documents/AI/gemma4-qat-publish\ngit status --short\npython3 - << 'PY'\nfrom pathlib import Path\nfor f in [\"README.md\",\"AGENTS.md\",\"docs/logs/2026-12-29/Log.md\",\"docs/logs/2026-12-29/SHA256.md\",\"docs/logs/2026-12-29/Logbook.md\",\"docs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md\"]:\n    lines=Path(f).read_text(encoding=\"utf-8\").splitlines()\n    hits=[i+1 for i,l in enumerate(lines) if l.strip()==\"// EOF Gemma4-QAT (Grok Bot)\"]\n    print(f, hits, lines[-1])\nPY\n"
 - 指令 UTF-8 位元組數：1234
 - 指令 SHA-256：5d6561af86093ae3f0671b2c37dfd188539272305fd05a4087ecbdead69f85d7
+
+## C053 結束
+
+- 結束時間：2026-12-29T20:05:53+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："updated\ndocs/logs/2026-12-29/Logbook.md EOF [205] last // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md EOF [57] last // EOF Gemma4-QAT (Grok Bot)\nREADME.md EOF [193] last // EOF Gemma4-QAT (Grok Bot)\nAGENTS.md EOF [27] last // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/2026-12-29/Log.md EOF [1182] last // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/2026-12-29/SHA256.md EOF [3724] last // EOF Gemma4-QAT (Grok Bot)\n{\"files\": [\"README.md\", \"AGENTS.md\", \"docs/logs/2026-12-29/Log.md\", \"docs/logs/2026-12-29/SHA256.md\", \"docs/logs/2026-12-29/Logbook.md\", \"docs/logs/README.md\", \"docs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md\", \"docs/logs/2026-12-26_M16_1_neo_a_epoch1.md\", \"docs/logs/2026-12-26_M18A_bench120.md\", \"docs/Plan/m18/raw/reverify-20261229/29122026_canary_e1.py\", \"docs/Plan/m18/raw/reverify-20261229/canary_e1.json\", \"docs/Plan/m18/raw/reverify-20261229/clean_sunmoon_a8.json\", \"docs/Plan/m18/raw/reverify-20261229/clean_sunmoon_a8.py\", \"docs/Plan/m18/raw/reverify-20261229/env_clean_master.jsonl\", \"docs/Plan/m18/raw/reverify-20261229/env_neo_a_m16_1_e1.jsonl\", \"docs/Plan/m18/raw/reverify-20261229/plain_clean_master.jsonl\", \"docs/Plan/m18/raw/reverify-20261229/plain_neo_a_m16_1_e1.jsonl\", \"docs/Plan/m18/raw/reverify-20261229/ppl_bos.json\", \"docs/Plan/m18/raw/reverify-20261229/ppl_bos_reverify.py\", \"docs/Plan/m18/raw/reverify-20261229/srv_canary_e1.log\", \"docs/Plan/m18/raw/reverify-20261229/srv_clean_master.log\", \"docs/Plan/m18/raw/reverify-20261229/srv_clean_sunmoon.log\", \"docs/Plan/m18/raw/reverify-20261229/srv_neo_a_m16_1_e1.log\", \"docs/Plan/m18/raw/reverify-20261229/summary_clean_master.json\", \"docs/Plan/m18/raw/reverify-20261229/summary_env_clean_master.json\", \"docs/Plan/m18/raw/reverify-20261229/summary_env_neo_a_m16_1_e1.json\", \"docs/Plan/m18/raw/reverify-20261229/summary_neo_a_m16_1_e1.json\", \"docs/Plan/m18/raw/reverify-20261229/summary_plain_clean_master.json\"], \"scan_hits\": [], \"redacted_commands\": [\"C010\", \"C018\", \"C019\", \"C024\", \"C039\", \"C048\", \"C049\", \"C051\", \"C052\", \"C053\"]}\n M docs/logs/2026-12-29/Log.md\n M docs/logs/2026-12-29/Logbook.md\n M docs/logs/2026-12-29/SHA256.md\nREADME.md [193] // EOF Gemma4-QAT (Grok Bot)\nAGENTS.md [27] // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/2026-12-29/Log.md [1182] // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/2026-12-29/SHA256.md [3724] // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/2026-12-29/Logbook.md [205] // EOF Gemma4-QAT (Grok Bot)\ndocs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md [57] // EOF Gemma4-QAT (Grok Bot)\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat-publish/docs/logs/2026-12-29/Log.md", "before_sha256": "d3688cc2a7fea53f4dabdb4f8d93cd052c75d85b00e2717573a2308b0d6da91e", "after_sha256": "1bab9efb6afaf538fbfcf8010b78aee18b84dd82c74a712005221f53f6fb92af"}, {"file": "gemma4-qat-publish/docs/logs/2026-12-29/Logbook.md", "before_sha256": "e6677c76aa7054bcb0e07f1537beaddf9e77b8eb84acf9f38ac0f3c00fa1c163", "after_sha256": "4b760b97124a3091b276add813ecc36d3cd663e5e1f4cea32fded2a09906656a"}, {"file": "gemma4-qat-publish/docs/logs/2026-12-29/SHA256.md", "before_sha256": "150b2850fe9c6665599ac555760cb6e23fb769dec981eff1369a7e9d641fda86", "after_sha256": "54ce95d484090f304e8fd68dab8b57a1cb6a9909d2a6818535aaf78c00112b6b"}, {"file": "gemma4-qat/docs/logs/2026-12-29/Log.md", "before_sha256": "629eeace5cd13e36803a8534dc18c5ad2258e299295b59258200f0898194d4c3", "after_sha256": "1aa9fd285cd3323e692bd84797b3d6d162e4a3852026bed1c62817515605bca1"}, {"file": "gemma4-qat/docs/logs/2026-12-29/Logbook.md", "before_sha256": "e6677c76aa7054bcb0e07f1537beaddf9e77b8eb84acf9f38ac0f3c00fa1c163", "after_sha256": "4b760b97124a3091b276add813ecc36d3cd663e5e1f4cea32fded2a09906656a"}, {"file": "gemma4-qat/docs/logs/2026-12-29/SHA256.md", "before_sha256": "d36769a84d7d8e7fd272cf5f5d5f5d50ebb55f33f80585ecc6f2d771c1cbf73a", "after_sha256": "88bf51cdea349d47225e01f00da854446bddcab8795d383b5f4bbed1e2a5c782"}, {"file": "gemma4-qat/docs/logs/2026-12-29/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C053](SHA256.md#c053)
+
+## C054 開始
+
+- 開始時間：2026-12-29T20:05:58+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：提交並推送重驗公開紀錄的收尾日誌
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 8afe653904b7b76d2d30309c6de2b8d1d5558354
+- 指令 JSON："cd ~/Documents/AI/gemma4-qat-publish\ngit fetch origin main\ntest \"$(git rev-parse HEAD)\" = \"$(git rev-parse origin/main)\"\ngit add -- docs/logs/2026-12-29/Log.md docs/logs/2026-12-29/Logbook.md docs/logs/2026-12-29/SHA256.md\ngit diff --cached --name-only\ngit -c user.name='Lex Chien' -c user.email='[EMAIL]' commit --author='Lex Chien <[EMAIL]>' -m 'docs: record reverification publication and closeout'\ngit push origin main\ngit rev-parse HEAD\ngit ls-remote origin refs/heads/main\ngit log -1 --format='%an <%ae> %cI'\ngit status --short\n"
+- 指令 UTF-8 位元組數：534
+- 指令 SHA-256：6b24cb93448d7a671c5be7322e903e5cf119a23a9c4121b36f61c25c11de4d25
+
+## C054 結束
+
+- 結束時間：2026-12-29T20:06:06+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："docs/logs/2026-12-29/Log.md\ndocs/logs/2026-12-29/Logbook.md\ndocs/logs/2026-12-29/SHA256.md\n[main 8922b49] docs: record reverification publication and closeout\n 3 files changed, 112 insertions(+), 5 deletions(-)\n8922b49d142158b913c9967cf6523bde6ea34d08\n8922b49d142158b913c9967cf6523bde6ea34d08\trefs/heads/main\nLex Chien <[EMAIL]> 2026-12-29T20:06:01+08:00\n"
+- 錯誤 stderr JSON："來自 github.com:LexChien/gemma4-qat\n * branch            main       -> FETCH_HEAD\nTo github.com:LexChien/gemma4-qat.git\n   8afe653..8922b49  main -> main\n"
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-29/Log.md", "before_sha256": "92d77559e64a2e65b705c396f14e1aa40cc2f2d0973657379d355842a1626bb0", "after_sha256": "e76549f5015ee7107879a78153dee0b84c5b0595ae6b98b8165edb89d9298255"}, {"file": "gemma4-qat/docs/logs/2026-12-29/SHA256.md", "before_sha256": "b35389597c0c601b6322b2bc71d24a4348d721c491e35be0b0f3bf742c4750ee", "after_sha256": "bb2e00a69bc9fc3c51beb9bed231f5df71f2eedd77c550cf91fa23c14dfa3e74"}, {"file": "gemma4-qat/docs/logs/2026-12-29/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C054](SHA256.md#c054)
+
+## C055 開始
+
+- 開始時間：2026-12-29T20:06:16+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：核對遠端 raw 檔案 SHA-256、收尾檢查與 EOF
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 8922b49d142158b913c9967cf6523bde6ea34d08
+- 指令 JSON："python3 - << 'PY'\nimport hashlib, json, subprocess, urllib.request, urllib.parse\nfrom pathlib import Path\nP = Path(\"~/Documents/AI/gemma4-qat-publish\")\nhead = subprocess.check_output([\"git\",\"-C\",str(P),\"rev-parse\",\"HEAD\"], text=True).strip()\nfiles = subprocess.check_output([\"git\",\"-C\",str(P),\"show\",\"--pretty=\",\"--name-only\",\"8afe653904b7b76d2d30309c6de2b8d1d5558354\"], text=True).splitlines()\nfiles += [\"docs/logs/2026-12-29/Log.md\",\"docs/logs/2026-12-29/SHA256.md\",\"docs/logs/2026-12-29/Logbook.md\"]\nfiles = sorted(set(f for f in files if f))\nresults=[]\nfor f in files:\n    url = \"https://raw.githubusercontent.com/LexChien/gemma4-qat/\"+head+\"/\"+urllib.parse.quote(f)\n    with urllib.request.urlopen(url, timeout=30) as r:\n        b = r.read()\n    local = (P/f).read_bytes()\n    results.append({\"file\": f, \"match\": hashlib.sha256(b).hexdigest()==hashlib.sha256(local).hexdigest(), \"remote\": hashlib.sha256(b).hexdigest()})\nprint(json.dumps({\"commit\": head, \"count\": len(results), \"all_match\": all(x[\"match\"] for x in results), \"mismatches\": [x[\"file\"] for x in results if not x[\"match\"]]}, ensure_ascii=False, indent=2))\nPY\npython3 /tmp/gemma4-qat-doc-20261229-1808/logger.py check ~/Documents/AI/gemma4-qat-publish\necho '--- eof published ---'\npython3 - << 'PY'\nfrom pathlib import Path\nroot=Path(\"~/Documents/AI/gemma4-qat-publish\")\nfor f in [\"README.md\",\"AGENTS.md\",\"docs/logs/2026-12-29/Log.md\",\"docs/logs/2026-12-29/SHA256.md\",\"docs/logs/2026-12-29/Logbook.md\",\"docs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md\"]:\n    lines=(root/f).read_text(encoding=\"utf-8\").splitlines()\n    hits=[i+1 for i,l in enumerate(lines) if l.strip()==\"// EOF Gemma4-QAT (Grok Bot)\"]\n    print(f, hits, \"last_ok\", lines[-1].strip()==\"// EOF Gemma4-QAT (Grok Bot)\")\nPY\necho '--- working eof ---'\ncd ~/Documents/AI/gemma4-qat\npython3 - << 'PY'\nfrom pathlib import Path\nfor f in [\"README.md\",\"AGENTS.md\",\"docs/logs/2026-12-29/Log.md\",\"docs/logs/2026-12-29/SHA256.md\",\"docs/logs/2026-12-29/Logbook.md\"]:\n    lines=Path(f).read_text(encoding=\"utf-8\").splitlines()\n    hits=[i+1 for i,l in enumerate(lines) if l.strip()==\"// EOF Gemma4-QAT (Grok Bot)\"]\n    print(f, hits, \"last_ok\", lines[-1].strip()==\"// EOF Gemma4-QAT (Grok Bot)\")\nPY\ngit -C ~/Documents/AI/gemma4-qat-publish status --short\ngit -C ~/Documents/AI/gemma4-qat-publish log -3 --oneline\n"
+- 指令 UTF-8 位元組數：2347
+- 指令 SHA-256：7fefe5cf48e16f28fb4b59cb598b734a50306f2684af2b4c64ed547a90129005
+
+## C055 結束
+
+- 結束時間：2026-12-29T20:06:31+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\n  \"commit\": \"8922b49d142158b913c9967cf6523bde6ea34d08\",\n  \"count\": 26,\n  \"all_match\": true,\n  \"mismatches\": []\n}\n{\"checked\": \"working\", \"count\": 55, \"range\": [\"C001\", \"C055\"], \"completed\": 54, \"result\": \"PASS\"}\n--- eof published ---\nREADME.md [193] last_ok True\nAGENTS.md [27] last_ok True\ndocs/logs/2026-12-29/Log.md [1182] last_ok True\ndocs/logs/2026-12-29/SHA256.md [3724] last_ok True\ndocs/logs/2026-12-29/Logbook.md [205] last_ok True\ndocs/logs/29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md [57] last_ok True\n--- working eof ---\nREADME.md [80] last_ok True\nAGENTS.md [27] last_ok True\ndocs/logs/2026-12-29/Log.md [] last_ok False\ndocs/logs/2026-12-29/SHA256.md [] last_ok False\ndocs/logs/2026-12-29/Logbook.md [205] last_ok True\n8922b49 docs: record reverification publication and closeout\n8afe653 docs: independently reverify Neo M16.1 and M18-A\neeb8219 docs: record document rules verification and closeout\n"
+- 錯誤 stderr JSON："Traceback (most recent call last):\n  File \"/tmp/gemma4-qat-doc-20261229-1808/logger.py\", line 228, in <module>\n    check(P)\n    ~~~~~^^^\n  File \"/tmp/gemma4-qat-doc-20261229-1808/logger.py\", line 182, in check\n    b = L[c][\"結束\"]\n        ~~~~^^^^^^^^\nKeyError: '結束'\n"
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-29/Log.md", "before_sha256": "0087a98fea997466d32fafdd87350dc82e3d6bf2bc1fd93f371904395be2a840", "after_sha256": "82dd4c2aa86b47c647b040616eee7865c4d5f3d305f1bdb3608419d5232768f3"}, {"file": "gemma4-qat/docs/logs/2026-12-29/SHA256.md", "before_sha256": "c4d1897ed20392cb6d9abc3af5390b664b3f2c5f70f87c765f7ebc2b06c458dd", "after_sha256": "26b8506315150670f42d8f59882d93bcab9db7d7b6b2a68345ae629537c72546"}, {"file": "gemma4-qat/docs/logs/2026-12-29/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C055](SHA256.md#c055)
+
+## C056 開始
+
+- 開始時間：2026-12-29T20:06:51+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：同步並推送已完成的收尾紀錄
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 8922b49d142158b913c9967cf6523bde6ea34d08
+- 指令 JSON："python3 /tmp/gq10_publish.py sync\ncd ~/Documents/AI/gemma4-qat-publish\ngit status --short\ngit fetch origin main\ntest \"$(git rev-parse HEAD)\" = \"$(git rev-parse origin/main)\"\ngit add -- docs/logs/2026-12-29/Log.md docs/logs/2026-12-29/Logbook.md docs/logs/2026-12-29/SHA256.md\ngit diff --cached --name-only\ngit -c user.name='Lex Chien' -c user.email='[EMAIL]' commit --author='Lex Chien <[EMAIL]>' -m 'docs: publish reverification closeout records'\ngit push origin main\ngit rev-parse HEAD\ngit ls-remote origin refs/heads/main\ngit status --short\n"
+- 指令 UTF-8 位元組數：544
+- 指令 SHA-256：d78c0f23fd4ea31b3ae09f35dd8da8141c50bb4044c0e4abc2ca67ce87a95e2f
 
 // EOF Gemma4-QAT (Grok Bot)
