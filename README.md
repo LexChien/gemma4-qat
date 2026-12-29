@@ -1,3 +1,4 @@
+// BOF Gemma4-QAT (Grok Bot)
 # Gemma 4 E2B QAT（gemma.cpp SBS）
 
 Gemma 4 E2B 的量化感知微調（QAT / LoRA-QAT）與 [gemma.cpp](https://github.com/google/gemma.cpp) SBS 打包實驗。目標是在現有 `gemma_native` 0.2.1 上，提供可載入、可正確回答的傳統中文／英文模型檔。本倉庫**不使用** llama.cpp，也不產生或依賴 GGUF。
@@ -177,3 +178,16 @@ envelope 下中文回答長度約從 A-M8 的 24 字回到約 105–108 字。�
 - **開工前閱讀**：先讀本專案 `README.md`、`AGENTS.md`、長期記憶及現行計畫，再讀最近的 `Logbook.md` 與 `Log.md`，按 C 編號核對 `SHA256.md`；確認進度、授權與停止點後，在 `Log.md` 寫開工紀錄。
 - **收尾驗收**：對照三檔、實際檔案與版本，逐筆重算指令 SHA-256，確認編號、筆數、原文、退出碼與摘要一致；發現漏記即補登，保留失敗與更正經過。
 - **保密與舊紀錄**：不保存金鑰、密碼、權杖或其他機密；公開前先遮蔽敏感值。2026-12-29 以前的單檔日誌保留原文。
+
+## 文件紀錄規則更新（2026-12-29 18:08 起生效）
+
+依據 `29122026_AIWorkFramework_GrokBot_全專案文件紀錄規則更新.md`（SHA-256：`02bf37e52c7de6f4e3f8fd9bbb0843786dbf477a1d387ef36f92deed4e3aa804`），適用所有主責與子智慧體，並維持專案之間的資料、權限、待辦及停止點隔離。
+
+1. **開工前閱讀**：先讀本案 README.md、AGENTS.md、長期記憶、最近的 Logbook.md 與 Log.md，按 C 編號查 SHA256.md，核對版本、授權及未結事項。
+2. **Log.md**：只追加逐筆操作及智慧體執行紀錄，記錄時間、執行者、派工、原始指令、工作目錄、退出碼、錯誤、重試、公開回報與 SHA-256。每個指令批次使用唯一 C 編號；重試另編新號；未取得退出碼標「未查到」。
+3. **SHA256.md**：保留每筆完整指令、多行腳本及雜湊，可按 C 編號回查 Log.md。兩檔先遮蔽敏感值，並核對相同的 UTF-8 原文。
+4. **Logbook.md**：完成、暫停或交接前，以 C 編號整理開發經過、問題、決策依據、修正、驗測結果及未解事項；主責者核對三檔與子智慧體紀錄。
+5. **目錄與保留**：日誌依日期放在 `docs/logs/YYYY-MM-DD/`。舊紀錄保留原文，不建立只差大小寫的重複檔；沿用現有授權，不得因此恢復停案或開啟實盤。
+6. **文件首尾與命名**：每個文件第一行寫 `// BOF {AI model name}`，最後一行寫 `// EOF {AI model name}`；本助理使用 `Gemma4-QAT (Grok Bot)`。除固定檔名 Log.md、SHA256.md、Logbook.md 外，新文件命名為 `{ddmmyyyy}_{AI NAME}_{Model}_{title}.md`，例如 `29122026_Gemma4-QAT_GrokBot_標題.md`。已有 README.md、AGENTS.md 等固定入口保留原檔名。
+
+// EOF Gemma4-QAT (Grok Bot)
