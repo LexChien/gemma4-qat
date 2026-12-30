@@ -765,4 +765,44 @@
 - 指令 UTF-8 位元組數：145
 - 指令 SHA-256：b352228b3a00e391090f5106030acac4c61c18be99e228eec6cb4f9b117ef458
 
+## C095 結束
+
+- 結束時間：2026-12-30T19:27:13+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"changed\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/Logbook.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"scan_hits\": []}\n{\"checked\": \"working\", \"count\": 95, \"range\": [\"C001\", \"C095\"], \"completed\": 94, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 95, \"range\": [\"C001\", \"C095\"], \"completed\": 94, \"result\": \"PASS\"}\n[main 56cbab7] docs: record read-only Gemma4-Neo SBS format investigation\n 3 files changed, 1246 insertions(+), 2 deletions(-)\n\nTo github.com:LexChien/gemma4-qat.git\n   3d69d85..56cbab7  main -> main\n\n{\"commit\": \"56cbab78fe422bb8d6a6b225b9b52d96396ff3dc\", \"url\": \"https://github.com/LexChien/gemma4-qat/commit/56cbab78fe422bb8d6a6b225b9b52d96396ff3dc\", \"author\": \"Lex Chien <[EMAIL]> 2026-12-30T19:27:08+08:00\", \"files\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/Logbook.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"status\": \"\"}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat-publish/docs/logs/2026-12-30/Logbook.md", "before_sha256": "c96a913fa7ccb8497acbc09f088b4c429c4e486f41b81a4b7d5460506d3962ee", "after_sha256": "bb6c947a98a99ea832fb835728df27f8466c8d7962010f9d45ff67ba1a83aeb5"}, {"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C095](SHA256.md#c095)
+
+## C096 開始
+
+- 開始時間：2026-12-30T19:27:19+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：核對 CSDN 查證日誌的遠端 raw 雜湊
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 56cbab78fe422bb8d6a6b225b9b52d96396ff3dc
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py verify\n"
+- 指令 UTF-8 位元組數：84
+- 指令 SHA-256：2c51b8357349dc89ab5aa6cc13bd18430762e7e6e0ba9889d838cb1e31f2cdee
+
+## C096 結束
+
+- 結束時間：2026-12-30T19:27:20+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"commit\": \"56cbab78fe422bb8d6a6b225b9b52d96396ff3dc\", \"matched\": 3, \"count\": 3, \"files\": [{\"file\": \"docs/logs/2026-12-30/Log.md\", \"sha256\": \"24a27fa4deea5cb3217061e20b86bb7aeac412702f7a4dae9f2a7b830075ade3\", \"match\": true}, {\"file\": \"docs/logs/2026-12-30/Logbook.md\", \"sha256\": \"bb6c947a98a99ea832fb835728df27f8466c8d7962010f9d45ff67ba1a83aeb5\", \"match\": true}, {\"file\": \"docs/logs/2026-12-30/SHA256.md\", \"sha256\": \"2109656c1ebe3915608d072485b6fc6a5f1d01bd1c9f9141a2adb6bd9f840edd\", \"match\": true}]}\n{\"checked\": \"working\", \"count\": 96, \"range\": [\"C001\", \"C096\"], \"completed\": 95, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 95, \"range\": [\"C001\", \"C095\"], \"completed\": 94, \"result\": \"PASS\"}\npublish boundaries PASS; working yesterday logs unchanged\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C096](SHA256.md#c096)
+
+## C097 開始
+
+- 開始時間：2026-12-30T19:27:23+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：提交並推送 CSDN 查證日誌的核對紀錄
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 56cbab78fe422bb8d6a6b225b9b52d96396ff3dc
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py commit 'docs: record SBS investigation publication verification'\n"
+- 指令 UTF-8 位元組數：142
+- 指令 SHA-256：adb03def069993201d325feaa8551362a594862477d705d69251cac8727f956f
+
 // EOF Gemma4-QAT (Grok Bot)
