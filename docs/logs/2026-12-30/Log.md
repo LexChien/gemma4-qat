@@ -1,6 +1,6 @@
 // BOF Gemma4-QAT (Grok Bot)
 
-> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C058, C065, C066。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
+> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C058, C065, C066, C108。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
 
 # Gemma4-QAT Log｜2026-12-30（Asia/Taipei）
 
@@ -964,5 +964,85 @@
 - 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py commit 'docs: record remote verification of Gemma4-Neo extraction logs'\n"
 - 指令 UTF-8 位元組數：149
 - 指令 SHA-256：15153c13890033abab3c908f4ef055542398616901a975df128b72225f4c1015
+
+## C105 結束
+
+- 結束時間：2026-12-30T19:32:47+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"changed\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"scan_hits\": []}\n{\"checked\": \"working\", \"count\": 105, \"range\": [\"C001\", \"C105\"], \"completed\": 104, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 105, \"range\": [\"C001\", \"C105\"], \"completed\": 104, \"result\": \"PASS\"}\n[main 6690c5c] docs: record remote verification of Gemma4-Neo extraction logs\n 2 files changed, 74 insertions(+), 2 deletions(-)\n\nTo github.com:LexChien/gemma4-qat.git\n   8418f15..6690c5c  main -> main\n\n{\"commit\": \"6690c5c6ff3d34d7072f59799429e350b2b93bf3\", \"url\": \"https://github.com/LexChien/gemma4-qat/commit/6690c5c6ff3d34d7072f59799429e350b2b93bf3\", \"author\": \"Lex Chien <[EMAIL]> 2026-12-30T19:32:42+08:00\", \"files\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"status\": \"\"}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C105](SHA256.md#c105)
+
+## C106 開始
+
+- 開始時間：2026-12-30T19:32:58+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：核對最後一次私人抽取日誌提交並執行結案檢查
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6690c5c6ff3d34d7072f59799429e350b2b93bf3
+- 指令 JSON："set -e\nPYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py verify\ntest ! -e \"$HOME/.gq14-extract\"\necho \"temp dir absent\"\nPYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'\nimport sys,json\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport logger as L\nfor n in (\"Log.md\",\"Logbook.md\",\"SHA256.md\"):\n ls=(L.D/n).read_text(encoding=\"utf-8\").splitlines()\n assert ls[0]==\"// BOF Gemma4-QAT (Grok Bot)\" and ls[-1]==\"// EOF Gemma4-QAT (Grok Bot)\"\n assert sum(x.startswith(\"// EOF\") for x in ls)==1\nprint(\"BOF/EOF PASS\")\nL.check(L.W,pending=True)\nPY\n"
+- 指令 UTF-8 位元組數：565
+- 指令 SHA-256：517fa838d057e646330df84af77ee566ff36b7a3cbf6f04afb8d625ac3180498
+
+## C106 結束
+
+- 結束時間：2026-12-30T19:32:59+08:00（Asia/Taipei）
+- 退出碼：1
+- 實際結果 stdout JSON："{\"commit\": \"6690c5c6ff3d34d7072f59799429e350b2b93bf3\", \"matched\": 2, \"count\": 2, \"files\": [{\"file\": \"docs/logs/2026-12-30/Log.md\", \"sha256\": \"2e67056906b637947d12b7bf5c97a429c0c5dcfaa1f8d7f73be7a358d2862e05\", \"match\": true}, {\"file\": \"docs/logs/2026-12-30/SHA256.md\", \"sha256\": \"c7a24edc5ce1f10891326627ceaa0a9c02bd3d1493a274a7f98544fe20e31aa0\", \"match\": true}]}\n{\"checked\": \"working\", \"count\": 106, \"range\": [\"C001\", \"C106\"], \"completed\": 105, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 105, \"range\": [\"C001\", \"C105\"], \"completed\": 104, \"result\": \"PASS\"}\npublish boundaries PASS; working yesterday logs unchanged\ntemp dir absent\n"
+- 錯誤 stderr JSON："Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n"
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C106](SHA256.md#c106)
+
+## C107 開始
+
+- 開始時間：2026-12-30T19:33:03+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：檢查 C106 邊界斷言失敗的原因
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6690c5c6ff3d34d7072f59799429e350b2b93bf3
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'\nimport sys,inspect\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport logger as L\nfor root in (L.W,getattr(L,\"P\",L.W)):\n print(root)\n for n in (\"Log.md\",\"Logbook.md\",\"SHA256.md\"):\n  p=root/\"docs/logs/2026-12-30\"/n\n  ls=p.read_text(encoding=\"utf-8\").splitlines()\n  print(n,len(ls),\"first:\",ls[0],\"last:\",ls[-1])\n  print([(i+1,x[:120]) for i,x in enumerate(ls) if x.startswith(\"// EOF\") or x.startswith(\"// BOF\")])\nprint(inspect.getsource(L.check))\nPY\n"
+- 指令 UTF-8 位元組數：500
+- 指令 SHA-256：f0f594d8a8057a142e37ce958ae71826168c54b74fc99319c422ff301a42ef43
+
+## C107 結束
+
+- 結束時間：2026-12-30T19:33:03+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："~/Documents/AI/gemma4-qat\nLog.md 1003 first: // BOF Gemma4-QAT (Grok Bot) last: - 指令 SHA-256：f0f594d8a8057a142e37ce958ae71826168c54b74fc99319c422ff301a42ef43\n[(1, '// BOF Gemma4-QAT (Grok Bot)')]\nLogbook.md 76 first: // BOF Gemma4-QAT (Grok Bot) last: // EOF Gemma4-QAT (Grok Bot)\n[(1, '// BOF Gemma4-QAT (Grok Bot)'), (76, '// EOF Gemma4-QAT (Grok Bot)')]\nSHA256.md 2038 first: // BOF Gemma4-QAT (Grok Bot) last: <!-- end-command C107 -->\n[(1, '// BOF Gemma4-QAT (Grok Bot)')]\n~/Documents/AI/gemma4-qat-publish\nLog.md 968 first: // BOF Gemma4-QAT (Grok Bot) last: // EOF Gemma4-QAT (Grok Bot)\n[(1, '// BOF Gemma4-QAT (Grok Bot)'), (968, '// EOF Gemma4-QAT (Grok Bot)')]\nLogbook.md 76 first: // BOF Gemma4-QAT (Grok Bot) last: // EOF Gemma4-QAT (Grok Bot)\n[(1, '// BOF Gemma4-QAT (Grok Bot)'), (76, '// EOF Gemma4-QAT (Grok Bot)')]\nSHA256.md 1985 first: // BOF Gemma4-QAT (Grok Bot) last: // EOF Gemma4-QAT (Grok Bot)\n[(1, '// BOF Gemma4-QAT (Grok Bot)'), (1985, '// EOF Gemma4-QAT (Grok Bot)')]\ndef check(root, pending=False):\n    d, log, sh, starts, ends, other = parse(root)\n    assert starts == other, (\"ids mismatch\", starts, other)\n    assert starts == [\"C%03d\" % i for i in range(1, len(starts)+1)], starts\n    L = parse_log(log)\n    S = parse_sha(sh)\n    for c in starts:\n        a = L[c][\"開始\"]\n        cmd = json.loads(re.search(r\"(?m)^- 指令 JSON：(.*)$\", a).group(1))\n        h = re.search(r\"(?m)^- 指令 SHA-256：([0-9a-f]{64})$\", a).group(1)\n        assert cmd == S[c][\"cmd\"], (c, \"command mismatch\")\n        assert sha(cmd.encode()) == h == S[c][\"hash\"], (c, \"hash mismatch\")\n        if c not in ends and pending and [x for x in starts if x not in ends] == [c]:\n            continue\n        b = L[c][\"結束\"]\n        rc1 = re.search(r\"(?m)^- 退出碼：(.*)$\", b).group(1)\n        rc2 = re.search(r\"(?m)^- 退出碼：(.*)$\", S[c][\"meta\"]).group(1)\n        assert rc1 == rc2, (c, rc1, rc2)\n        for key in (\"開始時間\", \"工作目錄\"):\n            v1 = re.search(r\"(?m)^- \" + key + r\"：(.*)$\", a).group(1)\n            v2 = re.search(r\"(?m)^- \" + key + r\"：(.*)$\", S[c][\"meta\"]).group(1)\n            assert v1 == v2, (c, key)\n        assert re.search(r\"(?m)^- 結束時間：(.*)$\", b).group(1) == re.search(r\"(?m)^- 結束時間：(.*)$\", S[c][\"meta\"]).group(1), c\n    book = (d / \"Logbook.md\").read_text(encoding=\"utf-8\")\n    for name in (\"目標與起點\", \"開發經過\", \"遇到的問題\", \"決策依據\", \"修正方式\", \"驗測結果\", \"版本與交付\", \"未解事項\"):\n        assert name in book, name\n    refs = re.findall(r\"(?<![A-Za-z0-9_])C\\d{3,}(?![0-9])\", book)\n    assert all(x in starts for x in refs), [x for x in refs if x not in starts]\n    print(json.dumps({\"checked\": \"publish\" if Path(root) == P else \"working\", \"count\": len(starts),\n                      \"range\": [starts[0], starts[-1]] if starts else [], \"completed\": len(ends),\n                      \"result\": \"PASS\"}, ensure_ascii=False))\n\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C107](SHA256.md#c107)
+
+## C108 開始
+
+- 開始時間：2026-12-30T19:33:09+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：在已發布日誌與 Logbook 檢查 BOF/EOF 並結案
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6690c5c6ff3d34d7072f59799429e350b2b93bf3
+- 指令 JSON："set -e\nPYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'\nimport sys,json\nfrom pathlib import Path\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport logger as L\nprint(\"C106 失敗原因：指令執行中，logger 暫存的工作日誌尚未附加 EOF；已發布檔案與 Logbook 正常。\")\nassert not (Path.home()/\".gq14-extract\").exists()\nfor root in (L.P,):\n for n in (\"Log.md\",\"Logbook.md\",\"SHA256.md\"):\n  ls=(root/\"docs/logs/2026-12-30\"/n).read_text(encoding=\"utf-8\").splitlines()\n  assert ls[0]==\"// BOF Gemma4-QAT (Grok Bot)\" and ls[-1]==\"// EOF Gemma4-QAT (Grok Bot)\"\n  assert sum(x.startswith(\"// EOF\") for x in ls)==1\nL.check(L.W,pending=True)\nL.check(L.P,pending=False)\nPY\ngit -C ~/Documents/AI/gemma4-qat-publish status --short\n\n"
+- 指令 UTF-8 位元組數：742
+- 指令 SHA-256：335e67e93946b5e671d4ed9799149cadd11e531855abb16fc315068f5a30fa37
+
+## C108 結束
+
+- 結束時間：2026-12-30T19:33:09+08:00（Asia/Taipei）
+- 退出碼：1
+- 實際結果 stdout JSON："C106 失敗原因：指令執行中，logger 暫存的工作日誌尚未附加 EOF；已發布檔案與 Logbook 正常。\n{\"checked\": \"working\", \"count\": 108, \"range\": [\"C001\", \"C108\"], \"completed\": 107, \"result\": \"PASS\"}\n"
+- 錯誤 stderr JSON："Traceback (most recent call last):\n  File \"<stdin>\", line 13, in <module>\n  File \"/tmp/gemma4-qat-gq11-20261230/logger.py\", line 188, in check\n    b = L[c][\"結束\"]\n        ~~~~^^^^^^^^\nKeyError: '結束'\n"
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C108](SHA256.md#c108)
+
+## C109 開始
+
+- 開始時間：2026-12-30T19:33:16+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：同步、提交並推送結案檢查過程的日誌
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6690c5c6ff3d34d7072f59799429e350b2b93bf3
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py commit 'docs: record closeout checks for Gemma4-Neo extraction'\n"
+- 指令 UTF-8 位元組數：141
+- 指令 SHA-256：4640ad5f84e3c9704d94a432bc7253aff3d0157204a5b23b5504672798f8c8b1
 
 // EOF Gemma4-QAT (Grok Bot)
