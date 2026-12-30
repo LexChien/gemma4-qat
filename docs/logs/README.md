@@ -32,3 +32,4 @@
 - 2026-12-29：套用全專案紀錄規則 V2，從 C001 起 — [Log.md](2026-12-29/Log.md)・[SHA256.md](2026-12-29/SHA256.md)・[Logbook.md](2026-12-29/Logbook.md)（Gemma4-QAT）
 - [29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md](29122026_Gemma4-QAT_GrokBot_M16_1_M18A_獨立重驗.md)：2026-12-29 獨立重驗 M16.1 與 M18-A。檔案雜湊、val_sft、C++ 6 題 5/6、加 BOS PPL、Plain 104/120 與 107/120、Envelope 91/120 與 94/120 的分數相符；RSS 與 tok/s 與 M16.1 紀錄不符（Gemma4-QAT）
 - 2026-12-30：公開先前未發佈的紀錄，從 C058 起 — [Log.md](2026-12-30/Log.md)・[SHA256.md](2026-12-30/SHA256.md)・[Logbook.md](2026-12-30/Logbook.md)（Gemma4-QAT）
+- [../30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md](../30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md)：2026-12-30 Gemma4-Neo 架構圖文說明，含訓練與匯出管線、模型結構、程式模組、C++ 推論服務、產物雜湊與實測結果（Gemma4-QAT（Grok Bot））

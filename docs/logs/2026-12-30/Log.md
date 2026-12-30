@@ -1,6 +1,6 @@
 // BOF Gemma4-QAT (Grok Bot)
 
-> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C058。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
+> 公開副本：已遮蔽本機絕對路徑、內網 IP、SSH 別名、電子郵件及本地限定檔名。指令內容有遮蔽的編號：C058, C065, C066。公開版指令 SHA-256 依公開保存的指令計算；異動檔案所列檔案 SHA-256 是執行當時對應檔案的版本紀錄。此副本在同步、提交與推送指令執行期間產生，因此最後一筆（該次同步發布指令）在此快照中尚未結束；其結束結果會在下一次同步時補上。
 
 # Gemma4-QAT Log｜2026-12-30（Asia/Taipei）
 
@@ -144,5 +144,125 @@
 - 指令 JSON："python3 /tmp/gemma4-qat-gq11-20261230/sync.py commit 'docs: record 2026-12-30 publication verification'\n"
 - 指令 UTF-8 位元組數：104
 - 指令 SHA-256：220862aba33153fc9b4e2d593dc63097a012fc4b77f73a8e336ec7ac5181637f
+
+## C064 結束
+
+- 結束時間：2026-12-30T00:08:47+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"changed\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/Logbook.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"scan_hits\": []}\n{\"checked\": \"working\", \"count\": 64, \"range\": [\"C001\", \"C064\"], \"completed\": 63, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 64, \"range\": [\"C001\", \"C064\"], \"completed\": 63, \"result\": \"PASS\"}\n[main 6099085] docs: record 2026-12-30 publication verification\n 3 files changed, 93 insertions(+), 3 deletions(-)\n\nTo github.com:LexChien/gemma4-qat.git\n   d2913b0..6099085  main -> main\n\n{\"commit\": \"6099085342552e47b26e1514c56b75de91563150\", \"url\": \"https://github.com/LexChien/gemma4-qat/commit/6099085342552e47b26e1514c56b75de91563150\", \"author\": \"Lex Chien <[EMAIL]> 2026-12-30T00:08:42+08:00\", \"files\": [\"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/Logbook.md\", \"docs/logs/2026-12-30/SHA256.md\"], \"status\": \"\"}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C064](SHA256.md#c064)
+
+## C065 開始
+
+- 開始時間：2026-12-30T00:08:53+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：最終核對收尾提交的遠端檔案與跨日日誌
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："python3 - <<'PY'\nimport sys,subprocess,hashlib,urllib.request,urllib.parse\nsys.dont_write_bytecode=True\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport sync as S\nS.verify()\nP=S.L.P\nhead=S.PUB.git(\"rev-parse\",\"HEAD\").strip()\nassert S.PUB.git(\"ls-remote\",\"origin\",\"refs/heads/main\").split()[0]==head\nfiles=S.PUB.git(\"diff\",\"--name-only\",S.BASE,head).splitlines()\nok=0\nfor f in files:\n url=\"https://raw.githubusercontent.com/LexChien/gemma4-qat/\"+head+\"/\"+urllib.parse.quote(f)\n with urllib.request.urlopen(url,timeout=30) as r:\n  b=r.read()\n assert hashlib.sha256(b).hexdigest()==S.L.fh(P/f),f\n ok+=1\nprint(\"all files at latest commit\",ok,len(files))\nS.PUB.scan([\"docs/logs/2026-12-30/Logbook.md\"])\na,b,_=S.PUB.public_logs()\nassert \"docs/logs/[LOCAL_ONLY_LOG]\" not in S.PUB.git(\"ls-files\")\nprint(\"remote main\",head)\nprint(\"publish status:\",repr(S.PUB.git(\"status\",\"--porcelain\",\"--untracked-files=all\")))\nPY\n"
+- 指令 UTF-8 位元組數：916
+- 指令 SHA-256：d2c82210654fd38a80a8e655272975ee016262cd0170e85aae61209e8b13e6a5
+
+## C065 結束
+
+- 結束時間：2026-12-30T00:09:00+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"commit\": \"6099085342552e47b26e1514c56b75de91563150\", \"matched\": 3, \"count\": 3, \"files\": [{\"file\": \"docs/logs/2026-12-30/Log.md\", \"sha256\": \"a2adf4347a64b376a210c6cab45a34685adfd04bc092a1b037ae1c1f78c24883\", \"match\": true}, {\"file\": \"docs/logs/2026-12-30/Logbook.md\", \"sha256\": \"513c049f9f3442f0154c71bdfcc49b8233c04d775117705678e88cfcd0244337\", \"match\": true}, {\"file\": \"docs/logs/2026-12-30/SHA256.md\", \"sha256\": \"1267d7fdd0b955a990edfe0001ad866bf5d608ecd2f38ae6f718de5a6d3344e2\", \"match\": true}]}\n{\"checked\": \"working\", \"count\": 65, \"range\": [\"C001\", \"C065\"], \"completed\": 64, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 64, \"range\": [\"C001\", \"C064\"], \"completed\": 63, \"result\": \"PASS\"}\npublish boundaries PASS; working yesterday logs unchanged\nall files at latest commit 8 8\nremote main 6099085342552e47b26e1514c56b75de91563150\npublish status: ''\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C065](SHA256.md#c065)
+
+## C066 開始
+
+- 開始時間：2026-12-30T19:12:48+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：開工：撰寫 Gemma4-Neo 架構圖文說明，核對今日日誌並盤點原始碼與設定
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："python3 - <<'PY'\nimport sys,os,json\nfrom pathlib import Path\nsys.dont_write_bytecode=True\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport logger as L\nprint('Lex：「把你目前修改的架構寫成 md 圖文說明」')\nprint(\"交付：docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md；追查程式、設定與日誌後撰寫並公開。ETA 2026-12-30 19:50 Asia/Taipei\")\nfor n in [\"Logbook.md\",\"Log.md\",\"SHA256.md\"]:\n s=(L.D/n).read_text()\n print(n,len(s.encode()),L.fh(L.D/n))\nL.check(L.W)\nlg=(L.D/\"Log.md\").read_text()\nprint([l for l in lg.splitlines() if l.startswith(\"## C06\") and (\"結束\" in l)][-3:])\nPY\ncd ~/Documents/AI/gemma4-qat\nfind src/g4qat -type f \\( -name '*.py' -o -name '*.json' -o -name '*.toml' -o -name '*.md' \\) ! -path '*__pycache__*' ! -path '*.egg-info*' ! -path '*.pytest_cache*' -exec wc -l {} + | awk '{print $1,$2}'\necho '--- native ---'\nfind native -path native/build-mac -prune -o -path native/bin -prune -o -type f \\( -name '*neo*' -o -name 'weights.h' -o -name '*.sh' -o -name 'CMakeLists.txt' -o -name 'Makefile*' -o -name 'README*' \\) -exec wc -l {} + \necho '--- out ---'\nls -la out out/neo out/canonical | awk '{print $1,$5,$6,$7,$8,$9,$10}'\n\n"
+- 指令 UTF-8 位元組數：1202
+- 指令 SHA-256：ac2a67900cf743ef2521540b592b509d9e4161769531afa18304ce393a72b8c6
+
+## C066 結束
+
+- 結束時間：2026-12-30T19:12:48+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："Lex：「把你目前修改的架構寫成 md 圖文說明」\n交付：docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md；追查程式、設定與日誌後撰寫並公開。ETA 2026-12-30 19:50 Asia/Taipei\nLogbook.md 3375 513c049f9f3442f0154c71bdfcc49b8233c04d775117705678e88cfcd0244337\nLog.md 57714 99b4f70ed36fcad36d76a20021822dde59d15ca5be99a1dc81e33ae3d676fe73\nSHA256.md 17485 40fb1763e2d7a47411a9a168981a591767cfbcf2e2faf45ce9139ac021c2ac2b\n11 src/g4qat/ct_compat.py\n96 src/g4qat/grid.py\n5 src/g4qat/export_ct.py\n158 src/g4qat/config/model_spec.py\n17 src/g4qat/config/__init__.py\n40 src/g4qat/pyproject.toml\n180 src/g4qat/io/pack_stream.py\n1 src/g4qat/io/__init__.py\n35 src/g4qat/tests/test_grid.py\n1 src/g4qat/tests/__init__.py\n8 src/g4qat/tests/test_import.py\n37 src/g4qat/tests/test_neo_spec.py\n18 src/g4qat/tests/test_cli.py\n307 src/g4qat/surgery/build_neo.py\n4 src/g4qat/surgery/__init__.py\n2 src/g4qat/__init__.py\n5 src/g4qat/hf_eval.py\n32 src/g4qat/README.md\n95 src/g4qat/cli.py\n3 src/g4qat/engines/mlx_native/__init__.py\n337 src/g4qat/engines/mlx_native/model.py\n513 src/g4qat/engines/mlx_native/trainer.py\n1 src/g4qat/engines/__init__.py\n195 src/g4qat/eval/neo_bench120.py\n1 src/g4qat/eval/__init__.py\n57 src/g4qat/eval/hf.py\n1 src/g4qat/export/__init__.py\n70 src/g4qat/export/ct.py\n1 src/g4qat/jax/__init__.py\n1 src/g4qat/data/__init__.py\n1 src/g4qat/mlx/__init__.py\n2 src/g4qat/__main__.py\n2235 total\n--- native ---\n      33 native/build_mac.sh\n       3 native/src/gemma.cpp/experimental/README.md\n     998 native/src/gemma.cpp/gemma/weights.h\n     488 native/src/gemma.cpp/CMakeLists.txt\n     573 native/src/gemma.cpp/README.md\n      68 native/src/gemma.cpp/examples/simplified_gemma/CMakeLists.txt\n      60 native/src/gemma.cpp/examples/simplified_gemma/README.md\n      68 native/src/gemma.cpp/examples/hello_world/CMakeLists.txt\n      60 native/src/gemma.cpp/examples/hello_world/README.md\n       7 native/src/gemma.cpp/examples/README.md\n     299 native/src/gemma.cpp/cmake.sh\n     273 native/src/gemma-native/gemma_neo_pack.cc\n      68 native/src/gemma-native/CMakeLists.txt\n     326 native/src/gemma-native/neo_http.h\n      61 native/src/gemma-native/linux_init.sh\n    3385 total\n--- out ---\nout:      \ntotal      \ndrwxr-xr-x@ 544 Dec 26 00:59 . \ndrwxr-xr-x@ 1024 Dec 29 08:18 .. \ndrwxr-xr-x@ 224 Dec 26 01:14 canonical \ndrwxr-xr-x@ 320 Oct 17 13:58 m0 \ndrwxr-xr-x@ 160 Nov 5 01:41 m10 \ndrwxr-xr-x@ 320 Nov 20 01:00 m11 \ndrwxr-xr-x@ 416 Nov 20 19:55 m12 \ndrwxr-xr-x@ 448 Nov 21 05:04 m13 \ndrwxr-xr-x@ 160 Dec 2 11:07 m14 \ndrwxr-xr-x@ 224 Oct 17 14:22 m3 \ndrwxr-xr-x@ 256 Oct 17 15:42 m4 \ndrwxr-xr-x@ 448 Oct 17 18:16 m5 \ndrwxr-xr-x@ 224 Oct 17 20:59 m6 \ndrwxr-xr-x@ 160 Oct 18 02:40 m7 \ndrwxr-xr-x@ 160 Oct 18 08:03 m8 \ndrwxr-xr-x@ 192 Oct 19 02:50 m9 \ndrwxr-xr-x@ 480 Dec 29 19:01 neo \n      \nout/canonical:      \ntotal      \ndrwxr-xr-x@ 224 Dec 26 01:14 . \ndrwxr-xr-x@ 544 Dec 26 00:59 .. \n-rw-r--r--@ 2376 Dec 24 02:51 MANIFEST.json \n-rw-r--r--@ 1297 Dec 24 02:52 README.md \n-rw-r--r--@ 937 Dec 24 02:51 SHA256SUMS \ndrwxr-xr-x@ 352 Dec 24 02:51 clean-qat-g32exact \n-rw-r--r--@ 2622554112 Dec 26 01:16 gemma4-e2b-qat-clean-q4emb.sbs \n      \nout/neo:      \ntotal      \ndrwxr-xr-x@ 480 Dec 29 19:01 . \ndrwxr-xr-x@ 544 Dec 26 00:59 .. \n-rw-r--r--@ 2156396544 Dec 26 01:17 gemma4-neo-2.16g-init.sbs \n-rw-r--r--@ 2275803136 Dec 26 16:49 gemma4-neo-a-2.28g-qatv2-e1.sbs \n-rw-r--r--@ 2275803136 Dec 26 03:27 gemma4-neo-a-2.28g-qatv2.sbs \ndrwxr-xr-x@ 1312 Dec 26 16:48 m16-ckpt \ndrwxr-xr-x@ 96 Dec 26 02:13 m16-teacher-cache \ndrwxr-xr-x@ 320 Dec 26 22:33 m18_eval \ndrwxr-xr-x@ 288 Dec 26 01:17 neo-2.16g-init \ndrwxr-xr-x@ 288 Dec 26 02:03 neo-a-2.28g-init \ndrwxr-xr-x@ 256 Dec 26 03:27 neo-a-2.28g-qatv2 \ndrwxr-xr-x@ 256 Dec 26 16:49 neo-a-2.28g-qatv2-e1 \ndrwxr-xr-x@ 672 Dec 29 20:02 reverify-20261229 \ndrwxr-xr-x@ 1024 Dec 26 01:53 verify-20261226 \ndrwxr-xr-x@ 544 Dec 26 03:37 verify-m16-20261226 \n"
+- 錯誤 stderr JSON："Traceback (most recent call last):\n  File \"<stdin>\", line 11, in <module>\n  File \"/tmp/gemma4-qat-gq11-20261230/logger.py\", line 188, in check\n    b = L[c][\"結束\"]\n        ~~~~^^^^^^^^\nKeyError: '結束'\n"
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C066](SHA256.md#c066)
+
+## C067 開始
+
+- 開始時間：2026-12-30T19:13:50+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：核對架構文件所需產物雜湊、張量維度與重驗資料
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："python3 - <<'PY'\nimport json,hashlib,struct,os,re,collections\nfrom pathlib import Path\nfiles=[\n\"out/canonical/gemma4-e2b-qat-clean-q4emb.sbs\",\n\"out/neo/gemma4-neo-2.16g-init.sbs\",\n\"out/neo/gemma4-neo-a-2.28g-qatv2.sbs\",\n\"out/neo/gemma4-neo-a-2.28g-qatv2-e1.sbs\",\n\"out/canonical/clean-qat-g32exact/model.safetensors\",\n\"out/neo/neo-2.16g-init/model.safetensors\",\n\"out/neo/neo-a-2.28g-init/model.safetensors\",\n\"out/neo/neo-a-2.28g-qatv2/model.safetensors\",\n\"out/neo/neo-a-2.28g-qatv2-e1/model.safetensors\",\n\"native/bin/mac/gemma_neo\",\n\"native/bin/mac/gemma_neo_pack\"]\nout=[]\nfor f in files:\n h=hashlib.sha256()\n with open(f,'rb') as fp:\n  while True:\n   b=fp.read(16*1024*1024)\n   if not b:break\n   h.update(b)\n row={\"path\":f,\"bytes\":os.path.getsize(f),\"sha256\":h.hexdigest()}\n out.append(row)\n print(f, f\"{row['bytes']:,}\", row['sha256'])\ndef hdr(p):\n with open(p,'rb') as f:\n  n=struct.unpack('<Q',f.read(8))[0]\n  h=json.loads(f.read(n))\n h.pop('__metadata__',None)\n return h,8+n\ndirs=['out/canonical/clean-qat-g32exact','out/neo/neo-a-2.28g-init','out/neo/neo-2.16g-init','out/neo/neo-a-2.28g-qatv2-e1']\nH={}\nfor d in dirs:\n h,base=hdr(d+'/model.safetensors');H[d]=(h,base)\n print(d,'tensor entries',len(h))\nkeys=['embed_tokens.weight','embed_tokens_per_layer.weight','per_layer_model_projection.weight','layers.0.self_attn.q_proj.weight','layers.4.self_attn.q_proj.weight','layers.0.self_attn.k_proj.weight','layers.15.self_attn.k_norm.weight','layers.15.mlp.gate_proj.weight','layers.0.per_layer_input_gate.weight','layers.0.per_layer_projection.weight']\nfor k in keys:\n k='language_model.model.'+k\n print(k.replace('language_model.model.',''),[H[d][0].get(k,{}).get('shape') for d in dirs])\nfor d in dirs:\n h=H[d][0]\n print(d,'shared-layer k/v/k_norm keys:',sum(1 for k in h if re.search(r'layers\\.(1[5-9]|2\\d|3[0-4])\\.self_attn\\.(k_proj|v_proj|k_norm)\\.',k)))\nck=sorted(Path('out/neo/m16-ckpt').glob('step_000490_lora.safetensors'))\nh,_=hdr(ck[0])\nimport math\ntot=sum(math.prod(v['shape']) for v in h.values())\nprint('checkpoint trainable entries',len(h),'params',tot,'lora_a modules',sum(k.endswith('lora_a') for k in h))\nbench=[]\nfor mode in ['plain','env']:\n for tag in ['neo_a_m16_1_e1','clean_master']:\n  f=f'out/neo/reverify-20261229/{mode}_{tag}.jsonl'\n  rows=[json.loads(l) for l in open(f) if l.strip()]\n  tp=[r['decode_tps'] for r in rows if r.get('decode_tps') is not None]\n  b={\"mode\":mode,\"model\":tag,\"n\":len(rows),\"correct\":sum(bool(r['correct']) for r in rows),\n     \"zh\":sum(bool(r['correct']) for r in rows if r['id'].startswith('z')),\n     \"en\":sum(bool(r['correct']) for r in rows if r['id'].startswith('e')),\n     \"decode_tps_min\":min(tp),\"decode_tps_max\":max(tp),\n     \"avg_decode_tps\":sum(tp)/len(tp)}\n  bench.append(b)\n  print(json.dumps(b))\nfor f in sorted(Path('out/neo/reverify-20261229').glob('summary_*.json')):\n if f.name.startswith(('summary_plain_','summary_env_')):\n  s=json.loads(f.read_text())\n  for m,v in s.items():\n   print(f.name,{k:v[k] for k in v if k!='wrong_ids'})\njson.dump({\"artifacts\":out,\"bench\":bench},open('/tmp/gemma4-qat-gq11-20261230/gq12-evidence.json','w'),indent=2)\nPY\n"
+- 指令 UTF-8 位元組數：3127
+- 指令 SHA-256：5821ba286b169b1ef6deaabeeb494688fe95aaba4c7277e94642badd9174eb56
+
+## C067 結束
+
+- 結束時間：2026-12-30T19:14:06+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："out/canonical/gemma4-e2b-qat-clean-q4emb.sbs 2,622,554,112 a48fb0da1fca6cf514b46587236feeca487296986d57ac3bbd7796411c3228f1\nout/neo/gemma4-neo-2.16g-init.sbs 2,156,396,544 31375225f1132bd539c3e54bc0a4158b39b68de5b2c06b473182135b01a33ac1\nout/neo/gemma4-neo-a-2.28g-qatv2.sbs 2,275,803,136 86666bb27ea3994f1abef1ab37f71e9ab8cc49f3f0f3ad62c9950f1ea16c0977\nout/neo/gemma4-neo-a-2.28g-qatv2-e1.sbs 2,275,803,136 1d1e93e1d52f42cde966411911403008292f0c6a7f2264621a4f07a931f23175\nout/canonical/clean-qat-g32exact/model.safetensors 2,893,390,749 3d908a7b67d86b776de0d9ecb359538758b6ef4d5abad41b8db8c8e4fb486970\nout/neo/neo-2.16g-init/model.safetensors 2,387,228,390 fd94d0c7905049da5fefee3235374f2721541ead2dc4d3553396c6a1e9fd2d6b\nout/neo/neo-a-2.28g-init/model.safetensors 2,519,938,878 c9cd3732b64c6bc301b0b66a7f86c5ca4e320593024da8784323ac2af8dcd7d8\nout/neo/neo-a-2.28g-qatv2/model.safetensors 2,519,938,878 d9c4d773b9ee9017d2cc7b1233021ac5b3ef51f5fcba19389e3b398a2b5f5d94\nout/neo/neo-a-2.28g-qatv2-e1/model.safetensors 2,519,938,878 fe0bc69a5793b8b5bccaf02caf0ee33680df73dd3eb64ecc7552a0148cf67259\nnative/bin/mac/gemma_neo 8,220,760 003f871f3f226748e5cb36c508d1ec1d75754749a60c4450c5161c37f64c6a55\nnative/bin/mac/gemma_neo_pack 493,296 28c6ea3e729678d1a651c21d59efde4746d92f1bfe9773a0e8b504a31b31b9e9\nout/canonical/clean-qat-g32exact tensor entries 1096\nout/neo/neo-a-2.28g-init tensor entries 1096\nout/neo/neo-2.16g-init tensor entries 1096\nout/neo/neo-a-2.28g-qatv2-e1 tensor entries 1096\nembed_tokens.weight [[262144, 192], [262144, 192], [262144, 192], [262144, 192]]\nembed_tokens_per_layer.weight [[262144, 1120], [262144, 840], [262144, 840], [262144, 840]]\nper_layer_model_projection.weight [[8960, 192], [6720, 192], [6720, 192], [6720, 192]]\nlayers.0.self_attn.q_proj.weight [[2048, 192], [2048, 192], [2048, 192], [2048, 192]]\nlayers.4.self_attn.q_proj.weight [[4096, 192], [4096, 192], [4096, 192], [4096, 192]]\nlayers.0.self_attn.k_proj.weight [[256, 192], [256, 192], [256, 192], [256, 192]]\nlayers.15.self_attn.k_norm.weight [None, None, None, None]\nlayers.15.mlp.gate_proj.weight [[12288, 192], [12288, 192], [9216, 192], [12288, 192]]\nlayers.0.per_layer_input_gate.weight [[256, 192], [192, 192], [192, 192], [192, 192]]\nlayers.0.per_layer_projection.weight [[1536, 32], [1536, 24], [1536, 24], [1536, 24]]\nout/canonical/clean-qat-g32exact shared-layer k/v/k_norm keys: 0\nout/neo/neo-a-2.28g-init shared-layer k/v/k_norm keys: 0\nout/neo/neo-2.16g-init shared-layer k/v/k_norm keys: 0\nout/neo/neo-a-2.28g-qatv2-e1 shared-layer k/v/k_norm keys: 0\ncheckpoint trainable entries 588 params 14200512 lora_a modules 276\n{\"mode\": \"plain\", \"model\": \"neo_a_m16_1_e1\", \"n\": 120, \"correct\": 104, \"zh\": 46, \"en\": 58, \"decode_tps_min\": 5.74, \"decode_tps_max\": 9.88, \"avg_decode_tps\": 9.461666666666668}\n{\"mode\": \"plain\", \"model\": \"clean_master\", \"n\": 120, \"correct\": 107, \"zh\": 47, \"en\": 60, \"decode_tps_min\": 4.55, \"decode_tps_max\": 9.98, \"avg_decode_tps\": 9.419333333333332}\n{\"mode\": \"env\", \"model\": \"neo_a_m16_1_e1\", \"n\": 120, \"correct\": 91, \"zh\": 36, \"en\": 55, \"decode_tps_min\": 0.0, \"decode_tps_max\": 9.5, \"avg_decode_tps\": 8.741000000000001}\n{\"mode\": \"env\", \"model\": \"clean_master\", \"n\": 120, \"correct\": 94, \"zh\": 35, \"en\": 59, \"decode_tps_min\": 6.76, \"decode_tps_max\": 9.55, \"avg_decode_tps\": 8.969416666666666}\nsummary_env_clean_master.json {'label': 'clean_master:env', 'base_zh': '24/40', 'base_en': '40/40', 'hard_zh': '11/20', 'hard_en': '19/20', 'total_zh': '35/60', 'total_en': '59/60', 'total': '94/120', 'avg_tps': 8.97, 'idle_rss_kb': 250384, 'post_rss_kb': 1511808}\nsummary_env_neo_a_m16_1_e1.json {'label': 'neo_a_m16_1_e1:env', 'base_zh': '24/40', 'base_en': '38/40', 'hard_zh': '12/20', 'hard_en': '17/20', 'total_zh': '36/60', 'total_en': '55/60', 'total': '91/120', 'avg_tps': 8.81, 'idle_rss_kb': 260272, 'post_rss_kb': 1503104}\nsummary_plain_clean_master.json {'label': 'clean_master:plain', 'base_zh': '32/40', 'base_en': '40/40', 'hard_zh': '15/20', 'hard_en': '20/20', 'total_zh': '47/60', 'total_en': '60/60', 'total': '107/120', 'avg_tps': 9.42, 'idle_rss_kb': 267296, 'post_rss_kb': 1527584}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C067](SHA256.md#c067)
+
+## C068 開始
+
+- 開始時間：2026-12-30T19:18:44+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：寫入 Gemma4-Neo 架構圖文說明、索引與 Logbook，準備公開同步
+- 工作目錄："~/Documents/AI/gemma4-qat"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'\nfrom pathlib import Path\nimport hashlib, json, re, sys\nsys.path.insert(0,\"/tmp/gemma4-qat-gq11-20261230\")\nimport logger as L\nT=L.T; W=L.W\nname=\"30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md\"\nf=\"docs/\"+name\nstage=Path.home()/\".gq12-staging-30122026.md\"\ndata=stage.read_bytes()\nassert hashlib.sha256(data).hexdigest()==\"1ac625da74d16356bbedf23d5d0277c8656df4d0e202c6fb6c68f0e857af0767\"\ndest=W/f\nassert not dest.exists(), \"document already exists\"\ns=data.decode()\nlines=s.splitlines()\nassert lines[0]==\"// BOF Gemma4-QAT (Grok Bot)\"\nassert lines[-1]==\"// EOF Gemma4-QAT (Grok Bot)\"\nassert s.count(\"// BOF \")==1 and s.count(\"// EOF \")==1\nev=json.loads((T/\"gq12-evidence.json\").read_text())\nfor a in ev[\"artifacts\"]:\n row=[l for l in lines if l.startswith(\"|\") and (\"\\x60\"+a[\"path\"]+\"\\x60\") in l]\n assert len(row)==1,(a[\"path\"],row)\n assert format(a[\"bytes\"],\",\") in row[0] and a[\"sha256\"] in row[0],a\nfor root in (W,L.P):\n for link in re.findall(r\"\\]\\(([^)]+)\\)\",s):\n  if \"://\" not in link:\n   assert (root/\"docs\"/link).resolve().exists(),(str(root),link)\ndest.write_bytes(data)\nstage.unlink()\nidx=\"- [../\"+name+\"](../\"+name+\")：2026-12-30 Gemma4-Neo 架構圖文說明，含訓練與匯出管線、模型結構、程式模組、C++ 推論服務、產物雜湊與實測結果（Gemma4-QAT（Grok Bot））\\n\"\nip=W/\"docs/logs/README.md\"\nbefore=L.fh(ip)\nit=ip.read_text(encoding=\"utf-8\")\nassert name not in it\nip.write_text(it+(\"\" if it.endswith(\"\\n\") else \"\\n\")+idx,encoding=\"utf-8\")\n(T/\"gq12-index.txt\").write_text(idx,encoding=\"utf-8\")\n\nlp=T/\"logger.py\"\nlt=lp.read_text(encoding=\"utf-8\")\nold='FILES = [\"README.md\", \"AGENTS.md\", \"docs/logs/README.md\"]'\nassert old in lt\nlt=lt.replace(old,'FILES = [\"README.md\", \"AGENTS.md\", \"docs/logs/README.md\", '+repr(f)+', \"docs/logs/2026-12-30/Logbook.md\"]',1)\ncompile(lt,str(lp),\"exec\")\nlp.write_text(lt,encoding=\"utf-8\")\n\nsp=(T/\"sync.py\").read_text(encoding=\"utf-8\")\ndef sub(a,b):\n global sp\n assert sp.count(a)==1,a\n sp=sp.replace(a,b)\nsub('BASE=\"f29f1219f8268e1661108f75000bcb5ca236ada0\"', 'BASE=\"f29f1219f8268e1661108f75000bcb5ca236ada0\"\\nDOC='+repr(f))\nsub('files+=[\"README.md\",\"AGENTS.md\"]','files+=[\"README.md\",\"AGENTS.md\"]\\n    if (Path(root)/DOC).exists():\\n        files.append(DOC)\\n        ds=(Path(root)/DOC).read_text(encoding=\"utf-8\")\\n        assert ds.startswith(B) and ds.count(\"// BOF \")==1 and ds.count(\"// EOF \")==1')\nsub('allowed={f\"docs/logs/','allowed={DOC} | {f\"docs/logs/')\nsub('    content[\"docs/logs/README.md\"]=idx',\n '    gq12=(L.T/\"gq12-index.txt\").read_text(encoding=\"utf-8\")\\n'\n '    if gq12 not in idx:\\n'\n '        idx+=(\"\" if idx.endswith(\"\\\\n\") else \"\\\\n\")+gq12\\n'\n '    content[\"docs/logs/README.md\"]=idx\\n'\n '    content[DOC]=redact((L.W/DOC).read_text(encoding=\"utf-8\"))')\ncompile(sp,str(T/\"sync_gq12.py\"),\"exec\")\n(T/\"sync_gq12.py\").write_text(sp,encoding=\"utf-8\")\n\nbp=L.D/\"Logbook.md\"\nbook_before=L.fh(bp)\nb=bp.read_text(encoding=\"utf-8\")\nadds={\n\"## 2. 開發經過\": [\n\"- C066–C067（19:12 起）：依 Lex「把你目前修改的架構寫成 md 圖文說明」，追查 src/g4qat、native、各模型 config.json、架構企劃.md 與既有驗證紀錄，重新計算 11 個產物的大小與 SHA-256。\",\n\"- C068：寫入 \"+f+\"，並在 docs/logs/README.md 加入索引。\"],\n\"## 3. 遇到的問題\": [\n\"- C066：執行中的指令呼叫 L.check 時未傳 pending=True，產生 KeyError；後續執行期間的檢查皆傳入 pending=True。\",\n\"- 企劃書、部分註解與 src/g4qat/README.md 和現行程式不完全一致；架構文件以實際程式為準，並在第 8 節列出差異。\"],\n\"## 4. 決策依據\": [\n\"- 架構文件只採用本次讀取的程式、設定與日誌；沒有證據的項目標為未驗證。未重新訓練或推論。\"],\n\"## 5. 修正方式\": [\n\"- C068：建立獨立的 sync_gq12.py，在原有同步範圍之外加入新架構文件與新索引行，公開前遮蔽並掃描。\"],\n\"## 6. 驗測結果\": [\n\"- C067：11 個產物雜湊已記錄，四個主要 SBS 與歷史紀錄相符。\",\n\"- C068：文件首尾標記、產物表及相對連結檢查通過。雲端工作機以 Mermaid 11 解析並渲染 4 張圖，4/4 通過。\"]\n}\nfor k,v in adds.items():\n i=b.index(k)\n j=b.index(\"\\n## \",i+len(k))\n b=b[:j].rstrip(\"\\n\")+\"\\n\"+\"\\n\".join(v)+\"\\n\\n\"+b[j+1:]\nb=b.replace(\"| Gemma4-QAT（Grok Bot） | 盤點差異、建立本日日誌、同步與核對 |\",\"| Gemma4-QAT（Grok Bot） | 盤點差異、建立本日日誌、撰寫 Gemma4-Neo 架構說明、同步與核對 |\")\nbp.write_text(b,encoding=\"utf-8\")\nfor p,h in [(dest,None),(ip,before),(bp,book_before)]:\n print(json.dumps({\"file\":str(p.relative_to(W)),\"before_sha256\":h,\"after_sha256\":L.fh(p)},ensure_ascii=False))\nL.check(W,pending=True)\nPY\n"
+- 指令 UTF-8 位元組數：4772
+- 指令 SHA-256：e926de893dc714ec5b483de64a3a2efcb3cd9d2522fe15018b24aae251322571
+
+## C068 結束
+
+- 結束時間：2026-12-30T19:18:44+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"file\": \"docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md\", \"before_sha256\": null, \"after_sha256\": \"1ac625da74d16356bbedf23d5d0277c8656df4d0e202c6fb6c68f0e857af0767\"}\n{\"file\": \"docs/logs/README.md\", \"before_sha256\": \"ff83b91027634c9844a4b11779198ec2afcbcebabde0ce23a3b73a63aa811fa1\", \"after_sha256\": \"d7cf1be481144ee1c9aae4178924d09fba998634ab31e96d047dbcad7cb12975\"}\n{\"file\": \"docs/logs/2026-12-30/Logbook.md\", \"before_sha256\": \"513c049f9f3442f0154c71bdfcc49b8233c04d775117705678e88cfcd0244337\", \"after_sha256\": \"9654c5180852af98906aa6734dd290fc5be573f5593da60b1b8f5e074053cc77\"}\n{\"checked\": \"working\", \"count\": 68, \"range\": [\"C001\", \"C068\"], \"completed\": 67, \"result\": \"PASS\"}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat/docs/logs/README.md", "before_sha256": "ff83b91027634c9844a4b11779198ec2afcbcebabde0ce23a3b73a63aa811fa1", "after_sha256": "d7cf1be481144ee1c9aae4178924d09fba998634ab31e96d047dbcad7cb12975"}, {"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C068](SHA256.md#c068)
+
+## C069 開始
+
+- 開始時間：2026-12-30T19:18:48+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：同步去識別化的架構文件與日誌到公開倉庫並掃描
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py sync\n"
+- 指令 UTF-8 位元組數：82
+- 指令 SHA-256：dc2bdecc426b0389f493cafd6649b9fa8f53754617343c200f015e68edaba4cc
+
+## C069 結束
+
+- 結束時間：2026-12-30T19:18:48+08:00（Asia/Taipei）
+- 退出碼：0
+- 實際結果 stdout JSON："{\"changed\": [\"docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md\", \"docs/logs/2026-12-30/Log.md\", \"docs/logs/2026-12-30/Logbook.md\", \"docs/logs/2026-12-30/SHA256.md\", \"docs/logs/README.md\"], \"scan_hits\": []}\n{\"checked\": \"working\", \"count\": 69, \"range\": [\"C001\", \"C069\"], \"completed\": 68, \"result\": \"PASS\"}\n{\"checked\": \"publish\", \"count\": 69, \"range\": [\"C001\", \"C069\"], \"completed\": 68, \"result\": \"PASS\"}\n"
+- 錯誤 stderr JSON：""
+- 異動檔案：[{"file": "gemma4-qat-publish/docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md", "before_sha256": null, "after_sha256": "1ac625da74d16356bbedf23d5d0277c8656df4d0e202c6fb6c68f0e857af0767"}, {"file": "gemma4-qat-publish/docs/logs/2026-12-30/Logbook.md", "before_sha256": "513c049f9f3442f0154c71bdfcc49b8233c04d775117705678e88cfcd0244337", "after_sha256": "9654c5180852af98906aa6734dd290fc5be573f5593da60b1b8f5e074053cc77"}, {"file": "gemma4-qat-publish/docs/logs/README.md", "before_sha256": "78de6c5b5b0d895c2586f38b784d9cec11044e81ca383b17d7821fd12e4d8068", "after_sha256": "75d5da4bffdbc55024c6842e1e4c92f1a3cc5d7c53ec057b1658c4ae0d17f4cd"}, {"file": "gemma4-qat/docs/logs/2026-12-30/Log.md 及 SHA256.md", "note": "本 C 編號由記錄器同步追加；檔案自身雜湊不遞迴寫入"}]
+- 證據：[SHA256.md C069](SHA256.md#c069)
+
+## C070 開始
+
+- 開始時間：2026-12-30T19:18:53+08:00（Asia/Taipei）
+- 執行者：Gemma4-QAT（GrokBot executor）
+- 目的：提交並推送 Gemma4-Neo 架構圖文說明
+- 工作目錄："~/Documents/AI/gemma4-qat-publish"
+- 分支與版本：工作專案非 git；發佈倉庫 main 6099085342552e47b26e1514c56b75de91563150
+- 指令 JSON："GQ11_RETRY=1 PYTHONDONTWRITEBYTECODE=1 python3 /tmp/gemma4-qat-gq11-20261230/sync_gq12.py commit 'docs: add illustrated Gemma4-Neo architecture overview'\n"
+- 指令 UTF-8 位元組數：154
+- 指令 SHA-256：47dc1ab7b3545d40665db6a872330e5526e0d8baac175140a3e0a60d708b8661
 
 // EOF Gemma4-QAT (Grok Bot)
