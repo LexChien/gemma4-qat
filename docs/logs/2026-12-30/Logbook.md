@@ -18,6 +18,7 @@
 - C066–C067（19:12 起）：依 Lex「把你目前修改的架構寫成 md 圖文說明」，追查 src/g4qat、native、各模型 config.json、架構企劃.md 與既有驗證紀錄，重新計算 11 個產物的大小與 SHA-256。
 - C068：寫入 docs/30122026_Gemma4-QAT_GrokBot_Gemma4-Neo架構說明.md，並在 docs/logs/README.md 加入索引。
 - C074–C093：回覆撰寫 CSDN 文章的另一代理所問的 8 個問題，唯讀檢查 M18-A 母片、Q4_0 尺度、bias、KV 快取、packed_q4、tokenizer 與模型命名。C074 與 C089 未發現其他 Gemma 工作在執行。
+- C099–C102：為 CSDN 私人測試，唯讀抽取 clean 與 e1 SBS、e1 safetensors 的 21 個小檔，複製到 GrokBot box 的 /workspace/gemma4-csdn-extract/ 並建立 MANIFEST.md；之後刪除 Mac 暫存目錄。抽取檔不公開。
 
 ## 3. 遇到的問題
 
@@ -28,6 +29,7 @@
 - C066：執行中的指令呼叫 L.check 時未傳 pending=True，產生 KeyError；後續執行期間的檢查皆傳入 pending=True。
 - 企劃書、部分註解與 src/g4qat/README.md 和現行程式不完全一致；架構文件以實際程式為準，並在第 8 節列出差異。
 - C081：抽樣 bias 時指令失敗（seek of closed file）；該次讀取的 4 個 SBS Q4 區塊仍有效。C086 重做 bias 抽樣成功。
+- C099–C100：抽取指令在 safetensors 迴圈處縮排錯誤，離開 with 區塊後才讀取檔案而失敗；C101 修正縮排後成功。
 
 ## 4. 決策依據
 
@@ -36,6 +38,7 @@
 - 只留本機的授權日誌、網站 envelope、建置產物、快取、權重及 board-lab 舊資料不公開。
 - 架構文件只採用本次讀取的程式、設定與日誌；沒有證據的項目標為未驗證。未重新訓練或推論。
 - 未抽出或複製權重，bias 只做每張量首、中、末三點抽樣，未掃描全部 bias。
+- 複製工具無法存取 Mac 的 /tmp，因此暫存目錄改用專案外的 ~/.gq14-extract。
 
 ## 5. 修正方式
 
@@ -50,6 +53,7 @@
 - C067：11 個產物雜湊已記錄，四個主要 SBS 與歷史紀錄相符。
 - C068：文件首尾標記、產物表及相對連結檢查通過。雲端工作機以 Mermaid 11 解析並渲染 4 張圖，4/4 通過。
 - C081、C086：e1 SBS 的 Q4_0 尺度為 BF16，4 個區塊與 safetensors 相符；278 個張量、834 個 bias 樣本皆等於 −8×scale。KV 寬度 4608，2048 context 的持久 KV 為 37,748,736 B。
+- C101–C102：三個來源檔重新計算的 SHA-256 與 C067 相同；clean 與 e1 tokenizer 相同；21/21 個 box 檔案的 SHA-256 與 Mac 抽取檔相同。
 
 ## 7. 版本與交付
 
