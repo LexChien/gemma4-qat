@@ -51,6 +51,7 @@
 
 - C062：https://github.com/LexChien/gemma4-qat/commit/d2913b00cc88620a6d94f32e340e6d2054d7be28 （2026-12-30 00:08:14 Asia/Taipei），f29f121..d2913b0，fast-forward，8 個檔案。
 - C063：上述提交的 8/8 個遠端 raw 檔案 SHA-256 與公開副本相同；跨日指令雜湊與檔案首尾檢查通過。收尾紀錄由下一次提交發佈。
+- C071：架構文件發佈提交 https://github.com/LexChien/gemma4-qat/commit/7d4194a9c8fdeea1c46df29247ef0041ffc59d38 （2026-12-30T19:18:56+08:00）；5/5 個遠端 raw 檔案 SHA-256 與公開副本相同。
 
 ## 8. 未解事項
 
