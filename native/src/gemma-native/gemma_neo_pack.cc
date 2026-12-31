@@ -145,6 +145,24 @@ std::vector<uint8_t> PackBF16Norm(const SafeFile& sf, const std::string& key, bo
   return out;
 }
 
+// 2027-01-01 fix: store RMSNorm offsets as F32. The runtime applies (1 + weight)
+// (ops-inl.h RMSNorm, kPlainWeight=false). Storing BF16(w - 1) loses precision
+// when w is near 0 (catastrophic cancellation, e.g. post_ple_ns_2 rel L2 5.41%)
+// and when |w| >= 256 (the -1 falls below one BF16 ULP). F32(bf16(w) - 1) keeps
+// the same (1 + weight) convention, so no loader/kernel change is needed, and
+// restores w exactly except for a few |w| < 2^-16 elements in e1 (abs err <= 6e-8).
+std::vector<uint8_t> PackF32NormOffset(const SafeFile& sf, const std::string& key) {
+  auto raw = sf.ReadBytes(key);
+  const size_t n = raw.size() / 2;
+  std::vector<uint8_t> out(n * 4);
+  const uint16_t* src = reinterpret_cast<const uint16_t*>(raw.data());
+  for (size_t i = 0; i < n; ++i) {
+    const float v = BF16ToF32(src[i]) - 1.0f;
+    std::memcpy(out.data() + i * 4, &v, 4);
+  }
+  return out;
+}
+
 }  // namespace
 
 int main(int argc, char** argv) {
@@ -206,8 +224,8 @@ int main(int argc, char** argv) {
   { std::vector<uint8_t> b; PackQ4Direct(sf, PFX + "embed_tokens", b); emit_mat("c_embedding", gcpp::Type::kQ4_0, b); }
   { std::vector<uint8_t> b; PackQ4Direct(sf, PFX + "embed_tokens_per_layer", b); emit_mat("ple_embeddings", gcpp::Type::kQ4_0, b); }
   { std::vector<uint8_t> b; PackQ4Direct(sf, PFX + "per_layer_model_projection", b); emit_mat("ple_model_proj", gcpp::Type::kQ4_0, b); }
-  emit_mat("ple_proj_norm", gcpp::Type::kBF16, PackBF16Norm(sf, PFX + "per_layer_projection_norm.weight", true));
-  emit_mat("c_final_norm", gcpp::Type::kBF16, PackBF16Norm(sf, PFX + "norm.weight", true));
+  emit_mat("ple_proj_norm", gcpp::Type::kF32, PackF32NormOffset(sf, PFX + "per_layer_projection_norm.weight"));
+  emit_mat("c_final_norm", gcpp::Type::kF32, PackF32NormOffset(sf, PFX + "norm.weight"));
 
   // Per-layer tensors
   for (size_t i = 0; i < cfg.num_layers; ++i) {
@@ -244,18 +262,18 @@ int main(int argc, char** argv) {
     { std::vector<uint8_t> b; PackQ4Direct(sf, lp + "per_layer_input_gate", b); emit_mat("ple_gate" + sfx, gcpp::Type::kQ4_0, b); }
     { std::vector<uint8_t> b; PackQ4Direct(sf, lp + "per_layer_projection", b); emit_mat("ple_proj" + sfx, gcpp::Type::kQ4_0, b); }
 
-    emit_mat("pre_att_ns" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "input_layernorm.weight", true));
-    emit_mat("post_att_ns" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "post_attention_layernorm.weight", true));
-    emit_mat("pre_ff_ns" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "pre_feedforward_layernorm.weight", true));
-    emit_mat("post_ff_ns" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "post_feedforward_layernorm.weight", true));
-    emit_mat("post_ple_ns" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "post_per_layer_input_norm.weight", true));
-    emit_mat("query_norm" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "self_attn.q_norm.weight", true));
+    emit_mat("pre_att_ns" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "input_layernorm.weight"));
+    emit_mat("post_att_ns" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "post_attention_layernorm.weight"));
+    emit_mat("pre_ff_ns" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "pre_feedforward_layernorm.weight"));
+    emit_mat("post_ff_ns" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "post_feedforward_layernorm.weight"));
+    emit_mat("post_ple_ns" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "post_per_layer_input_norm.weight"));
+    emit_mat("query_norm" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "self_attn.q_norm.weight"));
     if (!is_shared || preset == "e2b") {
       if (sf.Has(lp + "self_attn.k_norm.weight")) {
-        emit_mat("key_norm" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "self_attn.k_norm.weight", true));
+        emit_mat("key_norm" + sfx, gcpp::Type::kF32, PackF32NormOffset(sf, lp + "self_attn.k_norm.weight"));
       } else {
-        std::vector<uint8_t> zeros(lc.qkv_dim * 2, 0);
-        emit_mat("key_norm" + sfx, gcpp::Type::kBF16, zeros);
+        std::vector<uint8_t> zeros(lc.qkv_dim * 4, 0);
+        emit_mat("key_norm" + sfx, gcpp::Type::kF32, zeros);
       }
     }
     emit_mat("skip_scale" + sfx, gcpp::Type::kBF16, PackBF16Norm(sf, lp + "layer_scalar", false));

@@ -1,0 +1,26 @@
+--- a/native/src/gemma.cpp/ops/matmul-inl.h
++++ b/native/src/gemma.cpp/ops/matmul-inl.h
+@@ -15,6 +15,7 @@
+ 
+ #include <stddef.h>
+ #include <stdint.h>
++#include <cstdlib>
+ #include <stdio.h>
+ 
+ #include <vector>
+@@ -447,7 +448,14 @@
+       // (e.g. token generation) with block-aligned K and row strides.
+       // If unaligned or M > 4 (e.g. prefill), falls through to the generic
+       // fallback path below (on-the-fly decompress of B to BF16 + BF16 matmul).
+-      if (HWY_LIKELY((args.env.fixed_matmul_tiling ? args.total_m <= 4 : range_mc.Num() <= 4) &&
++      // 2027-01-01: optional runtime switch. GEMMA_Q4_DECODE_BF16=1 skips the
++      // dynamic INT8 activation quantization used for M <= 4 (decode) and uses
++      // the BF16 path instead. Default (unset) keeps the original behaviour.
++      static const bool kDecodeBf16 = [] {
++        const char* e = std::getenv("GEMMA_Q4_DECODE_BF16");
++        return e != nullptr && e[0] == '1';
++      }();
++      if (!kDecodeBf16 && HWY_LIKELY((args.env.fixed_matmul_tiling ? args.total_m <= 4 : range_mc.Num() <= 4) &&
+                      range_kc.begin() % Q4_0Stream::kBlockSize == 0 &&
+                      B.Stride() % Q4_0Stream::kBlockSize == 0)) {
+ #if GEMMA_NUMERICAL_TRACE

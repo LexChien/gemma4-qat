@@ -538,7 +538,8 @@ static ModelConfig ConfigGemma4_2B_LM() {
   config.model_dim = 1536;
   config.vocab_size = kGemmaV3VocabSize;  // 262144
   config.max_seq_len = 128 * 1024;
-  config.final_cap = 0.0f;
+  // 2027-01-01 fix: config.json final_logit_softcapping = 30.0 (clean and e1).
+  config.final_cap = 30.0f;
   config.ple_dim = 256;
   config.num_layers = 35;
   config.use_global_timescale = true;
