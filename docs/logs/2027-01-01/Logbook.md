@@ -72,4 +72,21 @@
 |---|---|---|---|
 | Gemma4-QAT（Grok Bot） | Phase A ARM64 移植與板端 6 題實測（暫停）；Phase B 日月潭跨引擎差異根因分析與報告 | 0 | 0 |
 
+## 9. 修正與驗證（2027-01-01 上午）
+
+Phase A 仍暫停：未動 Jetson，未開 Docker。
+
+已實作 F32 norm 打包與 clean final_cap=30，產物放在新目錄與新 SBS，舊 binary 與舊 SBS 雜湊不變。另做預設關閉的 GEMMA_Q4_DECODE_BF16。
+
+實測摘要：
+
+- clean Plain 107 → 108；e1 Plain 104 → 101（退步）。
+- clean Envelope 94 → 101；e1 Envelope 91 → 96。
+- clean「日月潭位於哪一個縣？」預設修正後仍是花蓮縣；GEMMA_Q4_DECODE_BF16=1 才是南投縣。
+- -opt 預設 120 Plain 與修正 binary 答案差異 0。
+- BF16 decode：clean Plain 107/120、2.04 tok/s；e1 Plain 103/120、2.05 tok/s。預設約 9.3 tok/s。e1 z05 在 BF16 decode 下變成宜蘭縣。
+- 孤兒 serve PID 40833、40834 已停止，port 18971 已空。
+
+詳見分析文件第 6 節。發佈走分支與 PR，不直接推 main。
+
 // EOF Gemma4-QAT (Grok Bot)
